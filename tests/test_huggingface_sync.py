@@ -57,6 +57,16 @@ class SyncTests(unittest.TestCase):
         self.export()
         self.assertEqual(before,{p.name:p.read_bytes() for p in self.out.iterdir()})
 
+    def test_catalogue_source_lines_and_links(self):
+        self.export()
+        rows = [json.loads(line) for line in (self.out/'catalogue.jsonl').read_text().splitlines()]
+        self.assertEqual(len(rows), 79)
+        for row in rows:
+            lines = (self.repo/row['source_path']).read_text().splitlines(keepends=True)
+            self.assertEqual(row['text'], ''.join(lines[row['source_start_line']-1:row['source_end_line']]))
+        handoff = next(row for row in rows if row['id'] == 'T50')
+        self.assertTrue({'U06', 'M12', 'C17'} <= set(handoff['related_ids']))
+
     def test_invalid_dependency_blocks_export(self):
         p=self.repo/'chatbot_RAG.md'
         p.write_text(p.read_text().replace('Dependencies: none.','Dependencies: C99.',1))

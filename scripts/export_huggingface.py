@@ -3,7 +3,7 @@ from pathlib import Path
 from urllib.parse import quote
 import yaml
 
-from catalogue import catalogue
+from catalogue import catalogue, add_links
 
 import argparse, subprocess
 
@@ -63,7 +63,7 @@ def record(path, identifier, title, text, kind, start, end, deps=None):
                 language='en-GB',license='MIT',author='Double FW',
                 dataset_version=VERSION,export_date=DATE,
                 text_sha256=sha256(text.encode('utf-8')),
-                dependencies=deps or [],always_retrieve_ids=['C00','C01','C02','C20'],
+                related_ids=[], dependencies=deps or [],always_retrieve_ids=['C00','C01','C02','C20'],
                 review_status='extraction_checked_content_not_independently_reviewed')
 
 documents=[]
@@ -93,6 +93,7 @@ ids={c['id'] for c in chunks}
 assert all(set(c['dependencies'])<=ids for c in chunks)
 prefix=t[:matches[0].start()]
 records = catalogue(texts, record)
+add_links(chunks + records, texts)
 write_jsonl('catalogue.jsonl', records)
 write_jsonl('documents.jsonl',documents)
 write_jsonl('knowledge_chunks.jsonl',chunks)
@@ -171,6 +172,8 @@ The explicitly approved root source files were read from committed Git blobs at 
 The converter copies complete documents without rewriting. It recognises anchored `Cnn |` labels (optionally preceded by `##`) and slices the RAG file into exact source spans. Only metadata such as dependencies, record type, provenance and checksums is added. The RAG preamble is retained in the complete document and provenance file. An AI assistant prepared the conversion and documentation; no new instructional answers were generated. Existing source content may itself be AI-assisted, as indicated in its own metadata. No independent subject-matter review has been performed for this export.
 
 ## Record fields
+
+Use related_ids to find associated guidance, verification and research. Only dependencies drive recursive retrieval.
 
 Each row contains `id`, `title`, `text`, `record_type`, repository/path/commit/URL, source start/end lines, language, licence, author, dataset version, export date, text checksum, dependencies, mandatory core IDs and review status. See `record_schema.json` for types and required fields. IDs are namespaced document paths or the existing C00–C23 IDs; source revisions are separate from record identity. Language is recorded as `en-GB` per row and `en` in Hub discovery metadata.
 
