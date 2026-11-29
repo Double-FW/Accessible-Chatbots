@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "resource_base": "accessible-chatbots://catalogue",
+  "services": {
+    "policies": "mcp/policies/policy_register.yaml",
+    "controls": "mcp/controls/control_register.yaml",
+    "risks": "mcp/risks/risk_register.yaml",
+    "evidence": "mcp/evidence/evidence_requirements.yaml",
+    "ontology": "mcp/ontology/accessibility_ontology.yaml",
+    "agent-behaviour": "mcp/policies/agent_behaviour.yaml"
+  },
+  "lookup_error": "unknown_object",
+  "access": "read_only"
+}

@@ -162,3 +162,12 @@ No application build or test command is prescribed by this file. Discover reposi
 | --- | --- | --- |
 | 1.0.0 | 2026-10-21 | Initial agent policy. |
 | 1.0.1 | 2026-11-07 | Clarify dual audience, adoption status, authority, external-action limits, evidence statuses and repository-specific source map; remove illustrative audit payload and pseudo-code. |
+
+
+## Structured governance workflow
+
+Use the [catalogue](mcp/README.md) for policy, control, risk, evidence and ontology queries. Resolve exact IDs first and cite the pinned source when asked for provenance. Expand links only as needed for the task. For design and verification, continue to retrieve the source chunks and full procedures described above.
+
+Verify authority and applicability before using any control in a project. Treat the catalogue as guidance, assign named human owners in the adopting organisation and report `governance_gap` while assignments are missing. Keep observed product evidence separate from the evidence requirements. Apply the catalogue's uncertainty, provenance and escalation rules. Never convert a candidate risk or an untested control into a product finding.
+
+For catalogue changes run `python mcp/catalogue.py validate` and `python -m unittest discover -s tests -v`. Preserve IDs and review the pinned source and related coverage when editing an object. Review the [retrieval instructions](rag/README.md) before indexing or exporting catalogue data.
