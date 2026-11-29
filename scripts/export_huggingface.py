@@ -3,6 +3,8 @@ from pathlib import Path
 from urllib.parse import quote
 import yaml
 
+from catalogue import catalogue
+
 import argparse, subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -90,6 +92,8 @@ assert ''.join(c['text'] for c in chunks)==t[matches[0].start():]
 ids={c['id'] for c in chunks}
 assert all(set(c['dependencies'])<=ids for c in chunks)
 prefix=t[:matches[0].start()]
+records = catalogue(texts, record)
+write_jsonl('catalogue.jsonl', records)
 write_jsonl('documents.jsonl',documents)
 write_jsonl('knowledge_chunks.jsonl',chunks)
 license_bytes=texts['LICENSE'].encode('utf-8')
@@ -126,6 +130,10 @@ configs:
   data_files:
   - split: train
     path: knowledge_chunks.jsonl
+- config_name: catalogue
+  data_files:
+  - split: train
+    path: catalogue.jsonl
 - config_name: documents
   data_files:
   - split: train
@@ -142,6 +150,7 @@ A source-traceable English-language knowledge corpus for accessible chatbot desi
 
 | Configuration | Records | Purpose |
 | --- | ---: | --- |
+| `catalogue` | {len(records)} | Individually addressable methodology, test or research sections from the source documents |
 | `knowledge_chunks` (default) | {len(chunks)} | Complete source sections C00–C23, retaining rules, exceptions, acceptance checks and dependency links |
 | `documents` | {len(documents)} | Complete Markdown documents, including agent instructions, prompts, RAG guidance, delivery methodologies, testing brief and repository orientation |
 
@@ -200,7 +209,7 @@ GitHub remains the authoring source. The GitHub workflow is configured for Monda
 (OUT/'README.md').write_text(card,encoding='utf-8')
 parsed=yaml.safe_load(card.split('---',2)[1])
 assert parsed['configs'][0]['default'] is True
-for name in ['documents.jsonl','knowledge_chunks.jsonl']:
+for name in ['documents.jsonl','knowledge_chunks.jsonl','catalogue.jsonl']:
     rows=[json.loads(line) for line in (OUT/name).read_text().splitlines()]
     assert len({r['id'] for r in rows})==len(rows)
     for row in rows:
