@@ -1,0 +1,1121 @@
+{
+  "version": "1.0.0",
+  "source_revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+  "source_repository": "Double-FW/Accessible-Chatbots",
+  "baseline_paths": [
+    ".github/workflows/huggingface-sync.yml",
+    "AGENTS.md",
+    "Accessible_Branded_Chatbot_Generation_Prompt_Template.md",
+    "Accessible_Chatbot_Delivery_Methodologies.md",
+    "Accessible_Chatbot_Testing_Brief.md",
+    "Inclusive_Chatbot_Interface_Reference.md",
+    "LICENSE",
+    "README.md",
+    "Reusable generation prompt.md",
+    "chatbot_RAG.md",
+    "huggingface/SETUP.md",
+    "huggingface/export-config.json",
+    "huggingface/requirements.txt",
+    "scripts/export_huggingface.py",
+    "scripts/publish_huggingface.py",
+    "tests/test_agent_routes.py",
+    "tests/test_huggingface_sync.py"
+  ],
+  "language": "en-GB",
+  "licence": "MIT",
+  "assets": [
+    {
+      "path": ".github/workflows/huggingface-sync.yml",
+      "title": "Dataset publishing workflow",
+      "summary": "Runs the existing scheduled and manual checks and sync.",
+      "keywords": [
+        "dataset",
+        "publishing",
+        "workflow"
+      ],
+      "topic": "publishing",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "huggingface/SETUP.md"
+      ]
+    },
+    {
+      "path": "AGENTS.md",
+      "title": "Agent instructions",
+      "summary": "Explains repository maintenance, scoped chatbot delivery and accountable review.",
+      "keywords": [
+        "agent",
+        "instructions"
+      ],
+      "topic": "governance",
+      "authority_level": "guidance",
+      "retrieval_priority": 90,
+      "related_documents": [
+        "mcp/README.md"
+      ]
+    },
+    {
+      "path": "Accessible_Branded_Chatbot_Generation_Prompt_Template.md",
+      "title": "Branded chatbot generation prompt template",
+      "summary": "Captures the project inputs and the outputs an implementing agent should produce.",
+      "keywords": [
+        "branded",
+        "chatbot",
+        "generation",
+        "prompt",
+        "template"
+      ],
+      "topic": "implementation",
+      "authority_level": "guidance",
+      "retrieval_priority": 80,
+      "related_documents": [
+        "chatbot_RAG.md"
+      ]
+    },
+    {
+      "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+      "title": "Accessible chatbot delivery methodologies",
+      "summary": "Defines delivery expectations and ownership in M01 through M16.",
+      "keywords": [
+        "accessible",
+        "chatbot",
+        "delivery",
+        "methodologies"
+      ],
+      "topic": "delivery",
+      "authority_level": "guidance",
+      "retrieval_priority": 95,
+      "related_documents": [
+        "mcp/policies/policy_register.yaml"
+      ]
+    },
+    {
+      "path": "Accessible_Chatbot_Testing_Brief.md",
+      "title": "Accessible chatbot testing brief",
+      "summary": "Defines case procedures, user research and the WCAG applicability ledger.",
+      "keywords": [
+        "accessible",
+        "chatbot",
+        "testing",
+        "brief"
+      ],
+      "topic": "verification",
+      "authority_level": "guidance",
+      "retrieval_priority": 95,
+      "related_documents": [
+        "mcp/evidence/evidence_requirements.yaml"
+      ]
+    },
+    {
+      "path": "Inclusive_Chatbot_Interface_Reference.md",
+      "title": "Inclusive chatbot interfaces reference",
+      "summary": "Explains interface behaviour, design rationale and conditional SDK integration.",
+      "keywords": [
+        "inclusive",
+        "chatbot",
+        "interfaces",
+        "reference"
+      ],
+      "topic": "interaction",
+      "authority_level": "guidance",
+      "retrieval_priority": 85,
+      "related_documents": [
+        "Accessible_Chatbot_Delivery_Methodologies.md"
+      ]
+    },
+    {
+      "path": "LICENSE",
+      "title": "Repository licence",
+      "summary": "Contains the repository licence and notices.",
+      "keywords": [
+        "repository",
+        "licence"
+      ],
+      "topic": "licensing",
+      "authority_level": "licence_notice",
+      "retrieval_priority": 0,
+      "related_documents": []
+    },
+    {
+      "path": "README.md",
+      "title": "Repository overview",
+      "summary": "Introduces the repository and its design and evaluation materials.",
+      "keywords": [
+        "repository",
+        "overview"
+      ],
+      "topic": "orientation",
+      "authority_level": "guidance",
+      "retrieval_priority": 50,
+      "related_documents": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "Reusable generation prompt.md",
+      "title": "Reusable generation prompt",
+      "summary": "Supplies the standalone C24 prompt for generation or review.",
+      "keywords": [
+        "reusable",
+        "generation",
+        "prompt"
+      ],
+      "topic": "implementation",
+      "authority_level": "guidance",
+      "retrieval_priority": 80,
+      "related_documents": [
+        "chatbot_RAG.md"
+      ]
+    },
+    {
+      "path": "chatbot_RAG.md",
+      "title": "Compact chatbot design and code guidance",
+      "summary": "Provides C00 through C23 with routes, dependencies and acceptance.",
+      "keywords": [
+        "compact",
+        "chatbot",
+        "design",
+        "and",
+        "code",
+        "guidance"
+      ],
+      "topic": "retrieval",
+      "authority_level": "guidance",
+      "retrieval_priority": 95,
+      "related_documents": [
+        "Accessible_Chatbot_Delivery_Methodologies.md",
+        "Accessible_Chatbot_Testing_Brief.md"
+      ]
+    },
+    {
+      "path": "huggingface/SETUP.md",
+      "title": "Hugging Face setup",
+      "summary": "Explains the existing allowlisted sync workflow.",
+      "keywords": [
+        "hugging",
+        "face",
+        "setup"
+      ],
+      "topic": "publishing",
+      "authority_level": "guidance",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "huggingface/export-config.json"
+      ]
+    },
+    {
+      "path": "huggingface/export-config.json",
+      "title": "Hugging Face export allowlist",
+      "summary": "Specifies approved sources, dataset target and licence fingerprint.",
+      "keywords": [
+        "hugging",
+        "face",
+        "export",
+        "allowlist"
+      ],
+      "topic": "publishing",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "scripts/export_huggingface.py"
+      ]
+    },
+    {
+      "path": "huggingface/requirements.txt",
+      "title": "Publisher dependencies",
+      "summary": "Lists packages for the existing exporter and publisher.",
+      "keywords": [
+        "publisher",
+        "dependencies"
+      ],
+      "topic": "publishing",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "scripts/publish_huggingface.py"
+      ]
+    },
+    {
+      "path": "scripts/export_huggingface.py",
+      "title": "Hugging Face dataset exporter",
+      "summary": "Exports exact approved root document and compact chunk text.",
+      "keywords": [
+        "hugging",
+        "face",
+        "dataset",
+        "exporter"
+      ],
+      "topic": "publishing",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "huggingface/export-config.json"
+      ]
+    },
+    {
+      "path": "scripts/publish_huggingface.py",
+      "title": "Hugging Face dataset publisher",
+      "summary": "Publishes approved outputs to the configured dataset.",
+      "keywords": [
+        "hugging",
+        "face",
+        "dataset",
+        "publisher"
+      ],
+      "topic": "publishing",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "huggingface/SETUP.md"
+      ]
+    },
+    {
+      "path": "tests/test_agent_routes.py",
+      "title": "Existing generation route tests",
+      "summary": "Checks route and dependency integrity for the original prompt.",
+      "keywords": [
+        "existing",
+        "generation",
+        "route",
+        "tests"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "chatbot_RAG.md"
+      ]
+    },
+    {
+      "path": "tests/test_huggingface_sync.py",
+      "title": "Dataset publishing safeguards tests",
+      "summary": "Checks dataset export and publishing safeguards.",
+      "keywords": [
+        "dataset",
+        "publishing",
+        "safeguards",
+        "tests"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "scripts/export_huggingface.py",
+        "scripts/publish_huggingface.py"
+      ]
+    },
+    {
+      "path": "repository_inventory.yaml",
+      "title": "Repository inventory",
+      "summary": "Records asset metadata, scope and inherited identifiers.",
+      "keywords": [
+        "repository",
+        "inventory"
+      ],
+      "topic": "retrieval",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/README.md",
+      "title": "Structured retrieval and training guide",
+      "summary": "Explains JSONL packaging, source preservation and evaluation separation.",
+      "keywords": [
+        "structured",
+        "retrieval",
+        "and",
+        "training",
+        "guide"
+      ],
+      "topic": "retrieval",
+      "authority_level": "guidance",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "mcp/catalogue.py"
+      ]
+    },
+    {
+      "path": "mcp/README.md",
+      "title": "Governance catalogue user guide",
+      "summary": "Explains catalogue use, service exposure and adoption workflow.",
+      "keywords": [
+        "governance",
+        "catalogue",
+        "user",
+        "guide"
+      ],
+      "topic": "orientation",
+      "authority_level": "guidance",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "mcp/catalogue.json"
+      ]
+    },
+    {
+      "path": "mcp/catalogue.json",
+      "title": "Catalogue service manifest",
+      "summary": "Maps resource names to the canonical registers.",
+      "keywords": [
+        "catalogue",
+        "service",
+        "manifest"
+      ],
+      "topic": "interoperability",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "mcp/server.py"
+      ]
+    },
+    {
+      "path": "mcp/catalogue.py",
+      "title": "Local catalogue query, validation and export",
+      "summary": "Queries exact IDs, validates catalogue relations and exports JSONL.",
+      "keywords": [
+        "local",
+        "catalogue",
+        "query",
+        "validation",
+        "and",
+        "export"
+      ],
+      "topic": "interoperability",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "mcp/catalogue.json"
+      ]
+    },
+    {
+      "path": "mcp/server.py",
+      "title": "Read-only MCP server",
+      "summary": "Exposes catalogue lists and exact-ID resources over stdio.",
+      "keywords": [
+        "read-only",
+        "mcp",
+        "server"
+      ],
+      "topic": "interoperability",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "mcp/catalogue.json"
+      ]
+    },
+    {
+      "path": "mcp/requirements.txt",
+      "title": "MCP server dependencies",
+      "summary": "Lists the MCP SDK dependency for the optional server.",
+      "keywords": [
+        "mcp",
+        "server",
+        "dependencies"
+      ],
+      "topic": "interoperability",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "mcp/server.py"
+      ]
+    },
+    {
+      "path": "mcp/policies/policy_register.yaml",
+      "title": "Policy and principle register",
+      "summary": "Represents the sixteen sourced policy topics and their underlying principles.",
+      "keywords": [
+        "policy",
+        "and",
+        "principle",
+        "register"
+      ],
+      "topic": "governance",
+      "authority_level": "guidance",
+      "retrieval_priority": 100,
+      "related_documents": [
+        "Accessible_Chatbot_Delivery_Methodologies.md"
+      ]
+    },
+    {
+      "path": "mcp/policies/agent_behaviour.yaml",
+      "title": "Agent behaviour and authority rules",
+      "summary": "Defines authority, confidence, source handling, privacy and escalation.",
+      "keywords": [
+        "agent",
+        "behaviour",
+        "and",
+        "authority",
+        "rules"
+      ],
+      "topic": "governance",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "mcp/controls/control_register.yaml",
+      "title": "Control and requirement register",
+      "summary": "Represents scoped, traceable controls and associates each with tests.",
+      "keywords": [
+        "control",
+        "and",
+        "requirement",
+        "register"
+      ],
+      "topic": "controls",
+      "authority_level": "guidance",
+      "retrieval_priority": 100,
+      "related_documents": [
+        "chatbot_RAG.md",
+        "Accessible_Chatbot_Delivery_Methodologies.md"
+      ]
+    },
+    {
+      "path": "mcp/risks/risk_register.yaml",
+      "title": "Candidate risk register",
+      "summary": "Links candidate risk events to mitigating controls.",
+      "keywords": [
+        "candidate",
+        "risk",
+        "register"
+      ],
+      "topic": "risks",
+      "authority_level": "guidance",
+      "retrieval_priority": 80,
+      "related_documents": [
+        "mcp/controls/control_register.yaml"
+      ]
+    },
+    {
+      "path": "mcp/evidence/evidence_requirements.yaml",
+      "title": "Evidence requirements",
+      "summary": "Specifies expected outcomes, required methods and observations for T and U cases.",
+      "keywords": [
+        "evidence",
+        "requirements"
+      ],
+      "topic": "evidence",
+      "authority_level": "guidance",
+      "retrieval_priority": 80,
+      "related_documents": [
+        "Accessible_Chatbot_Testing_Brief.md"
+      ]
+    },
+    {
+      "path": "mcp/evidence/project_record.schema.json",
+      "title": "Adopting project record schema",
+      "summary": "Defines project evidence, decision, exception and review records.",
+      "keywords": [
+        "adopting",
+        "project",
+        "record",
+        "schema"
+      ],
+      "topic": "evidence",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "mcp/evidence/evidence_requirements.yaml"
+      ]
+    },
+    {
+      "path": "mcp/ontology/accessibility_ontology.yaml",
+      "title": "Accessibility agent ontology",
+      "summary": "Defines domain entities and their relationships.",
+      "keywords": [
+        "accessibility",
+        "agent",
+        "ontology"
+      ],
+      "topic": "ontology",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "mcp/catalogue.json"
+      ]
+    },
+    {
+      "path": "mcp/prompts/governance-evaluations.yaml",
+      "title": "Governance agent evaluation prompts",
+      "summary": "Specifies mandatory evaluation prompts, expectations and fixtures.",
+      "keywords": [
+        "governance",
+        "agent",
+        "evaluation",
+        "prompts"
+      ],
+      "topic": "evaluation",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "mcp/policies/agent_behaviour.yaml"
+      ]
+    },
+    {
+      "path": "tests/test_governance_catalogue.py",
+      "title": "Catalogue contract tests",
+      "summary": "Checks the data contracts for the ten governance evaluations.",
+      "keywords": [
+        "catalogue",
+        "contract",
+        "tests"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "mcp/prompts/governance-evaluations.yaml"
+      ]
+    }
+  ],
+  "source_index": {
+    "methodology_requirements": [
+      {
+        "id": "M01",
+        "title": "Define scope, responsibilities and evidence",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M02",
+        "title": "Design complete interactions before implementation",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M03",
+        "title": "Provide a discoverable and controllable entry point",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M04",
+        "title": "Choose the correct container and focus behaviour",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M05",
+        "title": "Make input predictable across interaction modes",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M06",
+        "title": "Separate transcript reading from new-message delivery",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M07",
+        "title": "Allocate one announcement owner per event",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M08",
+        "title": "Design visual adaptation as part of the system",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M09",
+        "title": "Support understanding without unnecessary disclosure",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M10",
+        "title": "Make failure and time pressure recoverable",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M11",
+        "title": "Govern cards, media and generated artifacts",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M12",
+        "title": "Provide voice choice and accessible service handoff",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M13",
+        "title": "Protect privacy and sustain the host journey",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M14",
+        "title": "Verify through complementary methods",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M15",
+        "title": "Release with accountable decisions",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M16",
+        "title": "Improve using task outcomes and lived experience",
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      }
+    ],
+    "test_and_research_cases": [
+      {
+        "id": "T01",
+        "title": "Find and identify the service",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T02",
+        "title": "No unsolicited interruption",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T03",
+        "title": "Embedded panel opening and exit",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T04",
+        "title": "Modal entry and containment",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T05",
+        "title": "Close and restore focus",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T06",
+        "title": "Breakpoint and iframe boundaries",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T07",
+        "title": "Host navigation and competing overlays",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T08",
+        "title": "Composer name and instructions",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T09",
+        "title": "Send, new lines and text composition",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T10",
+        "title": "Suggested prompts",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T11",
+        "title": "Keyboard operation and shortcut conflicts",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T12",
+        "title": "Voice control, switch access and label matching",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T13",
+        "title": "Pointer, touch and gesture alternatives",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T14",
+        "title": "Message structure and chronology",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T15",
+        "title": "Efficient history and composer navigation",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T16",
+        "title": "Preserve reading position on arrival",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T17",
+        "title": "Long history and virtualisation",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T18",
+        "title": "Announcement ownership and duplication",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T19",
+        "title": "Progress and response completion",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T20",
+        "title": "Streaming, rapid answers and bursts",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T21",
+        "title": "Stop and regenerate",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T22",
+        "title": "Errors, alerts and announcement priority",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T23",
+        "title": "Text contrast and meaningful non-text contrast",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T24",
+        "title": "Colour-independent meaning",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T25",
+        "title": "Visible and unobscured focus",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T26",
+        "title": "Text resize",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T27",
+        "title": "Reflow and zoom",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T28",
+        "title": "Text spacing overrides",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T29",
+        "title": "Forced colours and user themes",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T30",
+        "title": "Motion, automatic updates and flashing",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T31",
+        "title": "Mobile viewport, keyboard and orientation",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T32",
+        "title": "Understandable prompts and AI limits",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T33",
+        "title": "Links, headings and language",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T34",
+        "title": "Disclosures and hover content",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T35",
+        "title": "Cards and nested controls",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T36",
+        "title": "Images, charts and tables",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T37",
+        "title": "Generated markup and unsupported formats",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T38",
+        "title": "Upload lifecycle",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T39",
+        "title": "Downloads and transcript export",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T40",
+        "title": "Validation and correction",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T41",
+        "title": "Delivery failure and duplicate prevention",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T42",
+        "title": "Outage and reconnect",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T43",
+        "title": "Session warning and extension",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T44",
+        "title": "Expiry, reauthentication and draft policy",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T45",
+        "title": "Accessible authentication and redundant entry",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T46",
+        "title": "Consequential actions",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T47",
+        "title": "Close, end, clear and new conversation",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T48",
+        "title": "Voice input and permission recovery",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T49",
+        "title": "Audio output and media alternatives",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T50",
+        "title": "Human handoff and unavailable service",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T51",
+        "title": "Privacy, consent and deletion",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T52",
+        "title": "Chat unavailable and progressive fallback",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T53",
+        "title": "Automated state coverage",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T54",
+        "title": "Full-page and complete-process review",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T55",
+        "title": "SDK, model and host-change regression",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T56",
+        "title": "Release controls and rollback",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T57",
+        "title": "Accessible feedback and continuous review",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "U01",
+        "title": "Discover help and understand the service",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "U02",
+        "title": "Ask, understand and act",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "U03",
+        "title": "Review while a new message arrives",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "U04",
+        "title": "Recover from a mistake or interruption",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "U05",
+        "title": "Use preferred modes and presentation",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "U06",
+        "title": "Obtain further help and report a barrier",
+        "path": "Accessible_Chatbot_Testing_Brief.md"
+      }
+    ],
+    "retrieval_concepts": [
+      {
+        "id": "C00",
+        "title": "Retrieval and generation contract",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C01",
+        "title": "Scope, inclusion and accountability",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C02",
+        "title": "Component and state contract",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C03",
+        "title": "Launcher and embedded/non-modal container",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C04",
+        "title": "Modal, iframe and host integration",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C05",
+        "title": "Composer and all input modes",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C06",
+        "title": "Transcript, history and regenerated answers",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C07",
+        "title": "Announcement ownership and event policy",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C08",
+        "title": "Streaming, stop and asynchronous races",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C09",
+        "title": "Visual tokens, size and responsive layout",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C10",
+        "title": "Motion, updates and sensory safety",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C11",
+        "title": "Language, cognition, disclosure and trust",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C12",
+        "title": "Errors, delivery uncertainty and recovery",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C13",
+        "title": "Time limits, authentication and consequential actions",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C14",
+        "title": "Controlled renderer, cards and rich content",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C15",
+        "title": "Uploads, downloads and exports",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C16",
+        "title": "Optional voice and audio",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C17",
+        "title": "Human handoff and alternative support",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C18",
+        "title": "Vendor/SDK integration",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C19",
+        "title": "Privacy and resilient host journey",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C20",
+        "title": "Verification and release gate",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C21",
+        "title": "Test matrix and stress fixtures",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C22",
+        "title": "Research and continuous improvement",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C23",
+        "title": "Retrieval router and source traceability",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C24",
+        "title": "Reusable generation prompt",
+        "path": "Reusable generation prompt.md"
+      }
+    ]
+  },
+  "frameworks": [
+    {
+      "name": "WCAG 2.2 A/AA applicability ledger",
+      "authority": "standards",
+      "path": "Accessible_Chatbot_Testing_Brief.md"
+    },
+    {
+      "name": "Double FW delivery methodologies and testing brief",
+      "authority": "guidance",
+      "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+    },
+    {
+      "name": "WAI-ARIA Authoring Practices and W3C informative techniques",
+      "authority": "guidance",
+      "path": "Inclusive_Chatbot_Interface_Reference.md"
+    }
+  ]
+}

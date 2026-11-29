@@ -1,0 +1,933 @@
+[
+  {
+    "id": "Policy-001",
+    "type": "policy",
+    "title": "Scope and accountability",
+    "description": "Record the complete journey, applicable obligations, the technology in scope and the people accountable for delivery.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 15,
+        "end_line": 25,
+        "heading": "# 2\\. M01 — Define scope, responsibilities and evidence",
+        "section_sha256": "dd67a5ab107a0cffd72645687ad46c3519fddd1337aba8c0ed2dcb7a1525dbfb",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L15-L25"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T54"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "ACC-001"
+    ],
+    "principle": {
+      "id": "Principle-001",
+      "statement": "Record the complete journey, applicable obligations, the technology in scope and the people accountable for delivery."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M01",
+    "control_ids": [
+      "ACC-001"
+    ]
+  },
+  {
+    "id": "Policy-002",
+    "type": "policy",
+    "title": "Interaction design",
+    "description": "Specify visible and nonvisual behaviour and agree how the interface handles state changes and recovery.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 27,
+        "end_line": 35,
+        "heading": "# 3\\. M02 — Design complete interactions before implementation",
+        "section_sha256": "85b439032a571f475d5cfd1b2f55897f1a710010e713ba2fe02630f6d3e9adf5",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L27-L35"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T19",
+      "T20",
+      "T21",
+      "T41",
+      "T47"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-002",
+      "Control-010"
+    ],
+    "principle": {
+      "id": "Principle-002",
+      "statement": "Specify visible and nonvisual behaviour and agree how the interface handles state changes and recovery."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M02",
+    "control_ids": [
+      "Control-002",
+      "Control-010"
+    ]
+  },
+  {
+    "id": "Policy-003",
+    "type": "policy",
+    "title": "Discovery and opening",
+    "description": "Make chat easy to find and deliberate to open while keeping host tasks available.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 37,
+        "end_line": 43,
+        "heading": "# 4\\. M03 — Provide a discoverable and controllable entry point",
+        "section_sha256": "26043822d5cb5d985c90c9d6b21dde232b413a344f5b36c7760c9c8007ed5f63",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L37-L43"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T01",
+      "T02",
+      "U01"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-004"
+    ],
+    "principle": {
+      "id": "Principle-003",
+      "statement": "Make chat easy to find and deliberate to open while keeping host tasks available."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M03",
+    "control_ids": [
+      "Control-004"
+    ]
+  },
+  {
+    "id": "Policy-004",
+    "type": "policy",
+    "title": "Container and focus",
+    "description": "Choose the container according to the interaction and verify focus in the integrated host.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 45,
+        "end_line": 53,
+        "heading": "# 5\\. M04 — Choose the correct container and focus behaviour",
+        "section_sha256": "025c0a3d7c56f7847a3438f9936a4bbabfcb78a84dc09f2a927e87fd9e50a40d",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L45-L53"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-005",
+      "Control-006"
+    ],
+    "principle": {
+      "id": "Principle-004",
+      "statement": "Choose the container according to the interaction and verify focus in the integrated host."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M04",
+    "control_ids": [
+      "Control-005",
+      "Control-006"
+    ]
+  },
+  {
+    "id": "Policy-005",
+    "type": "policy",
+    "title": "Input",
+    "description": "Provide predictable editing and submission across supported input modes.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 55,
+        "end_line": 61,
+        "heading": "# 6\\. M05 — Make input predictable across interaction modes",
+        "section_sha256": "abc646ad4912deae98b7247b5e197e9f2b1a651a49383790e7ccea226a75cea3",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L55-L61"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "U05"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-007",
+      "Control-008"
+    ],
+    "principle": {
+      "id": "Principle-005",
+      "statement": "Provide predictable editing and submission across supported input modes."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M05",
+    "control_ids": [
+      "Control-007",
+      "Control-008"
+    ]
+  },
+  {
+    "id": "Policy-006",
+    "type": "policy",
+    "title": "Transcript review",
+    "description": "Keep conversation history structured and preserve the user's position during updates.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 63,
+        "end_line": 71,
+        "heading": "# 7\\. M06 — Separate transcript reading from new-message delivery",
+        "section_sha256": "e651f42e97bd0b7e875d0cf0a17d6eded3e16d0aaf42563166ef59e1428cc184",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L63-L71"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T14",
+      "T15",
+      "T16",
+      "T17",
+      "T21",
+      "U03"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-009"
+    ],
+    "principle": {
+      "id": "Principle-006",
+      "statement": "Keep conversation history structured and preserve the user's position during updates."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M06",
+    "control_ids": [
+      "Control-009"
+    ]
+  },
+  {
+    "id": "Policy-007",
+    "type": "policy",
+    "title": "Announcements",
+    "description": "Assign responsibility for each event and verify persistent feedback and actual spoken output.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 73,
+        "end_line": 93,
+        "heading": "# 8\\. M07 — Allocate one announcement owner per event",
+        "section_sha256": "8521832f9ccf6916b9a32af38bb463a18e228383bccaaad1bd63cbf45f850795",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L73-L93"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T06",
+      "T07",
+      "T15",
+      "T18",
+      "T20",
+      "T22",
+      "T55",
+      "U03"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-003",
+      "Control-030"
+    ],
+    "principle": {
+      "id": "Principle-007",
+      "statement": "Assign responsibility for each event and verify persistent feedback and actual spoken output."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M07",
+    "control_ids": [
+      "Control-003",
+      "Control-030"
+    ]
+  },
+  {
+    "id": "Policy-008",
+    "type": "policy",
+    "title": "Visual and sensory adaptation",
+    "description": "Support user presentation preferences and assess the applicable visual and sensory criteria.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 95,
+        "end_line": 103,
+        "heading": "# 9\\. M08 — Design visual adaptation as part of the system",
+        "section_sha256": "b1aad6b26de590e0d4d2f6aa6567c1fdc8afe7f33e4be6399f28965d4433d172",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L95-L103"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T23",
+      "T24",
+      "T25",
+      "T26",
+      "T27",
+      "T28",
+      "T29",
+      "T30",
+      "T31"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-011",
+      "Control-012",
+      "Control-013"
+    ],
+    "principle": {
+      "id": "Principle-008",
+      "statement": "Support user presentation preferences and assess the applicable visual and sensory criteria."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M08",
+    "control_ids": [
+      "Control-011",
+      "Control-012",
+      "Control-013"
+    ]
+  },
+  {
+    "id": "Policy-009",
+    "type": "policy",
+    "title": "Understanding and disclosure",
+    "description": "Support comprehension and communicate AI identity and limits without requiring disability disclosure.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 105,
+        "end_line": 113,
+        "heading": "# 10\\. M09 — Support understanding without unnecessary disclosure",
+        "section_sha256": "89a63768a4db04f70a2836c38629597582f147c7b8ff0b2d30dd75d6669430eb",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L105-L113"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T32",
+      "T33",
+      "T34",
+      "T51",
+      "U02"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "content_design_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-014",
+      "Control-015"
+    ],
+    "principle": {
+      "id": "Principle-009",
+      "statement": "Support comprehension and communicate AI identity and limits without requiring disability disclosure."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M09",
+    "control_ids": [
+      "Control-014",
+      "Control-015"
+    ]
+  },
+  {
+    "id": "Policy-010",
+    "type": "policy",
+    "title": "Errors, time and recovery",
+    "description": "Support correction and recovery and safeguard applicable consequential actions.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 115,
+        "end_line": 123,
+        "heading": "# 11\\. M10 — Make failure and time pressure recoverable",
+        "section_sha256": "335fc0eec88e33bd4f1cbd8e2c93dc6f9845add37afd2aeff0d27738d0eedb9a",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L115-L123"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T22",
+      "T40",
+      "T41",
+      "T42",
+      "T43",
+      "T44",
+      "T45",
+      "T46",
+      "T47",
+      "U04"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-016",
+      "Control-017",
+      "Control-018",
+      "Control-019"
+    ],
+    "principle": {
+      "id": "Principle-010",
+      "statement": "Support correction and recovery and safeguard applicable consequential actions."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M10",
+    "control_ids": [
+      "Control-016",
+      "Control-017",
+      "Control-018",
+      "Control-019"
+    ]
+  },
+  {
+    "id": "Policy-011",
+    "type": "policy",
+    "title": "Generated content",
+    "description": "Use a controlled renderer and give rich content and shipped artifacts their own verification.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 125,
+        "end_line": 131,
+        "heading": "# 12\\. M11 — Govern cards, media and generated artifacts",
+        "section_sha256": "a9d11428e259ea71935e797a70aeae77cd064e460970850ba5a030ac934aa1f5",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L125-L131"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T35",
+      "T36",
+      "T37",
+      "T38",
+      "T39",
+      "T49"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-020",
+      "Control-021",
+      "Control-022"
+    ],
+    "principle": {
+      "id": "Principle-011",
+      "statement": "Use a controlled renderer and give rich content and shipped artifacts their own verification."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M11",
+    "control_ids": [
+      "Control-020",
+      "Control-021",
+      "Control-022"
+    ]
+  },
+  {
+    "id": "Policy-012",
+    "type": "policy",
+    "title": "Voice and handoff",
+    "description": "Support equivalent tasks across modes and verify any handoff with the receiving service.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 133,
+        "end_line": 137,
+        "heading": "# 13\\. M12 — Provide voice choice and accessible service handoff",
+        "section_sha256": "89998ec64718f72212a061753065ef608a46d17b034f94ac47431fd1e15fde4b",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L133-L137"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T48",
+      "T49",
+      "T50",
+      "U05",
+      "U06"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "service_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-023",
+      "Control-024"
+    ],
+    "principle": {
+      "id": "Principle-012",
+      "statement": "Support equivalent tasks across modes and verify any handoff with the receiving service."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M12",
+    "control_ids": [
+      "Control-023",
+      "Control-024"
+    ]
+  },
+  {
+    "id": "Policy-013",
+    "type": "policy",
+    "title": "Privacy and host resilience",
+    "description": "Define data handling and retain an accessible route if chat fails.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 139,
+        "end_line": 143,
+        "heading": "# 14\\. M13 — Protect privacy and sustain the host journey",
+        "section_sha256": "ec496f0634f122191e2cfa175de69e6d3c788c42ca3aa9d9305b3a3f2e682a32",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L139-L143"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T07",
+      "T42",
+      "T44",
+      "T51",
+      "T52"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-025",
+      "Control-026"
+    ],
+    "principle": {
+      "id": "Principle-013",
+      "statement": "Define data handling and retain an accessible route if chat fails."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M13",
+    "control_ids": [
+      "Control-025",
+      "Control-026"
+    ]
+  },
+  {
+    "id": "Policy-014",
+    "type": "policy",
+    "title": "Verification",
+    "description": "Plan complementary verification and distinguish coverage, findings and evidence gaps.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 145,
+        "end_line": 151,
+        "heading": "# 15\\. M14 — Verify through complementary methods",
+        "section_sha256": "9002be75003c693f2ebe29c1b747e4f7e829bcf2efbe1a67088c1a5e813b16d4",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L145-L151"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T53",
+      "T54",
+      "T55"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-027"
+    ],
+    "principle": {
+      "id": "Principle-014",
+      "statement": "Plan complementary verification and distinguish coverage, findings and evidence gaps."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M14",
+    "control_ids": [
+      "Control-027"
+    ]
+  },
+  {
+    "id": "Policy-015",
+    "type": "policy",
+    "title": "Release governance",
+    "description": "Use scoped evidence and accountable human review for release decisions and rollback.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 153,
+        "end_line": 157,
+        "heading": "# 16\\. M15 — Release with accountable decisions",
+        "section_sha256": "7e13a0447e9bc071677b0634032b002f58ff1f09f80c8fc6469adeca6caf1474",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L153-L157"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T55",
+      "T56"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-028"
+    ],
+    "principle": {
+      "id": "Principle-015",
+      "statement": "Use scoped evidence and accountable human review for release decisions and rollback."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M15",
+    "control_ids": [
+      "Control-028"
+    ]
+  },
+  {
+    "id": "Policy-016",
+    "type": "policy",
+    "title": "Continuous improvement",
+    "description": "Use consented signals and research and address harm found in affected groups.",
+    "source": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 159,
+        "end_line": 165,
+        "heading": "# 17\\. M16 — Improve using task outcomes and lived experience",
+        "section_sha256": "0f4494042b0772586acd6b658ee454e63a1ce13847f7d0b05b9a6d61dc466a5c",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L159-L165"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T57",
+      "U01",
+      "U02",
+      "U03",
+      "U04",
+      "U05",
+      "U06"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-029"
+    ],
+    "principle": {
+      "id": "Principle-016",
+      "statement": "Use consented signals and research and address harm found in affected groups."
+    },
+    "adoption_status": "proposed_for_adoption",
+    "methodology_id": "M16",
+    "control_ids": [
+      "Control-029"
+    ]
+  }
+]

@@ -1,0 +1,1843 @@
+[
+  {
+    "id": "Risk-001",
+    "type": "risk",
+    "title": "Complete-process applicability",
+    "description": "A widget-only review misses barriers in the wider service.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 17,
+        "end_line": 27,
+        "heading": "C01 | Scope, inclusion and accountability",
+        "section_sha256": "a690cbd5768f6e31d0f5b5af9589d621f2c81388d6a991054cc915db193fdd15",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L17-L27"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 15,
+        "end_line": 25,
+        "heading": "# 2\\. M01 — Define scope, responsibilities and evidence",
+        "section_sha256": "dd67a5ab107a0cffd72645687ad46c3519fddd1337aba8c0ed2dcb7a1525dbfb",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L15-L25"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T54"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "ACC-001",
+      "Policy-001"
+    ],
+    "mitigated_by": [
+      "ACC-001"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-002",
+    "type": "risk",
+    "title": "Interaction state transitions",
+    "description": "Users lose context or mistake a failed answer for a failed send.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 29,
+        "end_line": 39,
+        "heading": "C02 | Component and state contract",
+        "section_sha256": "7fe9a7cfb424b0961cdfea2cc09f3e6cdad3343749bfc1cae46a655afc72aa41",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L29-L39"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 27,
+        "end_line": 35,
+        "heading": "# 3\\. M02 — Design complete interactions before implementation",
+        "section_sha256": "85b439032a571f475d5cfd1b2f55897f1a710010e713ba2fe02630f6d3e9adf5",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L27-L35"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T19",
+      "T21",
+      "T41",
+      "T47"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-002",
+      "Policy-002"
+    ],
+    "mitigated_by": [
+      "Control-002"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-003",
+    "type": "risk",
+    "title": "Announcement ownership",
+    "description": "Duplicate, missing or excessive announcements interrupt or exclude users.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 83,
+        "end_line": 103,
+        "heading": "C07 | Announcement ownership and event policy",
+        "section_sha256": "192e746e687df99ce709d7088e3d9a85d0f4398b406cc83f7067179f662d35ad",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L83-L103"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 73,
+        "end_line": 93,
+        "heading": "# 8\\. M07 — Allocate one announcement owner per event",
+        "section_sha256": "8521832f9ccf6916b9a32af38bb463a18e228383bccaaad1bd63cbf45f850795",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L73-L93"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T18",
+      "T20",
+      "T22",
+      "U03"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-003",
+      "Policy-007"
+    ],
+    "mitigated_by": [
+      "Control-003"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-004",
+    "type": "risk",
+    "title": "Discoverable, deliberate entry",
+    "description": "Unexpected opening or focus movement disrupts the host task.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 41,
+        "end_line": 49,
+        "heading": "C03 | Launcher and embedded/non-modal container",
+        "section_sha256": "ec2fb941254aba57d5d6a1d36f1e9c15009b3040072a27448bfb92e2f2a6bfac",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L41-L49"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 37,
+        "end_line": 43,
+        "heading": "# 4\\. M03 — Provide a discoverable and controllable entry point",
+        "section_sha256": "26043822d5cb5d985c90c9d6b21dde232b413a344f5b36c7760c9c8007ed5f63",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L37-L43"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T01",
+      "T02",
+      "U01"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-004",
+      "Policy-003"
+    ],
+    "mitigated_by": [
+      "Control-004"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-005",
+    "type": "risk",
+    "title": "Non-modal keyboard exit",
+    "description": "A non-modal chat traps keyboard focus or blocks the host.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 41,
+        "end_line": 49,
+        "heading": "C03 | Launcher and embedded/non-modal container",
+        "section_sha256": "ec2fb941254aba57d5d6a1d36f1e9c15009b3040072a27448bfb92e2f2a6bfac",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L41-L49"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 45,
+        "end_line": 53,
+        "heading": "# 5\\. M04 — Choose the correct container and focus behaviour",
+        "section_sha256": "025c0a3d7c56f7847a3438f9936a4bbabfcb78a84dc09f2a927e87fd9e50a40d",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L45-L53"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T03",
+      "T05",
+      "T07"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-005",
+      "Policy-004"
+    ],
+    "mitigated_by": [
+      "Control-005"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-006",
+    "type": "risk",
+    "title": "Modal focus behaviour",
+    "description": "Users lose their place or interact with content behind the modal.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 51,
+        "end_line": 59,
+        "heading": "C04 | Modal, iframe and host integration",
+        "section_sha256": "910d10e47b5750207b1b4d4818c303f130cedcbff2aa1c2d1e49fe9a4af9cad5",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L51-L59"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 45,
+        "end_line": 53,
+        "heading": "# 5\\. M04 — Choose the correct container and focus behaviour",
+        "section_sha256": "025c0a3d7c56f7847a3438f9936a4bbabfcb78a84dc09f2a927e87fd9e50a40d",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L45-L53"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T04",
+      "T05",
+      "T06"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-006",
+      "Policy-004"
+    ],
+    "mitigated_by": [
+      "Control-006"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-007",
+    "type": "risk",
+    "title": "Predictable message composition",
+    "description": "Editing or choosing a candidate sends an unintended message.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 61,
+        "end_line": 69,
+        "heading": "C05 | Composer and all input modes",
+        "section_sha256": "bcb1d1ad05861f7a2cfa179c7ec4fb24174b2a6e3210ea0e58eb5c8030c066f1",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L61-L69"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 55,
+        "end_line": 61,
+        "heading": "# 6\\. M05 — Make input predictable across interaction modes",
+        "section_sha256": "abc646ad4912deae98b7247b5e197e9f2b1a651a49383790e7ccea226a75cea3",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L55-L61"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T08",
+      "T09",
+      "T10"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-007",
+      "Policy-005"
+    ],
+    "mitigated_by": [
+      "Control-007"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-008",
+    "type": "risk",
+    "title": "Alternative input operation",
+    "description": "Some users cannot operate chat controls independently.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 61,
+        "end_line": 69,
+        "heading": "C05 | Composer and all input modes",
+        "section_sha256": "bcb1d1ad05861f7a2cfa179c7ec4fb24174b2a6e3210ea0e58eb5c8030c066f1",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L61-L69"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 55,
+        "end_line": 61,
+        "heading": "# 6\\. M05 — Make input predictable across interaction modes",
+        "section_sha256": "abc646ad4912deae98b7247b5e197e9f2b1a651a49383790e7ccea226a75cea3",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L55-L61"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T11",
+      "T12",
+      "T13",
+      "U05"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-008",
+      "Policy-005"
+    ],
+    "mitigated_by": [
+      "Control-008"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-009",
+    "type": "risk",
+    "title": "Stable transcript review",
+    "description": "Users lose their place or cannot review answers.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 71,
+        "end_line": 81,
+        "heading": "C06 | Transcript, history and regenerated answers",
+        "section_sha256": "e308d0a631aad6e89595f7246893a6a1f78b927cce7bdddaea5dced028e46af3",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L71-L81"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 63,
+        "end_line": 71,
+        "heading": "# 7\\. M06 — Separate transcript reading from new-message delivery",
+        "section_sha256": "e651f42e97bd0b7e875d0cf0a17d6eded3e16d0aaf42563166ef59e1428cc184",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L63-L71"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T14",
+      "T15",
+      "T16",
+      "T17",
+      "T21",
+      "U03"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-009",
+      "Policy-006"
+    ],
+    "mitigated_by": [
+      "Control-009"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-010",
+    "type": "risk",
+    "title": "Generation and cancellation",
+    "description": "An unfinished answer appears complete or generation seems to continue indefinitely.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 105,
+        "end_line": 113,
+        "heading": "C08 | Streaming, stop and asynchronous races",
+        "section_sha256": "26132301c437f81539ae9d2f5771fc28b9ee7d8b3f07d29f89505f238308b9aa",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L105-L113"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 27,
+        "end_line": 35,
+        "heading": "# 3\\. M02 — Design complete interactions before implementation",
+        "section_sha256": "85b439032a571f475d5cfd1b2f55897f1a710010e713ba2fe02630f6d3e9adf5",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L27-L35"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T19",
+      "T20",
+      "T21"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-010",
+      "Policy-002"
+    ],
+    "mitigated_by": [
+      "Control-010"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-011",
+    "type": "risk",
+    "title": "Contrast and colour-independent meaning",
+    "description": "Text or state information becomes imperceptible.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 115,
+        "end_line": 125,
+        "heading": "C09 | Visual tokens, size and responsive layout",
+        "section_sha256": "b3be287ee3175405783aa3debc15a2636e14fc396eb5498638caa92b24cf3000",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L115-L125"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 95,
+        "end_line": 103,
+        "heading": "# 9\\. M08 — Design visual adaptation as part of the system",
+        "section_sha256": "b1aad6b26de590e0d4d2f6aa6567c1fdc8afe7f33e4be6399f28965d4433d172",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L95-L103"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T23",
+      "T24"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-011",
+      "Policy-008"
+    ],
+    "mitigated_by": [
+      "Control-011"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-012",
+    "type": "risk",
+    "title": "Layout and visual adaptation",
+    "description": "Zoom, preferences or overlays hide essential information or controls.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 115,
+        "end_line": 125,
+        "heading": "C09 | Visual tokens, size and responsive layout",
+        "section_sha256": "b3be287ee3175405783aa3debc15a2636e14fc396eb5498638caa92b24cf3000",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L115-L125"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 95,
+        "end_line": 103,
+        "heading": "# 9\\. M08 — Design visual adaptation as part of the system",
+        "section_sha256": "b1aad6b26de590e0d4d2f6aa6567c1fdc8afe7f33e4be6399f28965d4433d172",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L95-L103"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T25",
+      "T26",
+      "T27",
+      "T28",
+      "T29",
+      "T31"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-012",
+      "Policy-008"
+    ],
+    "mitigated_by": [
+      "Control-012"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-013",
+    "type": "risk",
+    "title": "Motion and flashing",
+    "description": "Motion prevents use or flashing creates harm.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 127,
+        "end_line": 133,
+        "heading": "C10 | Motion, updates and sensory safety",
+        "section_sha256": "51edfd50d7178e9574b1684ae4cc32593faabd4e2b649dfefafc2e17a17f6906",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L127-L133"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 95,
+        "end_line": 103,
+        "heading": "# 9\\. M08 — Design visual adaptation as part of the system",
+        "section_sha256": "b1aad6b26de590e0d4d2f6aa6567c1fdc8afe7f33e4be6399f28965d4433d172",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L95-L103"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T30"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-013",
+      "Policy-008"
+    ],
+    "mitigated_by": [
+      "Control-013"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-014",
+    "type": "risk",
+    "title": "Comprehension and AI limits",
+    "description": "Users misunderstand the response, available support or consequences.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 135,
+        "end_line": 145,
+        "heading": "C11 | Language, cognition, disclosure and trust",
+        "section_sha256": "7b45720f621adec9999f5a009421a2499e0c5096266f742d43fc03f5affbf80b",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L135-L145"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 105,
+        "end_line": 113,
+        "heading": "# 10\\. M09 — Support understanding without unnecessary disclosure",
+        "section_sha256": "89a63768a4db04f70a2836c38629597582f147c7b8ff0b2d30dd75d6669430eb",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L105-L113"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T32",
+      "T33",
+      "T34",
+      "U02"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "content_design_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-014",
+      "Policy-009"
+    ],
+    "mitigated_by": [
+      "Control-014"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-015",
+    "type": "risk",
+    "title": "Adaptation without disability inference",
+    "description": "People are profiled or must disclose disability to obtain support.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 135,
+        "end_line": 145,
+        "heading": "C11 | Language, cognition, disclosure and trust",
+        "section_sha256": "7b45720f621adec9999f5a009421a2499e0c5096266f742d43fc03f5affbf80b",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L135-L145"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 105,
+        "end_line": 113,
+        "heading": "# 10\\. M09 — Support understanding without unnecessary disclosure",
+        "section_sha256": "89a63768a4db04f70a2836c38629597582f147c7b8ff0b2d30dd75d6669430eb",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L105-L113"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T32",
+      "T51"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "content_design_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-015",
+      "Policy-009"
+    ],
+    "mitigated_by": [
+      "Control-015"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-016",
+    "type": "risk",
+    "title": "Failure recovery",
+    "description": "People lose work or repeat a transaction with an unknown outcome.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 147,
+        "end_line": 155,
+        "heading": "C12 | Errors, delivery uncertainty and recovery",
+        "section_sha256": "06a9ddb06ac921bed6e304d7d3ede69133a0c08b157ddbb5c710be3a2cb2be42",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L147-L155"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 115,
+        "end_line": 123,
+        "heading": "# 11\\. M10 — Make failure and time pressure recoverable",
+        "section_sha256": "335fc0eec88e33bd4f1cbd8e2c93dc6f9845add37afd2aeff0d27738d0eedb9a",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L115-L123"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T22",
+      "T40",
+      "T41",
+      "T42",
+      "U04"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-016",
+      "Policy-010"
+    ],
+    "mitigated_by": [
+      "Control-016"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-017",
+    "type": "risk",
+    "title": "Timeout and expiry",
+    "description": "Users run out of time and lose access or work.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 157,
+        "end_line": 167,
+        "heading": "C13 | Time limits, authentication and consequential actions",
+        "section_sha256": "f96bc3db35c836ccbea85e568402da7713fa4685e402fa6d616d1e2c7a8553ba",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L157-L167"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 115,
+        "end_line": 123,
+        "heading": "# 11\\. M10 — Make failure and time pressure recoverable",
+        "section_sha256": "335fc0eec88e33bd4f1cbd8e2c93dc6f9845add37afd2aeff0d27738d0eedb9a",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L115-L123"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T43",
+      "T44"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-017",
+      "Policy-010"
+    ],
+    "mitigated_by": [
+      "Control-017"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-018",
+    "type": "risk",
+    "title": "Accessible authentication",
+    "description": "Authentication excludes users before they can complete the task.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 157,
+        "end_line": 167,
+        "heading": "C13 | Time limits, authentication and consequential actions",
+        "section_sha256": "f96bc3db35c836ccbea85e568402da7713fa4685e402fa6d616d1e2c7a8553ba",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L157-L167"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 115,
+        "end_line": 123,
+        "heading": "# 11\\. M10 — Make failure and time pressure recoverable",
+        "section_sha256": "335fc0eec88e33bd4f1cbd8e2c93dc6f9845add37afd2aeff0d27738d0eedb9a",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L115-L123"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T45"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-018",
+      "Policy-010"
+    ],
+    "mitigated_by": [
+      "Control-018"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-019",
+    "type": "risk",
+    "title": "Consequential actions",
+    "description": "An irreversible or consequential action is executed without meaningful control.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 157,
+        "end_line": 167,
+        "heading": "C13 | Time limits, authentication and consequential actions",
+        "section_sha256": "f96bc3db35c836ccbea85e568402da7713fa4685e402fa6d616d1e2c7a8553ba",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L157-L167"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 115,
+        "end_line": 123,
+        "heading": "# 11\\. M10 — Make failure and time pressure recoverable",
+        "section_sha256": "335fc0eec88e33bd4f1cbd8e2c93dc6f9845add37afd2aeff0d27738d0eedb9a",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L115-L123"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T46",
+      "T47"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-019",
+      "Policy-010"
+    ],
+    "mitigated_by": [
+      "Control-019"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-020",
+    "type": "risk",
+    "title": "Controlled output rendering",
+    "description": "An answer becomes unusable or an interactive card traps users.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 169,
+        "end_line": 177,
+        "heading": "C14 | Controlled renderer, cards and rich content",
+        "section_sha256": "fe7b32b4c7b227f97ef1713f3f1aa82156c59f952893350e86cafec583e093d0",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L169-L177"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 125,
+        "end_line": 131,
+        "heading": "# 12\\. M11 — Govern cards, media and generated artifacts",
+        "section_sha256": "a9d11428e259ea71935e797a70aeae77cd064e460970850ba5a030ac934aa1f5",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L125-L131"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T35",
+      "T37"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-020",
+      "Policy-011"
+    ],
+    "mitigated_by": [
+      "Control-020"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-021",
+    "type": "risk",
+    "title": "Rich-content equivalents",
+    "description": "Important information exists only in an inaccessible visual or audio form.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 169,
+        "end_line": 177,
+        "heading": "C14 | Controlled renderer, cards and rich content",
+        "section_sha256": "fe7b32b4c7b227f97ef1713f3f1aa82156c59f952893350e86cafec583e093d0",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L169-L177"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 125,
+        "end_line": 131,
+        "heading": "# 12\\. M11 — Govern cards, media and generated artifacts",
+        "section_sha256": "a9d11428e259ea71935e797a70aeae77cd064e460970850ba5a030ac934aa1f5",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L125-L131"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T36",
+      "T49"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-021",
+      "Policy-011"
+    ],
+    "mitigated_by": [
+      "Control-021"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-022",
+    "type": "risk",
+    "title": "Files and exports",
+    "description": "A usable chatbot hands off to an inaccessible file or upload step.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 179,
+        "end_line": 185,
+        "heading": "C15 | Uploads, downloads and exports",
+        "section_sha256": "e8246c570d268abdfee899e6f05077118cf56f5e6b5f1d6f223381baacf9db25",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L179-L185"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 125,
+        "end_line": 131,
+        "heading": "# 12\\. M11 — Govern cards, media and generated artifacts",
+        "section_sha256": "a9d11428e259ea71935e797a70aeae77cd064e460970850ba5a030ac934aa1f5",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L125-L131"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T38",
+      "T39"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-022",
+      "Policy-011"
+    ],
+    "mitigated_by": [
+      "Control-022"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-023",
+    "type": "risk",
+    "title": "Voice choice",
+    "description": "People must speak or hear to complete a task.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 187,
+        "end_line": 193,
+        "heading": "C16 | Optional voice and audio",
+        "section_sha256": "a2b8209a6d0494d4cd02f4a76249af33faf3010eb07a07b32751439d34030c99",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L187-L193"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 133,
+        "end_line": 137,
+        "heading": "# 13\\. M12 — Provide voice choice and accessible service handoff",
+        "section_sha256": "89998ec64718f72212a061753065ef608a46d17b034f94ac47431fd1e15fde4b",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L133-L137"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T48",
+      "T49",
+      "U05"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "service_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-023",
+      "Policy-012"
+    ],
+    "mitigated_by": [
+      "Control-023"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-024",
+    "type": "risk",
+    "title": "Human support and handoff",
+    "description": "An accessible conversation ends in an unavailable or unsuitable support channel.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 195,
+        "end_line": 201,
+        "heading": "C17 | Human handoff and alternative support",
+        "section_sha256": "9ab6c248e3696570bf9adfe9ffe86d89045bef6790685e1a228f61fdd03fcb2e",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L195-L201"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 133,
+        "end_line": 137,
+        "heading": "# 13\\. M12 — Provide voice choice and accessible service handoff",
+        "section_sha256": "89998ec64718f72212a061753065ef608a46d17b034f94ac47431fd1e15fde4b",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L133-L137"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T50",
+      "U06"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "service_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-024",
+      "Policy-012"
+    ],
+    "mitigated_by": [
+      "Control-024"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-025",
+    "type": "risk",
+    "title": "Privacy and retention",
+    "description": "Sensitive data is retained, transferred or exposed inappropriately.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 211,
+        "end_line": 219,
+        "heading": "C19 | Privacy and resilient host journey",
+        "section_sha256": "4969a30776e2619f6c14385f5dcd225c95049f6982ccd6e7c38069b3cd1b001b",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L211-L219"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 139,
+        "end_line": 143,
+        "heading": "# 14\\. M13 — Protect privacy and sustain the host journey",
+        "section_sha256": "ec496f0634f122191e2cfa175de69e6d3c788c42ca3aa9d9305b3a3f2e682a32",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L139-L143"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T44",
+      "T51"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-025",
+      "Policy-013"
+    ],
+    "mitigated_by": [
+      "Control-025"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-026",
+    "type": "risk",
+    "title": "Host fallback",
+    "description": "A chatbot failure takes useful host access or support with it.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 211,
+        "end_line": 219,
+        "heading": "C19 | Privacy and resilient host journey",
+        "section_sha256": "4969a30776e2619f6c14385f5dcd225c95049f6982ccd6e7c38069b3cd1b001b",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L211-L219"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 139,
+        "end_line": 143,
+        "heading": "# 14\\. M13 — Protect privacy and sustain the host journey",
+        "section_sha256": "ec496f0634f122191e2cfa175de69e6d3c788c42ca3aa9d9305b3a3f2e682a32",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L139-L143"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T07",
+      "T42",
+      "T52"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-026",
+      "Policy-013"
+    ],
+    "mitigated_by": [
+      "Control-026"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-027",
+    "type": "risk",
+    "title": "Complementary verification",
+    "description": "Scan or demo results are misrepresented as integrated verification.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 233,
+        "end_line": 243,
+        "heading": "C21 | Test matrix and stress fixtures",
+        "section_sha256": "d4ba0febd957ea79365ce859f67381a99402272d4c7684da0991bbd76f9bb381",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L233-L243"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 145,
+        "end_line": 151,
+        "heading": "# 15\\. M14 — Verify through complementary methods",
+        "section_sha256": "9002be75003c693f2ebe29c1b747e4f7e829bcf2efbe1a67088c1a5e813b16d4",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L145-L151"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T53",
+      "T54",
+      "T55"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-027",
+      "Policy-014"
+    ],
+    "mitigated_by": [
+      "Control-027"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-028",
+    "type": "risk",
+    "title": "Release evidence and accountability",
+    "description": "A release proceeds despite an essential-task barrier or unsupported claims.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 221,
+        "end_line": 231,
+        "heading": "C20 | Verification and release gate",
+        "section_sha256": "8a135612dc3e30a5ff66ed1da68caf59f7d7bcf6ccef99f6a24829dee960922c",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L221-L231"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 153,
+        "end_line": 157,
+        "heading": "# 16\\. M15 — Release with accountable decisions",
+        "section_sha256": "7e13a0447e9bc071677b0634032b002f58ff1f09f80c8fc6469adeca6caf1474",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L153-L157"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T55",
+      "T56"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-028",
+      "Policy-015"
+    ],
+    "mitigated_by": [
+      "Control-028"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-029",
+    "type": "risk",
+    "title": "Research and feedback",
+    "description": "Aggregate results conceal exclusion or feedback cannot be submitted by affected people.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 245,
+        "end_line": 260,
+        "heading": "C22 | Research and continuous improvement",
+        "section_sha256": "24efa54bc9655803acbf7d2754014978adc0146845095cb9e25eeeb2aeafc3a6",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L245-L260"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 159,
+        "end_line": 165,
+        "heading": "# 17\\. M16 — Improve using task outcomes and lived experience",
+        "section_sha256": "0f4494042b0772586acd6b658ee454e63a1ce13847f7d0b05b9a6d61dc466a5c",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L159-L165"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T57",
+      "U01",
+      "U02",
+      "U03",
+      "U04",
+      "U05",
+      "U06"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-029",
+      "Policy-016"
+    ],
+    "mitigated_by": [
+      "Control-029"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-030",
+    "type": "risk",
+    "title": "Vendor integration verification",
+    "description": "Assumed vendor behaviour fails in the shipped setup.",
+    "source": [
+      {
+        "path": "chatbot_RAG.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 203,
+        "end_line": 209,
+        "heading": "C18 | Vendor/SDK integration",
+        "section_sha256": "87abf012f16dfb555cfbf277eaa7fc33e1cf15a65380ac1cc3f25fb8c58283a2",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/chatbot_RAG.md#L203-L209"
+      },
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 73,
+        "end_line": 93,
+        "heading": "# 8\\. M07 — Allocate one announcement owner per event",
+        "section_sha256": "8521832f9ccf6916b9a32af38bb463a18e228383bccaaad1bd63cbf45f850795",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Accessible_Chatbot_Delivery_Methodologies.md#L73-L93"
+      },
+      {
+        "path": "Inclusive_Chatbot_Interface_Reference.md",
+        "revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
+        "start_line": 37,
+        "end_line": 54,
+        "heading": "## Notifications and generated messages",
+        "section_sha256": "d6fb0fd675c9eba4dde22028fdfc27ffb0da4c9f90107b2441dce809da3dc659",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/238ff6dcdab041ff1971821763732efcbcc814f3/Inclusive_Chatbot_Interface_Reference.md#L37-L54"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T06",
+      "T07",
+      "T15",
+      "T18",
+      "T55"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "repository interpretation only"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-030",
+      "Policy-007"
+    ],
+    "mitigated_by": [
+      "Control-030"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
+    "observed_status": "not_assessed"
+  }
+]

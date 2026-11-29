@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Adopting project evidence, decision, review and exception records",
+  "oneOf": [
+    {"$ref": "#/$defs/evidence"},
+    {"$ref": "#/$defs/decision"},
+    {"$ref": "#/$defs/exception"},
+    {"$ref": "#/$defs/review"}
+  ],
+  "$defs": {
+    "text": {"type":"string","minLength":1},
+    "references": {"type":"array","items":{"$ref":"#/$defs/text"},"uniqueItems":true},
+    "scope": {
+      "type":"object","additionalProperties":false,
+      "required":["system","build","task","variant","environment"],
+      "properties":{
+        "system":{"$ref":"#/$defs/text"},"build":{"$ref":"#/$defs/text"},
+        "task":{"$ref":"#/$defs/text"},"variant":{"$ref":"#/$defs/text"},
+        "environment":{"$ref":"#/$defs/text"}
+      }
+    },
+    "evidence": {
+      "type":"object","additionalProperties":false,
+      "required":["id","type","evidence_requirement_id","scope","method","date","tester","result","rationale"],
+      "properties":{
+        "id":{"$ref":"#/$defs/text"},"type":{"const":"evidence"},
+        "evidence_requirement_id":{"type":"string","pattern":"^[TU][0-9]{2}$"},
+        "scope":{"$ref":"#/$defs/scope"},"method":{"$ref":"#/$defs/text"},
+        "date":{"type":"string","format":"date"},"tester":{"$ref":"#/$defs/text"},
+        "result":{"enum":["Pass","Fail","Blocked","Not_run","Not_applicable"]},
+        "rationale":{"$ref":"#/$defs/text"},"evidence_ref":{"$ref":"#/$defs/text"},
+        "expected":{"$ref":"#/$defs/text"},"observed":{"$ref":"#/$defs/text"},
+        "fixture":{"$ref":"#/$defs/text"},"tool_versions":{"$ref":"#/$defs/text"},
+        "defect_id":{"$ref":"#/$defs/text"},"remediation_owner":{"$ref":"#/$defs/text"},
+        "retest_ref":{"$ref":"#/$defs/text"}
+      },
+      "if":{"properties":{"result":{"enum":["Pass","Fail"]}}},
+      "then":{"required":["evidence_ref","observed","expected","fixture","tool_versions"]}
+    },
+    "decision":{
+      "type":"object","additionalProperties":false,
+      "required":["id","type","scope","accountable_party","date","rationale","evidence_ids","confidence","uncertainties","next_actions"],
+      "properties":{
+        "id":{"$ref":"#/$defs/text"},"type":{"const":"decision"},
+        "scope":{"$ref":"#/$defs/scope"},"accountable_party":{"$ref":"#/$defs/text"},
+        "date":{"type":"string","format":"date"},"rationale":{"$ref":"#/$defs/text"},
+        "evidence_ids":{"$ref":"#/$defs/references"},"risk_ids":{"$ref":"#/$defs/references"},
+        "exception_ids":{"$ref":"#/$defs/references"},"confidence":{"enum":["source_supported","limited","unknown"]},
+        "uncertainties":{"$ref":"#/$defs/references"},"next_actions":{"$ref":"#/$defs/references"}
+      }
+    },
+    "exception":{
+      "type":"object","additionalProperties":false,
+      "required":["id","type","scope","requirement_id","owner","accountable_party","rationale","evidence_ids","source_authority","expires_on","expiry_conditions","risk_id"],
+      "properties":{
+        "id":{"$ref":"#/$defs/text"},"type":{"const":"exception"},"scope":{"$ref":"#/$defs/scope"},
+        "requirement_id":{"$ref":"#/$defs/text"},"owner":{"$ref":"#/$defs/text"},
+        "accountable_party":{"$ref":"#/$defs/text"},"rationale":{"$ref":"#/$defs/text"},
+        "evidence_ids":{"allOf":[{"$ref":"#/$defs/references"},{"minItems":1}]},
+        "source_authority":{"$ref":"#/$defs/text"},"expires_on":{"type":"string","format":"date"},
+        "expiry_conditions":{"allOf":[{"$ref":"#/$defs/references"},{"minItems":1}]},
+        "risk_id":{"$ref":"#/$defs/text"}
+      }
+    },
+    "review":{
+      "type":"object","additionalProperties":false,
+      "required":["id","type","object_ids","owner","accountable_party","trigger","date","rationale"],
+      "properties":{
+        "id":{"$ref":"#/$defs/text"},"type":{"const":"review"},
+        "object_ids":{"allOf":[{"$ref":"#/$defs/references"},{"minItems":1}]},
+        "owner":{"$ref":"#/$defs/text"},"accountable_party":{"$ref":"#/$defs/text"},
+        "trigger":{"$ref":"#/$defs/text"},"date":{"type":"string","format":"date"},
+        "rationale":{"$ref":"#/$defs/text"}
+      }
+    }
+  }
+}

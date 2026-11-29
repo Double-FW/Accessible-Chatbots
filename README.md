@@ -59,6 +59,10 @@ The repository addresses key accessibility and usability areas for conversationa
 5. Apply the accessible design and testing guidance in implementation, review, and release decisions.
 6. Revisit the relevant checks whenever SDKs, models, renderer behaviour, or host pages change.
 
+## Machine-readable governance and retrieval
+
+Start with the [governance catalogue](mcp/README.md) for policy, control, risk, evidence and ontology records, including exact-ID lookup and a read-only MCP server. The [repository inventory](repository_inventory.yaml) maps the sources, and the [retrieval guide](rag/README.md) explains how to export and index the JSONL records. The existing guides and test procedures provide the detail behind these records.
+
 ## Accessibility baseline
 
 This repository adopts a baseline-first approach to accessibility, with explicit attention to applicability and evidence. It is intended to support decisions grounded in standards such as WCAG 2.2, alongside relevant jurisdictional and sector requirements where applicable.
