@@ -13,7 +13,8 @@
     "Reusable generation prompt.md",
     "chatbot_RAG.md",
     "Human_handoff_pilot.md",
-    "Design_interaction_prompt.md"
+    "Design_interaction_prompt.md",
+    "Deployment_assessment_prompt.md"
   ],
   "required_files": [
     "AGENTS.md",

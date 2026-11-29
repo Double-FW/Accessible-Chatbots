@@ -20,6 +20,7 @@ The materials are platform-agnostic and intended to be adapted to project-specif
 | [`chatbot_RAG.md`](chatbot_RAG.md) | Compact retrieval-augmented generation (RAG) knowledge base covering core rules and chunked guidance. |
 | [`Reusable generation prompt.md`](Reusable%20generation%20prompt.md) | Standalone reusable prompt for generating or reviewing chatbot design and implementation work. |
 | [Design interaction prompt](Design_interaction_prompt.md) | Produce a component and conversation behaviour contract. |
+| [Deployment assessment prompt](Deployment_assessment_prompt.md) | Select regression tests and assemble release evidence. |
 | [`LICENSE`](LICENSE) | Licensing information for the repository. |
 
 ## Purpose
