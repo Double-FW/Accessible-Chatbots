@@ -12,7 +12,8 @@
     "README.md",
     "Reusable generation prompt.md",
     "chatbot_RAG.md",
-    "Human_handoff_pilot.md"
+    "Human_handoff_pilot.md",
+    "Design_interaction_prompt.md"
   ],
   "required_files": [
     "AGENTS.md",
