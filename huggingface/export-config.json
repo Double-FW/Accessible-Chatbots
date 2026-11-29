@@ -14,7 +14,8 @@
     "chatbot_RAG.md",
     "Human_handoff_pilot.md",
     "Design_interaction_prompt.md",
-    "Deployment_assessment_prompt.md"
+    "Deployment_assessment_prompt.md",
+    "Live_UX_optimisation_prompt.md"
   ],
   "required_files": [
     "AGENTS.md",
