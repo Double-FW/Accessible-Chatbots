@@ -50,6 +50,21 @@ The repository addresses key accessibility and usability areas for conversationa
 - human handoff and alternative support
 - verification, evidence, and release gates
 
+## Choose a task
+
+Start each task with C00, C01, C02 and C20. Add the starting records below and recursively retrieve each chunk dependency once.
+
+<!-- task-routes:start -->
+| Task | Starting records | Conditional guidance | Output |
+| --- | --- | --- | --- |
+| Design an interaction | C02 | Add C03 for an entry point or C04 for a modal. | Behaviour contract with observable outcomes |
+| Implement a chatbot | C23 | Use the complete-chatbot route and add every enabled feature. | Integrated implementation and verification checklist |
+| Assess a deployment | C20, C21, M15 | Add C18 for SDK changes and the tests for every affected feature. | Release assessment with evidence and outstanding checks |
+| Investigate a live journey | C22, M16, T57 | For handoff add C17, T50 and U06. | Investigation and decision record |
+<!-- task-routes:end -->
+
+The [Hugging Face dataset](https://huggingface.co/datasets/GarethFW/accessible-chatbots) receives approved exports after merge and sync. Use `documents` for full context and prompts, `knowledge_chunks` for design rules and `catalogue` for M, T and U procedures. Download `task_routes.json` for the machine-readable navigation. The [handoff pilot](Human_handoff_pilot.md) demonstrates all three views.
+
 ## Typical usage
 
 1. Review the governing guidance in [`AGENTS.md`](AGENTS.md).

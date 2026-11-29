@@ -10,7 +10,7 @@ import urllib.request
 SOURCE = 'Double-FW/Accessible-Chatbots'
 DESTINATION = 'GarethFW/accessible-chatbots'
 MANAGED = ('README.md', 'LICENSE', 'documents.jsonl', 'knowledge_chunks.jsonl',
-           'catalogue.jsonl', 'provenance.json', 'record_schema.json', 'validation_report.json')
+           'task_routes.json', 'catalogue.jsonl', 'provenance.json', 'record_schema.json', 'validation_report.json')
 
 def public_source():
     # Deliberately anonymous: private repository content cannot pass this check.
