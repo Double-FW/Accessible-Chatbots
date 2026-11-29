@@ -21,6 +21,7 @@ The materials are platform-agnostic and intended to be adapted to project-specif
 | [`Reusable generation prompt.md`](Reusable%20generation%20prompt.md) | Standalone reusable prompt for generating or reviewing chatbot design and implementation work. |
 | [Design interaction prompt](Design_interaction_prompt.md) | Produce a component and conversation behaviour contract. |
 | [Deployment assessment prompt](Deployment_assessment_prompt.md) | Select regression tests and assemble release evidence. |
+| [Live UX optimisation prompt](Live_UX_optimisation_prompt.md) | Investigate live signals and evaluate changes with customers. |
 | [`LICENSE`](LICENSE) | Licensing information for the repository. |
 
 ## Purpose
