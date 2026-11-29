@@ -3,6 +3,7 @@ from pathlib import Path
 from urllib.parse import quote
 import yaml
 
+from task_routes import ROUTES, CORE, navigation
 from catalogue import catalogue, add_links
 
 import argparse, subprocess
@@ -94,6 +95,9 @@ assert all(set(c['dependencies'])<=ids for c in chunks)
 prefix=t[:matches[0].start()]
 records = catalogue(texts, record)
 add_links(chunks + records, texts)
+if navigation() not in texts['README.md']:
+    raise ValueError('README task navigation is out of date')
+write_json('task_routes.json', {'core': CORE, 'routes': ROUTES})
 write_jsonl('catalogue.jsonl', records)
 write_jsonl('documents.jsonl',documents)
 write_jsonl('knowledge_chunks.jsonl',chunks)
