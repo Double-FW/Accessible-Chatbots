@@ -7,8 +7,8 @@ Stack and installed versions: [values or unknown].
 Presentation: [embedded / non-modal / modal; breakpoint differences].
 Features: [streaming, cards, files, voice, authentication, handoff, others].
 Design system, languages, supported environments and retention: [values].
-Use Accessible_Chatbot_Generation_RAG.md as the accessibility specification.
-Retrieve C00,C01,C02,C20 plus task/feature chunks; expand dependencies once.
+Use [chatbot_RAG.md](chatbot_RAG.md) as the accessibility specification.
+Retrieve C00,C01,C02,C20 plus task/feature chunks; recursively expand dependencies, visiting each ID once.
 For a full chatbot follow C23's complete-chatbot route. If retrieval is not
 available, apply the whole supplied file. Do not silently drop applicable rules.
 State material assumptions. Produce the requested artifact with semantic
