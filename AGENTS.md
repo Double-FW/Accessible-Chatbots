@@ -171,3 +171,7 @@ Use the [catalogue](mcp/README.md) for policy, control, risk, evidence and ontol
 Verify authority and applicability before using any control in a project. Treat the catalogue as guidance, assign named human owners in the adopting organisation and report `governance_gap` while assignments are missing. Keep observed product evidence separate from the evidence requirements. Apply the catalogue's uncertainty, provenance and escalation rules. Never convert a candidate risk or an untested control into a product finding.
 
 For catalogue changes run `python mcp/catalogue.py validate` and `python -m unittest discover -s tests -v`. Preserve IDs and review the pinned source and related coverage when editing an object. Review the [retrieval instructions](rag/README.md) before indexing or exporting catalogue data.
+
+## Agentic experience
+
+For conversational assistants that remember context, make recommendations or take actions, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. Identify the agent’s authority, memory, status, approval, stopping and remedy routes. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
