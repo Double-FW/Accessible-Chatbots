@@ -571,6 +571,531 @@
       "related_documents": [
         "mcp/prompts/governance-evaluations.yaml"
       ]
+    },
+    {
+      "path": ".github/workflows/rag-refresh.yml",
+      "title": "rag-refresh.yml",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": ".github/workflows/rag-validate.yml",
+      "title": "rag-validate.yml",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "LGIR_S_Design_Thinking_for_Accessible_Chat.md",
+      "title": "LGIR+S design thinking for accessible chat",
+      "summary": "Proposed design approaches and a fictional scenario; not observed participant evidence.",
+      "keywords": [
+        "design",
+        "LGIR+S"
+      ],
+      "topic": "design",
+      "authority_level": "guidance",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "chatbot_RAG.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/Baseline_Results.md",
+      "title": "Baseline_Results.md",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/Evaluation_V2.md",
+      "title": "Evaluation_V2.md",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/RAG_Answer_Governance.md",
+      "title": "RAG_Answer_Governance.md",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/RAG_Deployment_Guide.md",
+      "title": "RAG_Deployment_Guide.md",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/RAG_Evaluation_Framework.md",
+      "title": "RAG_Evaluation_Framework.md",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/RAG_Ingestion_Specification.md",
+      "title": "RAG_Ingestion_Specification.md",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/README.md",
+      "title": "README.md",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/Source_Inventory.json",
+      "title": "Source_Inventory.json",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/Source_Metadata_Specification.md",
+      "title": "Source_Metadata_Specification.md",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/Task_Prompts.md",
+      "title": "Task_Prompts.md",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/build_reference.py",
+      "title": "build_reference.py",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/chunk_manifest.json",
+      "title": "chunk_manifest.json",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/chunk_sources.py",
+      "title": "chunk_sources.py",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/chunks-001.jsonl.gz",
+      "title": "chunks-001.jsonl.gz",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/chunks-002.jsonl.gz",
+      "title": "chunks-002.jsonl.gz",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/chunks-003.jsonl.gz",
+      "title": "chunks-003.jsonl.gz",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/eval_holdback.json",
+      "title": "eval_holdback.json",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/eval_questions.json",
+      "title": "eval_questions.json",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/eval_retrieval.py",
+      "title": "eval_retrieval.py",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/eval_v2.py",
+      "title": "eval_v2.py",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/eval_v2_challenge.json",
+      "title": "eval_v2_challenge.json",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/eval_v2_development.json",
+      "title": "eval_v2_development.json",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/eval_v2_floors.json",
+      "title": "eval_v2_floors.json",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/eval_v2_results.json",
+      "title": "eval_v2_results.json",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/evaluation_v2.schema.json",
+      "title": "evaluation_v2.schema.json",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/requirements.txt",
+      "title": "requirements.txt",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/source_selection.json",
+      "title": "source_selection.json",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/task_routing.json",
+      "title": "task_routing.json",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/tests/test_domain.py",
+      "title": "test_domain.py",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/tests/test_eval_v2.py",
+      "title": "test_eval_v2.py",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/tests/test_rag.py",
+      "title": "test_rag.py",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/tests/test_shared_contract.py",
+      "title": "test_shared_contract.py",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
     }
   ],
   "source_index": {

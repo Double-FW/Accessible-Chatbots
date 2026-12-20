@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.1.0",
+  "source_repository": "Double-FW/Accessible-Chatbots",
+  "source_revision": "a4ee63183f98b3948bbd4847af2123e750032a18",
+  "source_count": 9,
+  "selection": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+  "sources": [
+    {
+      "id": "ACB-S001",
+      "path": "chatbot_RAG.md",
+      "kind": "markdown",
+      "authority": "Editorial repository guidance; not adopted authority, legal clearance or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
+      },
+      "git_blob": "f4281c66cae16539a8c260e67db612f170e08eb8"
+    },
+    {
+      "id": "ACB-S002",
+      "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+      "kind": "markdown",
+      "authority": "Editorial repository guidance; not adopted authority, legal clearance or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
+      },
+      "git_blob": "843dfca4179927294f0f7b63b63307fa6d6f3b15"
+    },
+    {
+      "id": "ACB-S003",
+      "path": "Accessible_Chatbot_Testing_Brief.md",
+      "kind": "markdown",
+      "authority": "Proposed test specifications; no actual test execution or pass",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
+      },
+      "git_blob": "9077b563706d20983835891745373b7b45a4e33e"
+    },
+    {
+      "id": "ACB-S004",
+      "path": "Inclusive_Chatbot_Interface_Reference.md",
+      "kind": "markdown",
+      "authority": "Editorial repository guidance; not adopted authority, legal clearance or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
+      },
+      "git_blob": "cb24ef09bdfec498a06f3b6ca7747e5e97a7f92e"
+    },
+    {
+      "id": "ACB-S005",
+      "path": "LGIR_S_Design_Thinking_for_Accessible_Chat.md",
+      "kind": "markdown",
+      "authority": "Fictional worked example and proposed design guidance; no actual evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
+      },
+      "git_blob": "4d9d202a199285920998b5e8a5562e5ff125e1bf"
+    },
+    {
+      "id": "ACB-S006",
+      "path": "mcp/controls/control_register.yaml",
+      "kind": "json_records",
+      "authority": "Proposed catalogue record derived from pinned underlying guidance; not actual evidence or adopted authority",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+        "record_array": ""
+      },
+      "git_blob": "5640e1edaa8c30e3c741e3a86780f13899413dc8"
+    },
+    {
+      "id": "ACB-S007",
+      "path": "mcp/policies/policy_register.yaml",
+      "kind": "json_records",
+      "authority": "Proposed catalogue record derived from pinned underlying guidance; not actual evidence or adopted authority",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+        "record_array": ""
+      },
+      "git_blob": "2e890843190bc87076191c3fd71c0ee2cf89c9ee"
+    },
+    {
+      "id": "ACB-S008",
+      "path": "mcp/risks/risk_register.yaml",
+      "kind": "json_records",
+      "authority": "Proposed catalogue record derived from pinned underlying guidance; not actual evidence or adopted authority",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+        "record_array": ""
+      },
+      "git_blob": "36a0e42065c73c396edcc330b37ff34ae343e332"
+    },
+    {
+      "id": "ACB-S009",
+      "path": "mcp/evidence/evidence_requirements.yaml",
+      "kind": "json_records",
+      "authority": "Proposed catalogue record derived from pinned underlying guidance; not actual evidence or adopted authority",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+        "record_array": ""
+      },
+      "git_blob": "26e3ee4c98bd70750b4d3273afdac087c63db36b"
+    }
+  ],
+  "dependency_blobs": {
+    "Reusable generation prompt.md": "fa91a0c3bc73a241d9403e66529919d4fa508c2b",
+    "Accessible_Branded_Chatbot_Generation_Prompt_Template.md": "0a09d6bd119705c52b08bf538e8c786c44d87526",
+    "mcp/ontology/accessibility_ontology.yaml": "0231610a48025b33e2c64df412c628a6d69a6e4b",
+    "mcp/policies/agent_behaviour.yaml": "0be74f8097c8ee680b09ac86269b8b993a378270",
+    "mcp/catalogue.json": "067fc3e7ade172418ddfd35e4f23247b35d56c69",
+    "mcp/evidence/project_record.schema.json": "ac0e21742e85a97c171cf9d6f6ba92d61428a9aa",
+    "mcp/prompts/governance-evaluations.yaml": "64421fb42b4e2f83cef01ef3d3ddcbe0185cef01"
+  },
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
+}

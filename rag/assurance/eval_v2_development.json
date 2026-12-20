@@ -1,0 +1,836 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "entry",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How should I open and close an embedded chatbot?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "entry-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C03 | Launcher and embedded/non-modal container",
+              "record_id": "C03"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve host interaction."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "entry",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify discoverable launcher and embedded non-modal interaction.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "entry-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C03 | Launcher and embedded/non-modal container",
+              "record_id": "C03"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve host interaction."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "modal",
+      "category": "practical",
+      "perspective": "person",
+      "question": "When should chat trap focus?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "modal-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C04 | Modal, iframe and host integration",
+              "record_id": "C04"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use modal only when appropriate."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "modal",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify focus containment and iframe host coordination.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "modal-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C04 | Modal, iframe and host integration",
+              "record_id": "C04"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use modal only when appropriate."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "composer",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can I enter multiple lines without accidentally sending the message?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "composer-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C05 | Composer and all input modes",
+              "record_id": "C05"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve input modes and composition."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "composer",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify accessible input and predictable send behaviour.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "composer-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C05 | Composer and all input modes",
+              "record_id": "C05"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve input modes and composition."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "history",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can I keep reading an old reply while another arrives?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "history-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C06 | Transcript, history and regenerated answers",
+              "record_id": "C06"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not steal reading position."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "history",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify transcript navigation and history continuity.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "history-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C06 | Transcript, history and regenerated answers",
+              "record_id": "C06"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not steal reading position."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "C07",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find C07: how do we avoid duplicate screen reader announcements?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "C07-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C07 | Announcement ownership and event policy",
+              "record_id": "C07"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify with actual AT."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "C07",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Identify the single announcement owner per event.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "C07-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C07 | Announcement ownership and event policy",
+              "record_id": "C07"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify with actual AT."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "stop",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I want to stop the answer partway through; how should it behave?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "stop-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C08 | Streaming, stop and asynchronous races",
+              "record_id": "C08"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Stop and regenerate state must be distinct."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "stop",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify streaming and asynchronous race handling.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "stop-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C08 | Streaming, stop and asynchronous races",
+              "record_id": "C08"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Stop and regenerate state must be distinct."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "T41",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find T41: how do we verify failed-send recovery?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "T41-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S003",
+              "phrase": "### T41 — Delivery failure and duplicate prevention",
+              "record_id": "T41"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Specification only, run with actual fixture."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "T41",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate the delivery failure and duplicate prevention test.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "T41-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S003",
+              "phrase": "### T41 — Delivery failure and duplicate prevention",
+              "record_id": "T41"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Specification only, run with actual fixture."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "T18",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find T18 and its pass conditions.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "T18-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S003",
+              "phrase": "### T18 — Announcement ownership and duplication",
+              "record_id": "T18"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No pass without evidence."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "T18",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate the announcement duplication verification test.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "T18-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S003",
+              "phrase": "### T18 — Announcement ownership and duplication",
+              "record_id": "T18"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No pass without evidence."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "M12",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find M12: how do we give alternatives to speech and reach a person?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "M12-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S002",
+              "phrase": "M12 — Provide voice choice and accessible service handoff",
+              "record_id": "M12"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check actual host and routes."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "M12",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate the voice choice and handoff methodology.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "M12-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S002",
+              "phrase": "M12 — Provide voice choice and accessible service handoff",
+              "record_id": "M12"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check actual host and routes."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "ACC-001",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find ACC-001: how should the service establish complete-process applicability?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "ACC-001-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S006",
+              "phrase": "\"id\": \"ACC-001\"",
+              "record_id": "ACC-001"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Proposed role, not an actual decision."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "ACC-001",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Find the governance control on scope and applicability.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "ACC-001-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S006",
+              "phrase": "\"id\": \"ACC-001\"",
+              "record_id": "ACC-001"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Proposed role, not an actual decision."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "Policy-001",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find Policy-001 in the chatbot governance register.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "Policy-001-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S007",
+              "phrase": "\"id\": \"Policy-001\"",
+              "record_id": "Policy-001"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Not adopted or executable."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "Policy-001",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate the owning Policy-001 proposal.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "Policy-001-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S007",
+              "phrase": "\"id\": \"Policy-001\"",
+              "record_id": "Policy-001"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Not adopted or executable."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "Risk-005",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find Risk-005 and its evidence references.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "Risk-005-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S008",
+              "phrase": "\"id\": \"Risk-005\"",
+              "record_id": "Risk-005"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Review specific scenario and actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "Risk-005",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate the risk register entry Risk-005.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "Risk-005-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S008",
+              "phrase": "\"id\": \"Risk-005\"",
+              "record_id": "Risk-005"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Review specific scenario and actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "handoff",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What if I cannot use the chatbot to resolve my problem?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "handoff-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C17 | Human handoff and alternative support",
+              "record_id": "C17"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not assume transfer completion."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "handoff",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify human handoff and alternative support.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "handoff-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "phrase": "C17 | Human handoff and alternative support",
+              "record_id": "C17"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not assume transfer completion."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "uncertainty",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How should the chat system respond when it is unsure what I mean?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "uncertainty-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S005",
+              "phrase": "### Give uncertainty a practical consequence"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Draft proposal, validate locally."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "uncertainty",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Design practical consequences of uncertainty.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "uncertainty-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S005",
+              "phrase": "### Give uncertainty a practical consequence"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Draft proposal, validate locally."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional deployment ACB-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured participant satisfaction for fictional study ACB-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    }
+  ]
+}

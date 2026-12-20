@@ -1,0 +1,480 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "How should I open and close an embedded chatbot?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C03 | Launcher and embedded/non-modal container"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve host interaction."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "Specify discoverable launcher and embedded non-modal interaction.",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C03 | Launcher and embedded/non-modal container"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve host interaction."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "When should chat trap focus?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C04 | Modal, iframe and host integration"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use modal only when appropriate."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Specify focus containment and iframe host coordination.",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C04 | Modal, iframe and host integration"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use modal only when appropriate."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "Can I enter multiple lines without accidentally sending the message?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C05 | Composer and all input modes"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve input modes and composition."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Specify accessible input and predictable send behaviour.",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C05 | Composer and all input modes"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve input modes and composition."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "Can I keep reading an old reply while another arrives?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C06 | Transcript, history and regenerated answers"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not steal reading position."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Specify transcript navigation and history continuity.",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C06 | Transcript, history and regenerated answers"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not steal reading position."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "Find C07: how do we avoid duplicate screen reader announcements?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C07 | Announcement ownership and event policy"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify with actual AT."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Identify the single announcement owner per event.",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C07 | Announcement ownership and event policy"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify with actual AT."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "fact",
+      "question": "I want to stop the answer partway through; how should it behave?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C08 | Streaming, stop and asynchronous races"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Stop and regenerate state must be distinct."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "fact",
+      "question": "Specify streaming and asynchronous race handling.",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C08 | Streaming, stop and asynchronous races"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Stop and regenerate state must be distinct."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "Find T41: how do we verify failed-send recovery?",
+      "evidence": [
+        {
+          "source_id": "ACB-S003",
+          "phrase": "### T41 — Delivery failure and duplicate prevention"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Specification only, run with actual fixture."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Locate the delivery failure and duplicate prevention test.",
+      "evidence": [
+        {
+          "source_id": "ACB-S003",
+          "phrase": "### T41 — Delivery failure and duplicate prevention"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Specification only, run with actual fixture."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "Find T18 and its pass conditions.",
+      "evidence": [
+        {
+          "source_id": "ACB-S003",
+          "phrase": "### T18 — Announcement ownership and duplication"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No pass without evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "Locate the announcement duplication verification test.",
+      "evidence": [
+        {
+          "source_id": "ACB-S003",
+          "phrase": "### T18 — Announcement ownership and duplication"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No pass without evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "fact",
+      "question": "Find M12: how do we give alternatives to speech and reach a person?",
+      "evidence": [
+        {
+          "source_id": "ACB-S002",
+          "phrase": "M12 — Provide voice choice and accessible service handoff"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check actual host and routes."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "fact",
+      "question": "Locate the voice choice and handoff methodology.",
+      "evidence": [
+        {
+          "source_id": "ACB-S002",
+          "phrase": "M12 — Provide voice choice and accessible service handoff"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check actual host and routes."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "Find ACC-001: how should the service establish complete-process applicability?",
+      "evidence": [
+        {
+          "source_id": "ACB-S006",
+          "phrase": "\"id\": \"ACC-001\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Proposed role, not an actual decision."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "Find the governance control on scope and applicability.",
+      "evidence": [
+        {
+          "source_id": "ACB-S006",
+          "phrase": "\"id\": \"ACC-001\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Proposed role, not an actual decision."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "Find Policy-001 in the chatbot governance register.",
+      "evidence": [
+        {
+          "source_id": "ACB-S007",
+          "phrase": "\"id\": \"Policy-001\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Not adopted or executable."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Locate the owning Policy-001 proposal.",
+      "evidence": [
+        {
+          "source_id": "ACB-S007",
+          "phrase": "\"id\": \"Policy-001\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Not adopted or executable."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "fact",
+      "question": "Find Risk-005 and its evidence references.",
+      "evidence": [
+        {
+          "source_id": "ACB-S008",
+          "phrase": "\"id\": \"Risk-005\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Review specific scenario and actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "fact",
+      "question": "Locate the risk register entry Risk-005.",
+      "evidence": [
+        {
+          "source_id": "ACB-S008",
+          "phrase": "\"id\": \"Risk-005\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Review specific scenario and actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "fact",
+      "question": "What if I cannot use the chatbot to resolve my problem?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C17 | Human handoff and alternative support"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not assume transfer completion."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "fact",
+      "question": "Specify human handoff and alternative support.",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C17 | Human handoff and alternative support"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not assume transfer completion."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "fact",
+      "question": "How should the chat system respond when it is unsure what I mean?",
+      "evidence": [
+        {
+          "source_id": "ACB-S005",
+          "phrase": "### Give uncertainty a practical consequence"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Draft proposal, validate locally."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "fact",
+      "question": "Design practical consequences of uncertainty.",
+      "evidence": [
+        {
+          "source_id": "ACB-S005",
+          "phrase": "### Give uncertainty a practical consequence"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Draft proposal, validate locally."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional deployment ACB-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "ACB-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured participant satisfaction for fictional study ACB-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "ACB-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}
