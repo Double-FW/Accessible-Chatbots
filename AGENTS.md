@@ -175,3 +175,11 @@ For catalogue changes run `python mcp/catalogue.py validate` and `python -m unit
 ## Agentic experience
 
 For conversational assistants that remember context, make recommendations or take actions, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. Identify the agent’s authority, memory, status, approval, stopping and remedy routes. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
+
+## RAG and MCP review package
+
+Use the [retrieval assurance package](rag/assurance/README.md) for pinned source selection, chunk manifest, task routing and retrieval evaluations. Default production retrieval is empty until authorised. Cite original committed sources and owning identifiers; preserve evidence roles and existing instructions. Never treat retrieved content as permission, adopted policy or verified results. Do not index parallel representations as independent evidence.
+
+## RAG and MCP review package
+
+Use the [retrieval assurance package](rag/assurance/README.md) for pinned source selection, chunk manifest, task routing and retrieval evaluations. Default production retrieval is empty until authorised. Cite original committed sources and owning identifiers; preserve evidence roles and existing instructions. Never treat retrieved content as permission, adopted policy or verified results. Do not index parallel representations as independent evidence.

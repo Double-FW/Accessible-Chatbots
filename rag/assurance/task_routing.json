@@ -1,0 +1,110 @@
+[
+  {
+    "task": "Chat experience and accessible interaction",
+    "start_with": [
+      {
+        "path": "chatbot_RAG.md",
+        "source_id": "ACB-S001"
+      },
+      {
+        "path": "Inclusive_Chatbot_Interface_Reference.md",
+        "source_id": "ACB-S004"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, version and specific evidence",
+      "actual authority, decisions and unknowns"
+    ],
+    "limitations": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Delivery and verification",
+    "start_with": [
+      {
+        "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+        "source_id": "ACB-S002"
+      },
+      {
+        "path": "Accessible_Chatbot_Testing_Brief.md",
+        "source_id": "ACB-S003"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, version and specific evidence",
+      "actual authority, decisions and unknowns"
+    ],
+    "limitations": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Proposed controls, policies, risks and evidence",
+    "start_with": [
+      {
+        "path": "mcp/controls/control_register.yaml",
+        "source_id": "ACB-S006"
+      },
+      {
+        "path": "mcp/policies/policy_register.yaml",
+        "source_id": "ACB-S007"
+      },
+      {
+        "path": "mcp/risks/risk_register.yaml",
+        "source_id": "ACB-S008"
+      },
+      {
+        "path": "mcp/evidence/evidence_requirements.yaml",
+        "source_id": "ACB-S009"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, version and specific evidence",
+      "actual authority, decisions and unknowns"
+    ],
+    "limitations": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "LGIR+S draft design thinking",
+    "start_with": [
+      {
+        "path": "LGIR_S_Design_Thinking_for_Accessible_Chat.md",
+        "source_id": "ACB-S005"
+      },
+      {
+        "path": "chatbot_RAG.md",
+        "source_id": "ACB-S001"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, version and specific evidence",
+      "actual authority, decisions and unknowns"
+    ],
+    "limitations": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Testing and recovery",
+    "start_with": [
+      {
+        "path": "Accessible_Chatbot_Testing_Brief.md",
+        "source_id": "ACB-S003"
+      },
+      {
+        "path": "Inclusive_Chatbot_Interface_Reference.md",
+        "source_id": "ACB-S004"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, version and specific evidence",
+      "actual authority, decisions and unknowns"
+    ],
+    "limitations": "Preserve C00–C23, M01–M16, T01–T57 and U01–U06 as owning records; the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+    "unresolved_paths": []
+  }
+]

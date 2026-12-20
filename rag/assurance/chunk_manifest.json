@@ -1,0 +1,294 @@
+{
+  "chunker_version": "0.6.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
+  "source_repository": "Double-FW/Accessible-Chatbots",
+  "source_revision": "a4ee63183f98b3948bbd4847af2123e750032a18",
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
+  "parameters": {
+    "min_chars": 400,
+    "max_chars": 3200
+  },
+  "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 294,
+  "source_count": 9,
+  "char_count": {
+    "min": 32,
+    "median": 1767,
+    "max": 5184
+  },
+  "chunks_below_min": 14,
+  "chunks_above_max": 2,
+  "sources_without_frontmatter": 9,
+  "frontmatter_keys_seen": [],
+  "frontmatter_keys_carried_verbatim_only": [],
+  "routing_rows": 5,
+  "routing_unresolved": 0,
+  "per_source": [
+    {
+      "source_id": "ACB-S001",
+      "path": "chatbot_RAG.md",
+      "chunks": 25,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "chatbot_RAG",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ACB-S002",
+      "path": "Accessible_Chatbot_Delivery_Methodologies.md",
+      "chunks": 20,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "1\\. Purpose and delivery outcome",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ACB-S003",
+      "path": "Accessible_Chatbot_Testing_Brief.md",
+      "chunks": 83,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Accessible chatbot testing brief",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ACB-S004",
+      "path": "Inclusive_Chatbot_Interface_Reference.md",
+      "chunks": 11,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Inclusive chatbot interfaces reference",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ACB-S005",
+      "path": "LGIR_S_Design_Thinking_for_Accessible_Chat.md",
+      "chunks": 16,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Designing accessible human–AI chat with LGIR+S",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ACB-S006",
+      "path": "mcp/controls/control_register.yaml",
+      "chunks": 30,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "approval_status",
+        "licence",
+        "language",
+        "status"
+      ],
+      "metadata": {
+        "title": "Complete-process applicability",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "structured_record",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "envelope": {},
+          "record_authority": "guidance",
+          "ownership_status": "role_to_assign"
+        }
+      }
+    },
+    {
+      "source_id": "ACB-S007",
+      "path": "mcp/policies/policy_register.yaml",
+      "chunks": 16,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "approval_status",
+        "licence",
+        "language",
+        "status"
+      ],
+      "metadata": {
+        "title": "Scope and accountability",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "structured_record",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "envelope": {},
+          "record_authority": "guidance",
+          "ownership_status": "role_to_assign"
+        }
+      }
+    },
+    {
+      "source_id": "ACB-S008",
+      "path": "mcp/risks/risk_register.yaml",
+      "chunks": 30,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "approval_status",
+        "licence",
+        "language",
+        "status"
+      ],
+      "metadata": {
+        "title": "Complete-process applicability",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "structured_record",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "envelope": {},
+          "record_authority": "guidance",
+          "ownership_status": "role_to_assign"
+        }
+      }
+    },
+    {
+      "source_id": "ACB-S009",
+      "path": "mcp/evidence/evidence_requirements.yaml",
+      "chunks": 63,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "approval_status",
+        "licence",
+        "language",
+        "status"
+      ],
+      "metadata": {
+        "title": "Find and identify the service",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "structured_record",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "envelope": {},
+          "record_authority": "guidance",
+          "ownership_status": "role_to_assign"
+        }
+      }
+    }
+  ],
+  "shards": [
+    {
+      "path": "chunks-001.jsonl.gz",
+      "decoded_sha256": "bb03f5767f51615eb7dbccea903191ebbae25cb08caa248dab10c4747ee968cd",
+      "bytes": 744552,
+      "records": 168
+    },
+    {
+      "path": "chunks-002.jsonl.gz",
+      "decoded_sha256": "ce4dbd4f3641ed57b0ee928efc78cedf22e73b5bcc559960ab1c4a1c218392e9",
+      "bytes": 748032,
+      "records": 110
+    },
+    {
+      "path": "chunks-003.jsonl.gz",
+      "decoded_sha256": "bda89c55d3e0300350a10a12c9bf82b98ce018c1156e94fee5ed16cdb11d7cbd",
+      "bytes": 99707,
+      "records": 16
+    }
+  ],
+  "corpus_sha256": "7750863421eb3cb3e6f5badd9be3cbcff27249b3442c1d38b94deb83ba6d0a7c"
+}
