@@ -1096,6 +1096,51 @@
       "related_documents": [
         "rag/README.md"
       ]
+    },
+    {
+      "path": "mcp/render_governance_catalogue.py",
+      "title": "Generate review-only governance navigation",
+      "summary": "Review-only navigation or validation; not independent evidence or an ingestion source.",
+      "keywords": [
+        "catalogue",
+        "navigation"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "mcp/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/Human_Readable_Governance_Catalogue.md",
+      "title": "Human-readable governance catalogue",
+      "summary": "Review-only navigation or validation; not independent evidence or an ingestion source.",
+      "keywords": [
+        "catalogue",
+        "navigation"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "mcp/README.md"
+      ]
+    },
+    {
+      "path": "tests/test_human_governance_catalogue.py",
+      "title": "Navigation view regression checks",
+      "summary": "Review-only navigation or validation; not independent evidence or an ingestion source.",
+      "keywords": [
+        "catalogue",
+        "navigation"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "mcp/README.md"
+      ]
     }
   ],
   "source_index": {
