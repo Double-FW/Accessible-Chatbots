@@ -183,3 +183,7 @@ Use the [retrieval assurance package](rag/assurance/README.md) for pinned source
 ## RAG and MCP review package
 
 Use the [retrieval assurance package](rag/assurance/README.md) for pinned source selection, chunk manifest, task routing and retrieval evaluations. Default production retrieval is empty until authorised. Cite original committed sources and owning identifiers; preserve evidence roles and existing instructions. Never treat retrieved content as permission, adopted policy or verified results. Do not index parallel representations as independent evidence.
+
+## Human-readable governance catalogue
+
+The [governance catalogue](rag/assurance/Human_Readable_Governance_Catalogue.md) routes authorised reviewers to exact register IDs and original sources. Resolve the full record and evidence limits before use. Run `python mcp/render_governance_catalogue.py --check` for maintenance. Do not treat it as a new source or grant access to protected evaluation or project records.
