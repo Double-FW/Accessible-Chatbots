@@ -180,3 +180,6 @@ Segment only by consented, self-reported needs and appropriate task context. Rep
 Primary implementation basis: Double FW, Inclusive Chatbot Interfaces Reference, version 1.1; and Accessible Branded Chatbot Generation Prompt Template, version 1.2, both dated 24 September 2026. Technical interpretation was checked against W3C WCAG 2.2, WAI-ARIA Authoring Practices modal-dialog guidance, native-dialog technique H102, chat-log technique ARIA23 and status-message guidance. Microsoft Bot Framework Web Chat accessibility documentation informs only the conditional SDK discussion. Copilot Studio documentation and axe-core documentation inform platform and verification boundaries.
 
 This document defines delivery expectations. It is not evidence that any particular chatbot has passed testing. Review it when the baseline, supported platforms, SDK, output formats or service scope changes. Version 1.0 establishes the linked methodology and testing structure on 19 October 2026.
+## Channel extension
+
+For proposed W1/W2 continuation M17–M51 see [messaging channels](Accessible_Messaging_Channels.md) and [voice conversational experiences](Accessible_Voice_Conversational_Experiences.md).

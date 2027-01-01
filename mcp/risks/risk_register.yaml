@@ -1839,5 +1839,1882 @@
     "classification": "candidate_scenario",
     "risk_level_basis": "Provisional review priority inherited from the related delivery topic. Assess likelihood, impact and residual risk for the target service.",
     "observed_status": "not_assessed"
+  },
+  {
+    "id": "Risk-031",
+    "type": "risk",
+    "title": "Establish the channel contract",
+    "description": "Failure to achieve or validate the proposed outcome for M17 may leave a barrier unresolved: The person can use the intended service without hidden dependence on unavailable platform functionality.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 19,
+        "end_line": 25,
+        "heading": "### M17 — Establish the channel contract",
+        "section_sha256": "4823b5cc8ea8bfeb5afe99d7b660b434a0818d0b3e1d048cd44e4732fb75a47d",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L19-L25"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T58",
+      "U09"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-031",
+      "Policy-017"
+    ],
+    "mitigated_by": [
+      "Control-031"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M17",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-032",
+    "type": "risk",
+    "title": "Present manageable, complete messages",
+    "description": "Failure to achieve or validate the proposed outcome for M18 may leave a barrier unresolved: The person can understand what matters and act without undue reading or memory effort.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 40,
+        "end_line": 46,
+        "heading": "### M18 — Present manageable, complete messages",
+        "section_sha256": "2855954449186e190c89f8d0a6e79c219ff1c55fab8c3311b80d65627fc01bd2",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L40-L46"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T59",
+      "U07",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-032",
+      "Policy-018"
+    ],
+    "mitigated_by": [
+      "Control-032"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M18",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-033",
+    "type": "risk",
+    "title": "Split and order messages without losing meaning",
+    "description": "Failure to achieve or validate the proposed outcome for M19 may leave a barrier unresolved: A reply stays understandable after delayed, partial, or reordered delivery.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 48,
+        "end_line": 54,
+        "heading": "### M19 — Split and order messages without losing meaning",
+        "section_sha256": "7ac5ad377cea35daa2106b51cba1a0ee22deced75d174b031d1bc0772d82709f",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L48-L54"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T60",
+      "U07",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-033",
+      "Policy-019"
+    ],
+    "mitigated_by": [
+      "Control-033"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M19",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-034",
+    "type": "risk",
+    "title": "Validate content length and segmentation with users",
+    "description": "Failure to achieve or validate the proposed outcome for M20 may leave a barrier unresolved: Users receive the information in a form they can understand and revisit, without excessive notifications or effort.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 56,
+        "end_line": 62,
+        "heading": "### M20 — Validate content length and segmentation with users",
+        "section_sha256": "050baa71c6b4f7d07823eb341cfd0730c6e4564a6b808363d993e0efe42941c7",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L56-L62"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "U07"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-034",
+      "Policy-020"
+    ],
+    "mitigated_by": [
+      "Control-034"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M20",
+    "requirement_class": "RESEARCH"
+  },
+  {
+    "id": "Risk-035",
+    "type": "risk",
+    "title": "Provide understandable and recoverable choices",
+    "description": "Failure to achieve or validate the proposed outcome for M21 may leave a barrier unresolved: The person knows what they can choose and can respond without memorising hidden commands.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 66,
+        "end_line": 72,
+        "heading": "### M21 — Provide understandable and recoverable choices",
+        "section_sha256": "10426488e98c5e9b1343135a22343943a2c4c0d32f813dd71baf6b5c6d656c12",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L66-L72"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T61",
+      "U09",
+      "U13"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-035",
+      "Policy-021"
+    ],
+    "mitigated_by": [
+      "Control-035"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M21",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-036",
+    "type": "risk",
+    "title": "Make controls and their consequences equivalent",
+    "description": "Failure to achieve or validate the proposed outcome for M22 may leave a barrier unresolved: The person can choose an action and understand whether it sends a reply, opens a link or commits a change.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 74,
+        "end_line": 80,
+        "heading": "### M22 — Make controls and their consequences equivalent",
+        "section_sha256": "6520678de8aaa7fc98584311ac359df735af7b173d1b4aeeb6758dbd667db11a",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L74-L80"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T62",
+      "U09"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-036",
+      "Policy-022"
+    ],
+    "mitigated_by": [
+      "Control-036"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M22",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-037",
+    "type": "risk",
+    "title": "Avoid reliance on unavailable presentation and interaction semantics",
+    "description": "Failure to achieve or validate the proposed outcome for M23 may leave a barrier unresolved: Information and choices make sense in plain text, speech and braille, regardless of decorative formatting.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 82,
+        "end_line": 88,
+        "heading": "### M23 — Avoid reliance on unavailable presentation and interaction semantics",
+        "section_sha256": "3dea32369d772ad95f1121890133c50a26e383513f17e1eaf67f106d660ef671",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L82-L88"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T63",
+      "U09"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-037",
+      "Policy-023"
+    ],
+    "mitigated_by": [
+      "Control-037"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M23",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-038",
+    "type": "risk",
+    "title": "Preserve factual and emotional meaning",
+    "description": "Failure to achieve or validate the proposed outcome for M24 may leave a barrier unresolved: The person receives the message's meaning and tone without having to interpret an emoji or GIF.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 92,
+        "end_line": 98,
+        "heading": "### M24 — Preserve factual and emotional meaning",
+        "section_sha256": "92916d37e2033aea337a317ac910bf0b9764d8ec683e54c9741744494c1204f8",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L92-L98"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T64",
+      "U08"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-038",
+      "Policy-024"
+    ],
+    "mitigated_by": [
+      "Control-038"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M24",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-039",
+    "type": "risk",
+    "title": "Provide context-appropriate equivalents for meaningful non-text content",
+    "description": "Failure to achieve or validate the proposed outcome for M25 may leave a barrier unresolved: Someone who cannot see an image, sticker or custom emoji receives its relevant information or function.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 100,
+        "end_line": 106,
+        "heading": "### M25 — Provide context-appropriate equivalents for meaningful non-text content",
+        "section_sha256": "aa5b0b4f648e24ba11c78e0e3c48053e28b4a821428230260ab6dbaa8f67b7df",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L100-L106"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T65"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "accessibility_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-039",
+      "Policy-025"
+    ],
+    "mitigated_by": [
+      "Control-039"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M25",
+    "requirement_class": "BASELINE"
+  },
+  {
+    "id": "Risk-040",
+    "type": "risk",
+    "title": "Avoid flashing and uncontrolled moving content",
+    "description": "Failure to achieve or validate the proposed outcome for M26 may leave a barrier unresolved: Service-controlled web content does not expose the person to prohibited flashing.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 108,
+        "end_line": 114,
+        "heading": "### M26 — Avoid flashing and uncontrolled moving content",
+        "section_sha256": "1e7812badfd13fb15e84de937bd10100dca63e741d7473d555ea727962be6721",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L108-L114"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T66"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "accessibility_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-040",
+      "Policy-026"
+    ],
+    "mitigated_by": [
+      "Control-040"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M26",
+    "requirement_class": "BASELINE"
+  },
+  {
+    "id": "Risk-041",
+    "type": "risk",
+    "title": "Mitigate client limitations for meaningful symbols and media",
+    "description": "Failure to achieve or validate the proposed outcome for M27 may leave a barrier unresolved: A third-party or limited client does not make essential information inaccessible.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 116,
+        "end_line": 122,
+        "heading": "### M27 — Mitigate client limitations for meaningful symbols and media",
+        "section_sha256": "8458d45489850f1dc0fc91f0755224471f7f4ff1927e738b1de8ee072ea489e2",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L116-L122"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T67",
+      "U08"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-041",
+      "Policy-027"
+    ],
+    "mitigated_by": [
+      "Control-041"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M27",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-042",
+    "type": "risk",
+    "title": "Control motion and automatic updates where required",
+    "description": "Failure to achieve or validate the proposed outcome for M28 may leave a barrier unresolved: The person can control distracting movement and auto-updating information.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "0b23d565b8141de6cedc23d20953410db4656dcb",
+        "start_line": 124,
+        "end_line": 130,
+        "heading": "### M28 — Control motion and automatic updates where required",
+        "section_sha256": "5fd4316dd2610f6bdac28e6bae9faceb69e31ab26bfeaa21b306e36954799057",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/0b23d565b8141de6cedc23d20953410db4656dcb/Accessible_Messaging_Channels.md#L124-L130"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T68"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "accessibility_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-042",
+      "Policy-028"
+    ],
+    "mitigated_by": [
+      "Control-042"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M28",
+    "requirement_class": "BASELINE"
+  },
+  {
+    "id": "Risk-043",
+    "type": "risk",
+    "title": "Use safe and adaptable animation in messaging clients",
+    "description": "Failure to achieve or validate the proposed outcome for M29 may leave a barrier unresolved: The person can receive the same message without unnecessary motion or sensory load.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 132,
+        "end_line": 138,
+        "heading": "### M29 — Use safe and adaptable animation in messaging clients",
+        "section_sha256": "7f7cc712cbe7c23654e79a6a3ad58b56a536103351496a34fa04f9015f5746a8",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L132-L138"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T69",
+      "U08"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-043",
+      "Policy-029"
+    ],
+    "mitigated_by": [
+      "Control-043"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M29",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-044",
+    "type": "risk",
+    "title": "Evaluate emotional equivalence and symbol interpretation",
+    "description": "Failure to achieve or validate the proposed outcome for M30 may leave a barrier unresolved: Recipients perceive comparable reassurance, warmth, dignity and clarity without disproportionate effort or sensory burden.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 140,
+        "end_line": 146,
+        "heading": "### M30 — Evaluate emotional equivalence and symbol interpretation",
+        "section_sha256": "d2b9632113f01e2bb9fe2bb2842c03ad058d48e8a7933ef446f48ee6cacb5ed8",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L140-L146"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "U08",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-044",
+      "Policy-030"
+    ],
+    "mitigated_by": [
+      "Control-044"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M30",
+    "requirement_class": "RESEARCH"
+  },
+  {
+    "id": "Risk-045",
+    "type": "risk",
+    "title": "Find previous information and recover context",
+    "description": "Failure to achieve or validate the proposed outcome for M31 may leave a barrier unresolved: The person can recover an earlier decision or fact without searching a long chat or remembering a message location.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 150,
+        "end_line": 156,
+        "heading": "### M31 — Find previous information and recover context",
+        "section_sha256": "881b9aca0b18f3771d133e39e2430807f370a7cd908fe210048370c942fa3237",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L150-L156"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T70",
+      "U09",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-045",
+      "Policy-031"
+    ],
+    "mitigated_by": [
+      "Control-045"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M31",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-046",
+    "type": "risk",
+    "title": "Reconcile delivery, delayed replies and uncertain outcomes",
+    "description": "Failure to achieve or validate the proposed outcome for M32 may leave a barrier unresolved: Delayed, duplicated or lost messages do not cause confusion, duplicated execution or misleading state.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 158,
+        "end_line": 164,
+        "heading": "### M32 — Reconcile delivery, delayed replies and uncertain outcomes",
+        "section_sha256": "2183481a9297cba4b6459cbae6294c524f15deed3a3f68e071d5916acb9e3281",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L158-L164"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T71",
+      "U09",
+      "U13",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-046",
+      "Policy-032"
+    ],
+    "mitigated_by": [
+      "Control-046"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M32",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-047",
+    "type": "risk",
+    "title": "Provide a usable equivalent route and protect privacy",
+    "description": "Failure to achieve or validate the proposed outcome for M33 may leave a barrier unresolved: A person can leave an unusable channel, continue an essential task and retain control of personal information.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "0b23d565b8141de6cedc23d20953410db4656dcb",
+        "start_line": 166,
+        "end_line": 172,
+        "heading": "### M33 — Provide a usable equivalent route and protect privacy",
+        "section_sha256": "be6a453650c3df76e25d051e676e819324c44e239dc1e2bbfcfd37903a6390e8",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/0b23d565b8141de6cedc23d20953410db4656dcb/Accessible_Messaging_Channels.md#L166-L172"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T72",
+      "U09",
+      "U14",
+      "U15",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-047",
+      "Policy-033"
+    ],
+    "mitigated_by": [
+      "Control-047"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M33",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-048",
+    "type": "risk",
+    "title": "Define the voice service and ownership contract",
+    "description": "Failure to achieve or validate the proposed outcome for M34 may leave a barrier unresolved: The person can discover the service, understand its identity and use the intended complete journey with a suitable access mode.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 19,
+        "end_line": 25,
+        "heading": "### M34 — Define the voice service and ownership contract",
+        "section_sha256": "163afe18fa629678a59202a6b97ccfc65a10e67665fe8cad31dbbe8d7dd6d72c",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L19-L25"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T73",
+      "U12"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-048",
+      "Policy-034"
+    ],
+    "mitigated_by": [
+      "Control-048"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M34",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-049",
+    "type": "risk",
+    "title": "Communicate state and turn ownership",
+    "description": "Failure to achieve or validate the proposed outcome for M35 may leave a barrier unresolved: The person knows whose turn it is, what is happening and which actions remain possible.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 27,
+        "end_line": 33,
+        "heading": "### M35 — Communicate state and turn ownership",
+        "section_sha256": "788a53531b8db11702be543432c6fe140c7306c7e557829fc464dcc3a07978a9",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L27-L33"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T74",
+      "U10",
+      "U13",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-049",
+      "Policy-035"
+    ],
+    "mitigated_by": [
+      "Control-049"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M35",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-050",
+    "type": "risk",
+    "title": "Present manageable, contextual information",
+    "description": "Failure to achieve or validate the proposed outcome for M36 may leave a barrier unresolved: The person can identify relevant choices and understand important information without excessive working-memory demands.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 51,
+        "end_line": 57,
+        "heading": "### M36 — Present manageable, contextual information",
+        "section_sha256": "00f94f654ce9c7a8b66b5b3b724f3bb1a799ebf8a3200875cdd4a51c5ede8976",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L51-L57"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T75",
+      "U10",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-050",
+      "Policy-036"
+    ],
+    "mitigated_by": [
+      "Control-050"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M36",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-051",
+    "type": "risk",
+    "title": "Give orientation, progress and a way back",
+    "description": "Failure to achieve or validate the proposed outcome for M37 may leave a barrier unresolved: The person understands where they are, why information is needed, what has already been completed and how to recover their place.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 59,
+        "end_line": 65,
+        "heading": "### M37 — Give orientation, progress and a way back",
+        "section_sha256": "2963e80c6d1ec8942af8dabb39f1ee9e91f00bff8d113acfbb86e47f9826adb7",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L59-L65"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T76",
+      "U10",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-051",
+      "Policy-037"
+    ],
+    "mitigated_by": [
+      "Control-051"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M37",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-052",
+    "type": "risk",
+    "title": "Repeat, recap and resume",
+    "description": "Failure to achieve or validate the proposed outcome for M38 may leave a barrier unresolved: The person retrieves essential information or continues after an interruption without restarting unnecessarily.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 67,
+        "end_line": 73,
+        "heading": "### M38 — Repeat, recap and resume",
+        "section_sha256": "1070e80452d7f9e8ca9b27758ddd626cc422ab5305a4643000f89e48e10fabec",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L67-L73"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T77",
+      "U10",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-052",
+      "Policy-038"
+    ],
+    "mitigated_by": [
+      "Control-052"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M38",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-053",
+    "type": "risk",
+    "title": "Respect turn boundaries and support alternatives",
+    "description": "Failure to achieve or validate the proposed outcome for M39 may leave a barrier unresolved: A person can finish a contribution using their preferred available input method without the agent prematurely acting.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 77,
+        "end_line": 83,
+        "heading": "### M39 — Respect turn boundaries and support alternatives",
+        "section_sha256": "b4bd22a6dd56e469d91a862119606da5b60c10fb71fda99ec72acbdb2f740174",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L77-L83"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T78",
+      "U11",
+      "U12"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-053",
+      "Policy-039"
+    ],
+    "mitigated_by": [
+      "Control-053"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M39",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-054",
+    "type": "risk",
+    "title": "Handle silence and time pressure without forcing a response",
+    "description": "Failure to achieve or validate the proposed outcome for M40 may leave a barrier unresolved: A person has a fair chance to think, formulate, speak and recover even if they need extra time.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 85,
+        "end_line": 91,
+        "heading": "### M40 — Handle silence and time pressure without forcing a response",
+        "section_sha256": "06571f51e36e30a48a3de8746cee2c12c472b374f4832c8b81deda6909177824",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L85-L91"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T79",
+      "U11",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-054",
+      "Policy-040"
+    ],
+    "mitigated_by": [
+      "Control-054"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M40",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-055",
+    "type": "risk",
+    "title": "Interrupt, pause and stop with precise effects",
+    "description": "Failure to achieve or validate the proposed outcome for M41 may leave a barrier unresolved: A person controls spoken output and can stop or redirect work without creating uncertainty about what occurred.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 93,
+        "end_line": 99,
+        "heading": "### M41 — Interrupt, pause and stop with precise effects",
+        "section_sha256": "1df9e2e0480552fbd53253d545119a9a2379bdf81397ab527066d19952580add",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L93-L99"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T80",
+      "U11",
+      "U13"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-055",
+      "Policy-041"
+    ],
+    "mitigated_by": [
+      "Control-055"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M41",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-056",
+    "type": "risk",
+    "title": "Support user-controlled presentation and pacing",
+    "description": "Failure to achieve or validate the proposed outcome for M42 may leave a barrier unresolved: A person can understand spoken information at a comfortable pace and in manageable units.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 101,
+        "end_line": 107,
+        "heading": "### M42 — Support user-controlled presentation and pacing",
+        "section_sha256": "bcacc887d11dfd00452bd922a960bd880b5bf6c165f58ead1a1bb6d9a375f66f",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L101-L107"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T81",
+      "U11"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-056",
+      "Policy-042"
+    ],
+    "mitigated_by": [
+      "Control-056"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M42",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-057",
+    "type": "risk",
+    "title": "Evaluate speech interaction preferences and cognitive load",
+    "description": "Failure to achieve or validate the proposed outcome for M43 may leave a barrier unresolved: The person can comprehend, respond, keep their place and exercise control with manageable effort and no unnecessary time pressure.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 109,
+        "end_line": 115,
+        "heading": "### M43 — Evaluate speech interaction preferences and cognitive load",
+        "section_sha256": "5e15cebace448851437e1b63d3ec954acc93fe7233c008fa91e9b6d6586f4d48",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L109-L115"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "U10",
+      "U11",
+      "U12",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-057",
+      "Policy-043"
+    ],
+    "mitigated_by": [
+      "Control-057"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M43",
+    "requirement_class": "RESEARCH"
+  },
+  {
+    "id": "Risk-058",
+    "type": "risk",
+    "title": "Repair misrecognition and misunderstanding",
+    "description": "Failure to achieve or validate the proposed outcome for M44 may leave a barrier unresolved: A person can correct what the system heard or meant without repeatedly restating the whole request.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 119,
+        "end_line": 125,
+        "heading": "### M44 — Repair misrecognition and misunderstanding",
+        "section_sha256": "6b889b1339e18f27082c120b6ae497747721f3d94336367268a43b8914164956",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L119-L125"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T82",
+      "U11",
+      "U12",
+      "U13"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-058",
+      "Policy-044"
+    ],
+    "mitigated_by": [
+      "Control-058"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M44",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-059",
+    "type": "risk",
+    "title": "Verify and confirm consequential actions through the voice route",
+    "description": "Failure to achieve or validate the proposed outcome for M45 may leave a barrier unresolved: A person understands and can correct or decline an important action before it is executed, with a truthful outcome afterwards.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 127,
+        "end_line": 133,
+        "heading": "### M45 — Verify and confirm consequential actions through the voice route",
+        "section_sha256": "3cb20d090ab8c31e9a6a554711cb21e1594d0483669ff43312837385f187b3ed",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L127-L133"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T83",
+      "U13"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-059",
+      "Policy-045"
+    ],
+    "mitigated_by": [
+      "Control-059"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M45",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-060",
+    "type": "risk",
+    "title": "End, pause or transfer without ambiguous consequences",
+    "description": "Failure to achieve or validate the proposed outcome for M46 may leave a barrier unresolved: The person can finish, leave, return or reach another service with clarity over what was completed and retained.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 135,
+        "end_line": 141,
+        "heading": "### M46 — End, pause or transfer without ambiguous consequences",
+        "section_sha256": "ec87ff2772fef198524da80b3f9da9ef5e8957ef2a91647c34b59a593d0c0760",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L135-L141"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T84",
+      "U12",
+      "U13",
+      "U14",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-060",
+      "Policy-046"
+    ],
+    "mitigated_by": [
+      "Control-060"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M46",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-061",
+    "type": "risk",
+    "title": "Protect conversational privacy in both surroundings and systems",
+    "description": "Failure to achieve or validate the proposed outcome for M47 may leave a barrier unresolved: A person can access the service without avoidable disclosure to bystanders, other device users or unauthorised personnel.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 145,
+        "end_line": 151,
+        "heading": "### M47 — Protect conversational privacy in both surroundings and systems",
+        "section_sha256": "eb1e5ac647d9b967984a892d7731c3fdb228bb1bcc78fc3b2af34ff4bf3c38fa",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L145-L151"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T85",
+      "U14",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-061",
+      "Policy-047"
+    ],
+    "mitigated_by": [
+      "Control-061"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M47",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-062",
+    "type": "risk",
+    "title": "Assess applicable web consequential-action safeguards separately",
+    "description": "Failure to achieve or validate the proposed outcome for M48 may leave a barrier unresolved: User can avoid or correct an error in an applicable web process with legal, financial or user-data consequences.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "0b23d565b8141de6cedc23d20953410db4656dcb",
+        "start_line": 153,
+        "end_line": 159,
+        "heading": "### M48 — Assess applicable web consequential-action safeguards separately",
+        "section_sha256": "d8a327f3eaf591a3d7523299d33a92ea6060ceb41d69648d3663a8f9d0f8beeb",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/0b23d565b8141de6cedc23d20953410db4656dcb/Accessible_Voice_Conversational_Experiences.md#L153-L159"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T86",
+      "U13"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "accessibility_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-062",
+      "Policy-048"
+    ],
+    "mitigated_by": [
+      "Control-062"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M48",
+    "requirement_class": "BASELINE",
+    "research_evidence_scope": "U13 informs user outcome only; it does not establish a WCAG criterion pass."
+  },
+  {
+    "id": "Risk-063",
+    "type": "risk",
+    "title": "Meet applicable web timing requirements",
+    "description": "Failure to achieve or validate the proposed outcome for M49 may leave a barrier unresolved: A person can complete an applicable time-limited web interaction without unnecessary exclusion.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "0b23d565b8141de6cedc23d20953410db4656dcb",
+        "start_line": 161,
+        "end_line": 167,
+        "heading": "### M49 — Meet applicable web timing requirements",
+        "section_sha256": "0d5b74587177a329856796c6774d2ccef14325af5f8fe28a02bc7d6fa824e22f",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/0b23d565b8141de6cedc23d20953410db4656dcb/Accessible_Voice_Conversational_Experiences.md#L161-L167"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T87"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "accessibility_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-063",
+      "Policy-049"
+    ],
+    "mitigated_by": [
+      "Control-063"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M49",
+    "requirement_class": "BASELINE"
+  },
+  {
+    "id": "Risk-064",
+    "type": "risk",
+    "title": "Set specialist safety boundaries for in-car and other safety-critical contexts",
+    "description": "Failure to achieve or validate the proposed outcome for M50 may leave a barrier unresolved: Access to assistance does not introduce a materially unsafe interaction or unjustified claim of safety.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 169,
+        "end_line": 175,
+        "heading": "### M50 — Set specialist safety boundaries for in-car and other safety-critical contexts",
+        "section_sha256": "095dd8aea65bffb8f930a0c0c9c07d7c47900afe4e8fbb3723583dfe30aba30f",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L169-L175"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T88"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-064",
+      "Policy-050"
+    ],
+    "mitigated_by": [
+      "Control-064"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M50",
+    "requirement_class": "DELIVERY"
+  },
+  {
+    "id": "Risk-065",
+    "type": "risk",
+    "title": "Provide and assess equivalent non-speech/non-hearing routes",
+    "description": "Failure to achieve or validate the proposed outcome for M51 may leave a barrier unresolved: A person who cannot speak, cannot hear, or cannot use the deployed voice interaction in context can access the same underlying service outcome.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 177,
+        "end_line": 183,
+        "heading": "### M51 — Provide and assess equivalent non-speech/non-hearing routes",
+        "section_sha256": "cbe2c940ea3b65904eae9febbfa23b8b8a8d06636915d91095c66dbd8fae319a",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L177-L183"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T89",
+      "U12",
+      "U14",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-065",
+      "Policy-051"
+    ],
+    "mitigated_by": [
+      "Control-065"
+    ],
+    "classification": "candidate_scenario",
+    "risk_level_basis": "Provisional review priority only; assess actual likelihood, severity and residual risk in the target service.",
+    "observed_status": "not_assessed",
+    "methodology_id": "M51",
+    "requirement_class": "DELIVERY"
   }
 ]

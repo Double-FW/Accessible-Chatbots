@@ -34,7 +34,7 @@ jobs:
           python chunk_sources.py --check
           python eval_retrieval.py --validate --run --minimum-chunk-hit-five 22
           python eval_retrieval.py --questions eval_holdback.json --validate --run
-          python eval_v2.py --check-floor
+          python eval_v2.py --check-routed-floor
           python -m unittest discover -s tests
       - name: Propose reviewed refresh
         env:

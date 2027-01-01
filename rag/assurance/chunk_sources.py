@@ -235,7 +235,10 @@ def owner_id(source, path, meta):
     heading = path[-1]
     rules = {"chatbot_RAG.md": r"^(C\d{2})\s+\|",
              "Accessible_Chatbot_Delivery_Methodologies.md": r"^\d+\\?\.\s+(M\d{2})\b",
-             "Accessible_Chatbot_Testing_Brief.md": r"^([TU]\d{2})\b"}
+             "Accessible_Chatbot_Testing_Brief.md": r"^([TU]\d{2})\b",
+             "Accessible_Messaging_Channels.md": r"^(M\d{2})\b",
+             "Accessible_Voice_Conversational_Experiences.md": r"^(M\d{2})\b",
+             "Accessible_Conversational_Channels_Testing_and_Optimisation.md": r"^([TU]\d{2})\b"}
     pattern = rules.get(source["path"])
     match = re.match(pattern, heading) if pattern else None
     return match.group(1) if match else meta.get("guide_id") or meta.get("asset_id")

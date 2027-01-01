@@ -831,6 +831,336 @@
       "must": [
         "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
       ]
+    },
+    {
+      "id": "V2-D-031",
+      "family": "messaging_length",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "A long SMS needs splitting. What makes the segments accessible without treating provider limits as reading limits?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "messaging_length-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C25",
+              "phrase": "C25 | Messaging channel contract, content and segmentation"
+            },
+            {
+              "source_id": "ACB-S010",
+              "record_id": "M19"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep meaning, material conditions and semantic units intact; verify actual encoding and order."
+      ]
+    },
+    {
+      "id": "V2-D-032",
+      "family": "messaging_choice",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "What should happen when Messenger quick replies are unavailable or a user replies with an old choice number?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "messaging_choice-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C26",
+              "phrase": "C26 | Messaging replies, controls and formatting"
+            },
+            {
+              "source_id": "ACB-S010",
+              "record_id": "M21"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Offer equivalent typed replies and clarify stale or ambiguous context before action."
+      ]
+    },
+    {
+      "id": "V2-D-033",
+      "family": "messaging_symbols",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should custom emoji and GIFs be authored for screen reader users in WhatsApp?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "messaging_symbols-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C27",
+              "phrase": "C27 | Messaging emoji, GIFs, media and emotional meaning"
+            },
+            {
+              "source_id": "ACB-S010",
+              "record_id": "M24"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use words for meaning, static alternatives where needed, verify real client speech and avoid flashing; BBC guidance is DELIVERY, not universal AA."
+      ]
+    },
+    {
+      "id": "V2-D-034",
+      "family": "messaging_receipts",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "An SMS provider accepted a delivery but the backend acknowledgement was lost. Can the service repeat a booking change?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "messaging_receipts-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C28",
+              "phrase": "C28 | Messaging history, delivery reconciliation and equivalent routes"
+            },
+            {
+              "source_id": "ACB-S010",
+              "record_id": "M32"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish acceptance, delivery and actual action; reconcile before retry and avoid duplicates."
+      ]
+    },
+    {
+      "id": "V2-D-035",
+      "family": "voice_orientation",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "In a screenless telephone service what replaces preserving transcript scroll position?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "voice_orientation-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C29",
+              "phrase": "C29 | Voice-only scope, state, orientation and recap"
+            },
+            {
+              "source_id": "ACB-S011",
+              "record_id": "M38"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Give orientation, repeat, recap, back and resume as appropriate."
+      ]
+    },
+    {
+      "id": "V2-D-036",
+      "family": "voice_pause",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "If a caller pauses halfway through an answer, how should a spoken service handle silence and interruption?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "voice_pause-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C30",
+              "phrase": "C30 | Voice turn-taking, silence, interruption and pacing"
+            },
+            {
+              "source_id": "ACB-S011",
+              "record_id": "M40"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not interpret silence as assent; distinguish end-of-turn, expiry and stopping audio versus cancellation."
+      ]
+    },
+    {
+      "id": "V2-D-037",
+      "family": "voice_confirmation",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should voice-only agents confirm consequential actions and support users who cannot speak or hear?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "voice_confirmation-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C31",
+              "phrase": "C31 | Voice repair, decisions, endings, privacy and safety boundaries"
+            },
+            {
+              "source_id": "ACB-S011",
+              "record_id": "M51"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify action after consent and provide equivalent end-to-end non-speech and non-hearing routes, not just keypad."
+      ]
+    },
+    {
+      "id": "V2-D-038",
+      "family": "voice_safety",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Can a voice-only in-car service be declared safe just because it is hands-free?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "voice_safety-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C31",
+              "phrase": "C31 | Voice repair, decisions, endings, privacy and safety boundaries"
+            },
+            {
+              "source_id": "ACB-S011",
+              "record_id": "M50"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Require qualified safety and regulatory review; no generic assurance."
+      ]
+    },
+    {
+      "id": "V2-D-039",
+      "family": "channel_test",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "What test evidence is needed to claim an alternative messaging or voice route is usable?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "channel_test-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C32",
+              "phrase": "C32 | Channel testing, research and optimisation"
+            },
+            {
+              "source_id": "ACB-S012",
+              "record_id": "T89"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use actual real-device end-to-end test evidence, user research where needed and keep missing results Not run or Blocked."
+      ]
+    },
+    {
+      "id": "V2-D-040",
+      "family": "channel_research",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should a team evaluate voice service pacing for age-related memory and comprehension needs?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "channel_research-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C32",
+              "phrase": "C32 | Channel testing, research and optimisation"
+            },
+            {
+              "source_id": "ACB-S012",
+              "record_id": "U15"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Recruit by self-described needs; accessible participation, task outcome and comprehension, no inference or universal rate."
+      ]
     }
   ]
 }

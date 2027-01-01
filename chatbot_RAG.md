@@ -268,3 +268,81 @@ Core: C00+C01+C02+C20. Complete chatbot: core+C03–C14+C19; add enabled feature
 Source mapping: M01→C01; M02→C02/C08; M03→C03; M04→C03/C04; M05→C05; M06→C06; M07→C07/C08; M08→C09/C10; M09→C11; M10→C12/C13; M11→C14/C15; M12→C16/C17; M13→C19; M14→C20/C21; M15→C20; M16→C22. T/U IDs retain the companion testing brief’s identifiers; they are traceability labels, not external content dependencies for generation.
 
 Basis: the two companion documents synthesise Double FW Inclusive Chatbot Interfaces Reference v1.1 and Accessible Branded Chatbot Generation Prompt Template v1.2 (24 September 2026), WCAG 2.2, WAI-ARIA Authoring Practices, H102, ARIA23, status-message guidance and conditional Microsoft/axe documentation. This compact derivative retains generation rules and expected outcomes; detailed audit scripts and the full criterion ledger remain in the testing brief. It is not a new source review or a tested product certification. Review on declared change triggers and before making current compliance claims.
+
+Channel routes (proposed extension): for WhatsApp, Messenger, SMS or RCS retrieve C25–C28; for telephone IVR, smart speakers and standalone conversational voice retrieve C29–C31. Add C32 for channel testing or optimisation. Always include core and expand dependencies, applying shared web guidance only where the actual surface warrants it. C16 remains optional voice in a web chat; it is not the voice-only route. C24 remains the separate reusable prompt. See [messaging guidance](Accessible_Messaging_Channels.md), [voice guidance](Accessible_Voice_Conversational_Experiences.md) and [channel testing and optimisation](Accessible_Conversational_Channels_Testing_and_Optimisation.md). Use [LGIR+S design thinking](LGIR_S_Design_Thinking_for_Accessible_Chat.md) as a discussion draft, not adopted policy or observed evidence.
+
+C25 | Messaging channel contract, content and segmentation
+
+Tags: WhatsApp, Messenger, SMS, RCS, encoding, length, splitting, M17, M18, M19, M20. Dependencies: C01, C02, C11. Tests: T58–T60, U07, U09.
+
+DELIVERY (M17–M19): Record actual API/client/carrier/device, supported modes, languages, costs, capability and ownership. Keep essential conditions and next action together; offer summary, stepwise or full detail. Count actual encoding and provider message-type limits; do not split graphemes, links, dates, quantities or conditions in ways that change meaning. Distinguish provider-side SMS concatenation from independently delivered messages; do not presume reassembly, order or readability. If partial or stale information makes a decision unsafe, restore it before asking for a choice.
+
+RESEARCH (M20): Compare materially equivalent variants with consenting users; transport limits are not universal reading lengths. Never infer disability or require disclosure to adapt. Full source: Accessible_Messaging_Channels.md.
+
+Accept: actual client presents coherent complete content, supported limits are established, and untested conditions and research remain explicit.
+
+C26 | Messaging replies, controls and formatting
+
+Tags: numbered replies, buttons, plain text, formatting, M21, M22, M23. Dependencies: C25. Tests: T61–T63, U09, U13.
+
+DELIVERY (M21–M23): Label choices with meaning and a stable, current context; accept equivalent typed number or label when supported, clarify ambiguous and stale replies. Show consequence before submission; do not silently reuse an earlier number or suggestion. If interactive buttons are unavailable, offer a discoverable text route with equivalent outcome. Verify actual client label, order and activation; avoid meaning dependent on formatting, colour or visual layout, and avoid punctuation-heavy pseudo-tables. Do not promise native ARIA, live regions, focus control or keyboard behaviour outside the owned surface.
+
+Accept: selections and corrections produce the intended action once on actual clients, including missing-button and expired-context variants.
+
+C27 | Messaging emoji, GIFs, media and emotional meaning
+
+Tags: emoji, custom emoji, GIF, stickers, animation, symbols, screen reader, BBC GEL, M24, M25, M26, M27, M28, M29, M30. Dependencies: C25. Tests: T64–T69, U08, U16.
+
+DELIVERY (M24, M27, M29): Make meaning and actionable conditions available in words; emoji enhance, not replace meaning. Avoid ambiguity and repeated symbols; verify actual screen-reader speech/braille. Use meaningful alternatives for custom symbols, stickers and media; if the native client cannot carry an alternative, send equivalent text or an accessible route. Prefer static media, avoid rapid animation and flashing; provide static alternatives and do not assume autoplay/reduced-motion control in another client. BBC GEL custom emoji and GIF guidance supports these delivery choices, not platform claims or an AA mandate.
+
+BASELINE only where applicable to a controlled web surface: M25 WCAG 2.2 SC 1.1.1, M26 SC 2.3.1, M28 SC 2.2.2 (apply the actual criterion, conditions and exceptions). Do not relabel native-client presentation as web conformance.
+
+RESEARCH (M30): Evaluate interpretation, emotional equivalence, clarity and dignity with affected users, not a sentiment classifier or a universal emoji rule.
+
+Accept: message meaning and critical media information survive alternatives, applicable web assertions have actual evidence, and platform-specific limits are explicit.
+
+C28 | Messaging history, delivery reconciliation and equivalent routes
+
+Tags: message history, delayed replies, SMS fallback, receipt, alternative route, privacy, M31, M32, M33. Dependencies: C25, C26, C17, C19. Tests: T70–T72, U09, U13–U16.
+
+DELIVERY (M31–M33): Supply identifiable task summaries, current status and earlier information on request; do not assume service control of native scroll/history. Distinguish accepted, delivered/read (where supported), response received and actual action; duplicates, stale messages, unknown receipt and delivery failure must not create duplicate or unauthorised actions. Reconcile against backend truth before retry/fallback. Provide equivalent end-to-end access, including authentication, context handoff, corrections and outcome, without forcing disclosure or an inaccessible mode. Explain availability, cost, delay, privacy and consent to transfer.
+
+Accept: the actual service outcome is verified, re-entry is meaningful, unknown delivery stays unknown and the alternative route is usable.
+
+C29 | Voice-only scope, state, orientation and recap
+
+Tags: telephone, IVR, smart speaker, voice-only, working memory, repeat, recap, M34, M35, M36, M37, M38. Dependencies: C01, C02, C11. Tests: T73–T77, U10, U12, U15, U16.
+
+DELIVERY (M34–M38): Record service purpose, identity, actual recognition/output capabilities, input/output modes, language, ownership, privacy and limits. Distinguish listening, provisional recognition, processing, playback and actual action. Give meaningful turn cues, context, next step, progress, repeat, recap, back and resumption. Keep spoken choices manageable, say meaning and digit/command together, retain important conditions and offer fuller detail. No universal number of choices is established. Replace visual scroll/focus preservation with on-demand orientation, repeat and recap where no screen exists; hybrid web components still need applicable web behaviour.
+
+Accept: the user knows state and next step and can recover earlier decisions without recalling an exact prompt.
+
+C30 | Voice turn-taking, silence, interruption and pacing
+
+Tags: barge-in, pause, timeout, speech rate, silence, turn-taking, M39, M40, M41, M42, M43. Dependencies: C29. Tests: T78–T81, U10–U12, U13, U16.
+
+DELIVERY (M39–M42): Support natural pauses and explicit completion where offered; silence, provisional or partial recognition is not agreement. Avoid rushing; distinguish input timeout, session expiry and backend action. Offer waiting, repeat, rate/detail controls and alternate input where supported. Make stopping audio, cancelling generation and cancelling actual service action distinct and truthful. If interruption is unavailable, provide another usable means of control; verify real device behaviour.
+
+RESEARCH (M43): Evaluate preferences, pacing, working memory and comprehension with consenting users including people who use AAC or alternative modes; no universal pause, speed, retries or diagnosis inference.
+
+Accept: actual state is correct after silence, interruption, correction and return, and preference is available without disclosure.
+
+C31 | Voice repair, decisions, endings, privacy and safety boundaries
+
+Tags: misrecognition, confirmation, cancellation, non-speech, non-hearing, relay, in-car, M44, M45, M46, M47, M48, M49, M50, M51. Dependencies: C29, C30, C17, C19. Tests: T82–T89, U12–U16.
+
+DELIVERY (M44–M47, M50, M51): Confirm or repair uncertain details without discarding valid context; allow correction before consequential approval, and verify actual execution. End, pause and transfer with clear consequences and privacy; avoid reading sensitive details aloud by default where others may hear. Non-speech input and non-hearing output both need an equivalent end-to-end route; keypad alone may not establish non-hearing access. Do not claim unsupported relay, human service, transcription or cancellation. In-car and safety-critical delivery needs qualified human safety and regulatory review before approval; no generic safety assurance, live driving test or assumed safe voice use.
+
+BASELINE only where applicable to a controlled web surface: M48 SC 3.3.4 (legal/financial commitments, user-controllable stored data changes/deletion, or user test-response submission; apply permitted reversible, check/correct or review/confirm/correct safeguards); M49 SC 2.2.1 (apply actual timing exceptions and conditions; extension route requires advance warning, at least 20 seconds for a simple action and at least ten extensions). Standalone voice is not WCAG web conformance; other ICT/legal obligations require separate determination.
+
+Accept: actual action and consent agree, alternative access is verified, privacy respected and unapproved safety-critical functions remain restricted.
+
+C32 | Channel testing, research and optimisation
+
+Tags: real devices, expert tests, moderated research, outcome, traceability, messaging, voice, Not run. Dependencies: C20, C21, C22. Tests: T58–T89, U07–U16.
+
+DELIVERY: Use the separate Accessible_Conversational_Channels_Testing_and_Optimisation.md guide for setup, steps, expected outcomes and evidence. Test actual client/carrier/device/AT/host/provider versions; simulators establish only controlled logic, not real-client accessibility. Check authoritative backend outcome, alternate route, timing and transport negative controls, with synthetic fixtures and no real transactions. Keep requirement, classification, scope, case, evidence, status and owner traceable. Every proposed case is Not run; blocked/missing evidence is not a pass.
+
+RESEARCH: Recruit by self-described needs, including vision, hearing, speech/AAC, cognition and age-related comprehension or memory, without forced disclosure; accessible consent, tools, breaks and choice of participation. Measure outcome, material conditions, recovery, effort, privacy, dignity and exclusion separately. Never infer disability from behaviour or combine research and WCAG results into a conformance score.
+
+Accept: separate actual evidence, participant findings, unknowns and accountable release decisions; remediate and retest affected journeys. No test result, adopted control or legal claim is created by this guide.

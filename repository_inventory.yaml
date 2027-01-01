@@ -1141,6 +1141,93 @@
       "related_documents": [
         "mcp/README.md"
       ]
+    },
+    {
+      "path": "Accessible_Messaging_Channels.md",
+      "title": "Accessible messaging channels",
+      "summary": "Proposed W1 M17–M33 messaging channels.",
+      "keywords": [
+        "messaging",
+        "conversational channels",
+        "proposed",
+        "accessibility"
+      ],
+      "topic": "messaging",
+      "authority_level": "guidance",
+      "retrieval_priority": 80,
+      "related_documents": [
+        "chatbot_RAG.md",
+        "Accessible_Voice_Conversational_Experiences.md",
+        "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      ]
+    },
+    {
+      "path": "Accessible_Voice_Conversational_Experiences.md",
+      "title": "Accessible voice conversational experiences",
+      "summary": "Proposed W2 M34–M51 standalone voice guidance.",
+      "keywords": [
+        "voice",
+        "conversational channels",
+        "proposed",
+        "accessibility"
+      ],
+      "topic": "voice",
+      "authority_level": "guidance",
+      "retrieval_priority": 80,
+      "related_documents": [
+        "chatbot_RAG.md",
+        "Accessible_Messaging_Channels.md",
+        "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      ]
+    },
+    {
+      "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md",
+      "title": "Accessible conversational channels testing and optimisation",
+      "summary": "Proposed T58–T89 and U07–U16; all Not run.",
+      "keywords": [
+        "testing",
+        "conversational channels",
+        "proposed",
+        "accessibility"
+      ],
+      "topic": "testing",
+      "authority_level": "guidance",
+      "retrieval_priority": 80,
+      "related_documents": [
+        "chatbot_RAG.md",
+        "Accessible_Messaging_Channels.md",
+        "Accessible_Voice_Conversational_Experiences.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/chunks-004.jsonl.gz",
+      "title": "chunks-004.jsonl.gz",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/chunks-005.jsonl.gz",
+      "title": "chunks-005.jsonl.gz",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
     }
   ],
   "source_index": {
@@ -1224,6 +1311,181 @@
         "id": "M16",
         "title": "Improve using task outcomes and lived experience",
         "path": "Accessible_Chatbot_Delivery_Methodologies.md"
+      },
+      {
+        "id": "M17",
+        "title": "Establish the channel contract",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M18",
+        "title": "Present manageable, complete messages",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M19",
+        "title": "Split and order messages without losing meaning",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M20",
+        "title": "Validate content length and segmentation with users",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M21",
+        "title": "Provide understandable and recoverable choices",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M22",
+        "title": "Make controls and their consequences equivalent",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M23",
+        "title": "Avoid reliance on unavailable presentation and interaction semantics",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M24",
+        "title": "Preserve factual and emotional meaning",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M25",
+        "title": "Provide context-appropriate equivalents for meaningful non-text content",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M26",
+        "title": "Avoid flashing and uncontrolled moving content",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M27",
+        "title": "Mitigate client limitations for meaningful symbols and media",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M28",
+        "title": "Control motion and automatic updates where required",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M29",
+        "title": "Use safe and adaptable animation in messaging clients",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M30",
+        "title": "Evaluate emotional equivalence and symbol interpretation",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M31",
+        "title": "Find previous information and recover context",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M32",
+        "title": "Reconcile delivery, delayed replies and uncertain outcomes",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M33",
+        "title": "Provide a usable equivalent route and protect privacy",
+        "path": "Accessible_Messaging_Channels.md"
+      },
+      {
+        "id": "M34",
+        "title": "Define the voice service and ownership contract",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M35",
+        "title": "Communicate state and turn ownership",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M36",
+        "title": "Present manageable, contextual information",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M37",
+        "title": "Give orientation, progress and a way back",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M38",
+        "title": "Repeat, recap and resume",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M39",
+        "title": "Respect turn boundaries and support alternatives",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M40",
+        "title": "Handle silence and time pressure without forcing a response",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M41",
+        "title": "Interrupt, pause and stop with precise effects",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M42",
+        "title": "Support user-controlled presentation and pacing",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M43",
+        "title": "Evaluate speech interaction preferences and cognitive load",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M44",
+        "title": "Repair misrecognition and misunderstanding",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M45",
+        "title": "Verify and confirm consequential actions through the voice route",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M46",
+        "title": "End, pause or transfer without ambiguous consequences",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M47",
+        "title": "Protect conversational privacy in both surroundings and systems",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M48",
+        "title": "Assess applicable web consequential-action safeguards separately",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M49",
+        "title": "Meet applicable web timing requirements",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M50",
+        "title": "Set specialist safety boundaries for in-car and other safety-critical contexts",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M51",
+        "title": "Provide and assess equivalent non-speech/non-hearing routes",
+        "path": "Accessible_Voice_Conversational_Experiences.md"
       }
     ],
     "test_and_research_cases": [
@@ -1541,6 +1803,216 @@
         "id": "U06",
         "title": "Obtain further help and report a barrier",
         "path": "Accessible_Chatbot_Testing_Brief.md"
+      },
+      {
+        "id": "T58",
+        "title": "Channel capability and ownership",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T59",
+        "title": "Complete and understandable message content",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T60",
+        "title": "Encoding, coherent splitting and delivery order",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T61",
+        "title": "Numbered choices, plain-language replies and ambiguity",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T62",
+        "title": "Interactive controls and stale choices",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T63",
+        "title": "Meaning that survives formatting differences",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T64",
+        "title": "Meaningful, contextual emoji and emotional expression",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T65",
+        "title": "Meaningful non-text web content",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T66",
+        "title": "Flashing safety on controlled web content",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T67",
+        "title": "Equivalent media and custom-symbol information in messaging clients",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T68",
+        "title": "Pause, stop, hide or frequency control in applicable web content",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T69",
+        "title": "Adaptable and safe animation in third-party messaging",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T70",
+        "title": "History retrieval, recap and re-entry",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T71",
+        "title": "Transport uncertainty, duplicates and consequential state",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T72",
+        "title": "Complete alternative journey and privacy protection",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T73",
+        "title": "Voice scope, identity and capability",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T74",
+        "title": "Listening, speaking, processing and actual action state",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T75",
+        "title": "Contextual, manageable spoken choices",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T76",
+        "title": "Orientation, progress and back navigation",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T77",
+        "title": "Repetition, recap and resumption",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T78",
+        "title": "Turn detection, pauses and explicit completion",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T79",
+        "title": "Silence, waiting and actual expiry",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T80",
+        "title": "Barge-in, stop audio, cancel work and pending actions",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T81",
+        "title": "User-controlled voice presentation and pacing",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T82",
+        "title": "Repair recognition and interpretation without restart",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T83",
+        "title": "Current confirmation, correction and execution truth",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T84",
+        "title": "Ending, pause, transfer and re-entry",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T85",
+        "title": "Environmental and information privacy",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T86",
+        "title": "Applicable web consequential-action safeguards",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T87",
+        "title": "Applicable web timing safeguards",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T88",
+        "title": "Specialist safety boundary and release restriction",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T89",
+        "title": "Equivalent non-speech and non-hearing service access",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U07",
+        "title": "Message length, completeness and segmentation",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U08",
+        "title": "Emoji, GIF alternatives and emotional equivalence",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U09",
+        "title": "Messaging options, transport limitations and accessible alternatives",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U10",
+        "title": "Voice choices, orientation and working memory",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U11",
+        "title": "Pauses, turn-taking and user-controlled pace",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U12",
+        "title": "Non-speech, non-hearing and mixed-mode participation",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U13",
+        "title": "Error repair and consequential confirmation",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U14",
+        "title": "Privacy, ending and transfer",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U15",
+        "title": "Re-entry, comprehension and memory over time",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U16",
+        "title": "Comparative service outcome and preferences",
+        "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
       }
     ],
     "retrieval_concepts": [
@@ -1668,6 +2140,46 @@
         "id": "C24",
         "title": "Reusable generation prompt",
         "path": "Reusable generation prompt.md"
+      },
+      {
+        "id": "C25",
+        "title": "Messaging channel contract, content and segmentation",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C26",
+        "title": "Messaging replies, controls and formatting",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C27",
+        "title": "Messaging emoji, GIFs, media and emotional meaning",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C28",
+        "title": "Messaging history, delivery reconciliation and equivalent routes",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C29",
+        "title": "Voice-only scope, state, orientation and recap",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C30",
+        "title": "Voice turn-taking, silence, interruption and pacing",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C31",
+        "title": "Voice repair, decisions, endings, privacy and safety boundaries",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C32",
+        "title": "Channel testing, research and optimisation",
+        "path": "chatbot_RAG.md"
       }
     ]
   },

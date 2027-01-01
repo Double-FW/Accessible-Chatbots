@@ -21,6 +21,17 @@ The materials are platform-agnostic and intended to be adapted to project-specif
 | [`Reusable generation prompt.md`](Reusable%20generation%20prompt.md) | Standalone reusable prompt for generating or reviewing chatbot design and implementation work. |
 | [`LICENSE`](LICENSE) | Licensing information for the repository. |
 
+## Messaging and voice channels
+
+The proposed W1/W2 extension covers conversational journeys beyond a web panel. Apply relevant web guidance only to applicable surfaces; determine other ICT and legal obligations separately.
+
+- [Messaging channels](Accessible_Messaging_Channels.md) — WhatsApp, Messenger, SMS and RCS (M17–M33).
+- [Voice conversational experiences](Accessible_Voice_Conversational_Experiences.md) — telephone, smart speakers, standalone agents and specialist in-car boundaries (M34–M51).
+- [Channel testing and optimisation](Accessible_Conversational_Channels_Testing_and_Optimisation.md) — expert cases T58–T89 and moderated research U07–U16, all Not run.
+- [LGIR+S design thinking](LGIR_S_Design_Thinking_for_Accessible_Chat.md) — discussion draft, not adopted requirements or observed evidence.
+
+Retrieve C25–C28 for messaging, C29–C31 for voice, and C32 for channel evaluation. The original web route and C24 prompt remain available.
+
 ## Purpose
 
 The repository supports teams in creating chatbot experiences that are accessible to users with:

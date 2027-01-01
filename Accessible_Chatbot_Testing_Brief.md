@@ -848,3 +848,7 @@ Create one row per criterion below, with applicability, rationale, environment, 
 Use with Double FW's Inclusive Chatbot Interfaces Reference version 1.1 and Accessible Branded Chatbot Generation Prompt Template version 1.2, dated 24 September 2026. Criterion terminology follows W3C WCAG 2.2. The related W3C Understanding documents for reflow, contrast, target size, text spacing, timing and accessible authentication inform the measurement cases. WAI-ARIA Authoring Practices, H102, ARIA23 and status-message guidance inform container and notification checks. Bot Framework Web Chat accessibility documentation applies only where that SDK is installed. Record actual versions of axe-core and other test tools in execution evidence.
 
 Review the brief whenever service scope, baseline, supported environments, SDK, model output structures or host integration changes. Version 1.0 establishes 57 test cases, six moderated research scenarios and traceability to 16 methodology requirements. The product owner and QA lead must assign the next review date when adopting the brief.
+
+## Channel extension
+
+For proposed W1/W2 continuation T58–T89 and U07–U16 see [channel testing and optimisation](Accessible_Conversational_Channels_Testing_and_Optimisation.md). All new cases are Not run.
