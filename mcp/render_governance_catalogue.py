@@ -2,11 +2,15 @@
 import argparse,hashlib,json,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-REVISION="c6c8a8bd2784302fb92fe0473fbfb51073c1a3b3"
-PINS={'mcp/policies/policy_register.yaml': '1b25997ae8f4e0ffce225b0265fd7230605d0f3176ea9da67c424fa4c220c14b', 'mcp/controls/control_register.yaml': '87bc95e4a6b022205bd2826748333472391889a362edb15c25f022d78cb5a4ee', 'mcp/risks/risk_register.yaml': '83b80fab2437add597455477d1c2377b8ece95eac99317ac35097a6e1c0427fc', 'mcp/evidence/evidence_requirements.yaml': '1770d1766b05f78f41fac999b8b641ceda7ddee7c426da6380c45a299fc5cf9e', 'mcp/policies/agent_behaviour.yaml': '065ac3a7c17d47f7156f54b70364349ee89bb57419a3bac74add6897943a6c9f'}
+REVISION="9c5b34c01a4644010b28391321eae990104ed083"
+PINS={'mcp/policies/policy_register.yaml': 'a2c00b0fc84bd65f6a8f2a4c2e8e6f47654d9af79a823c2af7d423cc31f89926', 'mcp/controls/control_register.yaml': '83be0da0a5b441f700bf8f773dae7bd3c7c8b0bef4945f1b7eab8251ce7a8f22', 'mcp/risks/risk_register.yaml': '1ba50fbaf8b00ff0d247f50c8535e0d9ef0b098d2de3e0c21145f699912f29e2', 'mcp/evidence/evidence_requirements.yaml': '5992659ba85376bb094528e0f5e2f7d65270ebe223af4475733c135d4277ae2e', 'mcp/policies/agent_behaviour.yaml': '065ac3a7c17d47f7156f54b70364349ee89bb57419a3bac74add6897943a6c9f'}
 OUTPUT="rag/assurance/Human_Readable_Governance_Catalogue.md"
 
-def cell(s):return " ".join(s.split()).replace("|",r"\|")
+def cell(s):
+    # Register descriptions may contain repository-root relative Markdown links.
+    # This generated view lives two levels below the repository root.
+    s = re.sub(r"\]\(([^)\s]+)\)", lambda m: "](" + ("../../" + m[1] if not re.match(r"^(?:[a-z]+:|#|/|\.\./)", m[1], re.I) and (ROOT / m[1].split("#")[0]).is_file() else m[1]) + ")", s)
+    return " ".join(s.split()).replace("|",r"\|")
 def render(root=ROOT):
     data={}
     for path,pin in PINS.items():

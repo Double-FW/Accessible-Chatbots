@@ -6,6 +6,10 @@ mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
 class HumanGovernanceTests(unittest.TestCase):
     def test_reproducible(self):
         self.assertEqual(mod.render(),(ROOT/mod.OUTPUT).read_text())
+    def test_repository_root_link_in_register_description(self):
+        self.assertEqual(mod.cell("[channel guide](Accessible_Conversational_Channels_Testing_and_Optimisation.md)"),
+                         "[channel guide](../../Accessible_Conversational_Channels_Testing_and_Optimisation.md)")
+        self.assertEqual(mod.cell("[external](https://example.com)"), "[external](https://example.com)")
     def test_source_drift_fails(self):
         with tempfile.TemporaryDirectory() as d:
             r=Path(d);p=r/next(iter(mod.PINS));p.parent.mkdir(parents=True);p.write_text("changed")

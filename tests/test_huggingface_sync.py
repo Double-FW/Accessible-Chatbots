@@ -51,7 +51,7 @@ class SyncTests(unittest.TestCase):
         for doc in docs:
             self.assertEqual(doc['text'].encode(), self.git('show','HEAD:'+doc['source_path']))
         chunks=[json.loads(x) for x in (self.out/'knowledge_chunks.jsonl').read_text().splitlines()]
-        self.assertEqual(len(chunks),24)
+        self.assertEqual([r["id"] for r in chunks], [f"C{i:02}" for i in range(24)] + [f"C{i:02}" for i in range(25, 33)])
         ids={r['id'] for r in chunks}
         self.assertTrue(all(set(r['dependencies'])<=ids for r in chunks))
         self.export()

@@ -161,6 +161,133 @@ class ConservativeFusion:
         return sorted(scores, key=lambda cid: (-scores[cid], cid))[:k]
 
 
+class RoutedLexical:
+    """Review-only role/channel-aware ranker; never infers authority or adoption.
+
+    Keep provenance in the canonical record, not the substantive search field.
+    Routing is a soft preference, never a filter. Existing three experiments
+    remain fixed comparators. No case IDs or evaluation answers are used.
+    """
+    _RECORD_FIELDS = ("id", "type", "title", "description", "applicability",
+                      "requirement", "criteria_handling", "capture", "methods_required",
+                      "methodology_id", "requirement_class", "observed_status",
+                      "adoption_status")
+
+    @staticmethod
+    def role(chunk):
+        if chunk.get("document_type") == "structured_record":
+            return "register"
+        rid = chunk.get("canonical_record_id") or ""
+        return {"C": "compact", "M": "method", "T": "test", "U": "research"}.get(rid[:1], "reference")
+
+    @staticmethod
+    def channel(chunk):
+        # Repository source routes, consistent with C23. No evaluation cases.
+        path = chunk.get("source_path", "")
+        rid = chunk.get("canonical_record_id") or ""
+        if path == "Accessible_Messaging_Channels.md" or re.fullmatch(r"C2[5-8]", rid):
+            return "message"
+        if path == "Accessible_Voice_Conversational_Experiences.md" or re.fullmatch(r"C(?:29|30|31)", rid):
+            return "voice"
+        if path == "Accessible_Conversational_Channels_Testing_and_Optimisation.md" or rid == "C32":
+            return "channel_test"
+        if path in ("chatbot_RAG.md", "Accessible_Chatbot_Delivery_Methodologies.md",
+                    "Accessible_Chatbot_Testing_Brief.md", "Inclusive_Chatbot_Interface_Reference.md"):
+            return "web"
+        return "shared"
+
+    @staticmethod
+    def query_roles(query):
+        q = query.lower()
+        if re.search(r"\b(?:governance|register|policy)\b|\b(?:control|risk)\s+(?:record|register|id)\b", q):
+            return {"register"}
+        if re.search(r"\b(?:test|tests|verification|verify|pass conditions|test evidence)\b", q):
+            return {"test", "compact"}
+        if re.search(r"\b(?:research|participants|evaluate|evaluation)\b", q):
+            return {"research", "compact"}
+        if re.search(r"\b(?:methodology|methodologies)\b", q):
+            return {"method"}
+        return {"compact", "method", "reference"}
+
+    @staticmethod
+    def query_channels(query):
+        q = query.lower()
+        out = set()
+        if re.search(r"\b(?:sms|rcs|whatsapp|messenger|messaging)\b", q):
+            out.add("message")
+        if re.search(r"\b(?:voice-only|voice service|spoken service|screenless|telephone|ivr|caller|smart speaker|in-car)\b", q):
+            out.add("voice")
+        return out
+
+    @classmethod
+    def substantive_text(cls, chunk):
+        if cls.role(chunk) != "register":
+            return chunk["text"]
+        # This repository's structured registers contain JSON; retain the
+        # unmodified body if a different format cannot be parsed safely.
+        try:
+            data = json.loads(chunk["text"].strip().removesuffix(","))
+            if isinstance(data, list) and len(data) == 1:
+                data = data[0]
+            if not isinstance(data, dict):
+                return chunk["text"]
+        except (ValueError, TypeError):
+            return chunk["text"]
+
+        def words(value):
+            if isinstance(value, dict):
+                return " ".join(words(v) for v in value.values())
+            if isinstance(value, list):
+                return " ".join(words(v) for v in value)
+            return str(value or "")
+
+        return " ".join(words(data.get(key)) for key in cls._RECORD_FIELDS)
+
+    def __init__(self, chunks):
+        self.chunks = {c["chunk_id"]: c for c in chunks}
+        self.body = BM25([dict(c, search_text=normalise_query(self.substantive_text(c))) for c in chunks])
+        self.context = BM25([dict(c, search_text=normalise_query(" ".join([
+            (c["heading_path"] or [""])[-1], c["title"], *c.get("owned_record_ids", [])])))
+                             for c in chunks])
+        self.original = BM25(chunks)
+
+    def retrieve(self, query, k):
+        if k <= 0:
+            return []
+        scores = defaultdict(float)
+        q = normalise_query(query)
+        for engine, weight in ((self.body, 1.0), (self.context, 0.65), (self.original, 1.0)):
+            for rank, cid in enumerate(engine.retrieve(q, len(self.chunks)), 1):
+                scores[cid] += weight / (20 + rank)
+
+        roles, channels = self.query_roles(query), self.query_channels(query)
+        # Exact ownership can be relevant even if token ranking found no match.
+        for cid, chunk in self.chunks.items():
+            owned = chunk.get("owned_record_ids", []) or [chunk.get("canonical_record_id") or ""]
+            if any(rid and re.search(r"(?<![\w-])" + re.escape(rid.upper()) + r"(?![\w-])", query.upper())
+                   for rid in owned):
+                scores.setdefault(cid, 0.0)
+        for cid, base in scores.items():
+            chunk = self.chunks[cid]
+            role, channel = self.role(chunk), self.channel(chunk)
+            score = base
+            if role in roles:
+                score *= 1.35
+            if role == "compact" and "compact" in roles and not re.search(
+                    r"\b(?:test|research|evidence|methodology)\b", query.lower()):
+                score *= 1.2
+            if channels and (channel in channels or channel == "channel_test" and roles & {"test", "research"}):
+                score *= 1.5
+            if channels and channel == "web":
+                score *= 0.8
+            owned = chunk.get("owned_record_ids", []) or [chunk.get("canonical_record_id") or ""]
+            if any(rid and re.search(r"(?<![\w-])" + re.escape(rid.upper()) + r"(?![\w-])", query.upper())
+                   for rid in owned):
+                score += 1.0
+            scores[cid] = score
+        return sorted(scores, key=lambda cid: (-scores[cid], cid))[:k]
+
+
 def ranked_result(value, known, k):
     # Empty list is not an explicit answer decision. An adapter may emit one separately.
     if isinstance(value, dict):
@@ -250,13 +377,45 @@ def summary(rows):
             "paired_complete_consistency_at_5": (sum(all(r["complete@5"] for r in rs) for rs in paired)/len(paired) if paired else None)}
 
 
+
+LEGACY_ENGINES = {"bm25", "fielded_lexical", "lexical_fusion"}
+FLOOR_METRICS = {"hit@5", "recall@5", "complete@5", "mrr"}
+
+
+def strongest_historical_floors(floors):
+    """Fail closed on missing or malformed comparison floors."""
+    if not isinstance(floors, dict) or set(floors) != LEGACY_ENGINES:
+        raise ValueError("Missing or unexpected historical engine floor")
+    for engine, values in floors.items():
+        if not isinstance(values, dict) or set(values) != FLOOR_METRICS:
+            raise ValueError(f"Missing or unexpected metric floor: {engine}")
+        if any(type(v) not in (int, float) or not math.isfinite(v) or not 0 <= v <= 1
+               for v in values.values()):
+            raise ValueError(f"Invalid numerical floor: {engine}")
+    return {metric: max(values[metric] for values in floors.values())
+            for metric in sorted(FLOOR_METRICS)}
+
+
+def floor_failures(actual, floors):
+    failures = []
+    for metric, threshold in sorted(floors.items()):
+        value = actual.get(metric)
+        if (type(value) not in (int, float) or not math.isfinite(value)
+                or not 0 <= value <= 1 or value < threshold):
+            failures.append(f"{metric} {value} < required {threshold} or invalid/missing")
+    return failures
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--chunks", type=Path, default=Path(__file__).with_name("chunk_manifest.json"))
     p.add_argument("--dataset-dir", type=Path, default=Path(__file__).parent)
     p.add_argument("--retriever", type=Path, help="Explicitly trusted local adapter; returns IDs or IDs plus decision")
     p.add_argument("--json", type=Path)
-    p.add_argument("--check-floor", action="store_true")
+    p.add_argument("--check-floor", action="store_true",
+                   help="Run the original legacy comparison floors as a diagnostic.")
+    p.add_argument("--check-routed-floor", action="store_true",
+                   help="Approved repository regression gate; compare routed ranker with strongest unchanged historical floors, reporting legacy comparisons.")
     args = p.parse_args()
     chunks = load_chunks(args.chunks)
     suites = {}
@@ -266,7 +425,8 @@ def main():
             raise ValueError("Invalid dataset version, split or empty questions")
         suites[name] = spec["questions"]
     validate(suites, chunks)
-    engines = {"bm25": BM25(chunks).retrieve, "fielded_lexical": FieldedLexical(chunks).retrieve, "lexical_fusion": ConservativeFusion(chunks).retrieve}
+    engines = {"bm25": BM25(chunks).retrieve, "fielded_lexical": FieldedLexical(chunks).retrieve, "lexical_fusion": ConservativeFusion(chunks).retrieve,
+               "routed_lexical": RoutedLexical(chunks).retrieve}
     if args.retriever:
         engines["custom"] = load_retriever(args.retriever, chunks)
     report = {"version": VERSION, "corpus_sha256": hashlib.sha256(corpus_bytes(args.chunks)).hexdigest(),
@@ -279,13 +439,26 @@ def main():
             report["engines"][engine][suite] = {"summary": summary(rows), "rows": rows}
             s = summary(rows)["all"]
             print(f"{engine} {suite}: n={s['n']}, hit@5={s['hit@5']}, recall@5={s['recall@5']}, complete@5={s['complete@5']}, MRR={s['mrr']}, explicit decisions={s['explicit_decisions']}")
-    if args.check_floor:
+    if args.check_floor or args.check_routed_floor:
         floors = json.loads((args.dataset_dir/"eval_v2_floors.json").read_text())
-        for engine, values in floors.items():
+        strongest = strongest_historical_floors(floors)
+        legacy_failures = []
+        for engine, values in sorted(floors.items()):
             actual = report["engines"][engine]["development"]["summary"]["all"]
-            for metric, floor in values.items():
-                if actual[metric] is None or actual[metric] < floor:
-                    raise SystemExit(f"Regression: {engine} {metric} {actual[metric]} < {floor}")
+            failures = floor_failures(actual, values)
+            if failures:
+                legacy_failures.extend(f"{engine}: {failure}" for failure in failures)
+            print(f"Legacy comparison {engine}: {'below historical floor (diagnostic)' if failures else 'meets historical floor'}")
+            for failure in failures:
+                print(f"  {failure}")
+        if args.check_floor and legacy_failures:
+            raise SystemExit(f"Legacy regression: {legacy_failures[0]}")
+        if args.check_routed_floor:
+            actual = report["engines"]["routed_lexical"]["development"]["summary"]["all"]
+            failures = floor_failures(actual, strongest)
+            if failures:
+                raise SystemExit("Routed regression: " + "; ".join(failures))
+            print("Routed repository regression gate: pass (strongest unchanged historical development floors).")
     if args.json:
         args.json.write_text(json.dumps(report, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
 

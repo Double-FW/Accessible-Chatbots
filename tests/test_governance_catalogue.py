@@ -27,8 +27,9 @@ class GovernanceCatalogueTests(unittest.TestCase):
 
     def test_catalogue_integrity(self):
         self.assertEqual(catalogue_module.validate(self.catalogue), [])
-        self.assertEqual(len(self.catalogue["policies"]), 16)
-        brief = (ROOT / "Accessible_Chatbot_Testing_Brief.md").read_text()
+        self.assertEqual(len(self.catalogue["policies"]), 51)
+        self.assertEqual({p["methodology_id"] for p in self.catalogue["policies"]}, {f"M{i:02}" for i in range(1, 52)})
+        brief = (ROOT / "Accessible_Chatbot_Testing_Brief.md").read_text() + "\n" + (ROOT / "Accessible_Conversational_Channels_Testing_and_Optimisation.md").read_text()
         self.assertEqual(
             {record["id"] for record in self.catalogue["evidence"]},
             set(re.findall(r"^### ([TU]\d{2}) —", brief, re.M)),

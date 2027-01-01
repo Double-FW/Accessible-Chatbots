@@ -18,7 +18,7 @@ The Hugging Face dataset can remain private for testing. The publisher uses its 
 
 ## What changes automatically
 
-The export uses committed files from the workflow's source revision. Updated text and deleted optional documents are reflected in the generated snapshots. New files need an explicit addition to the approved file list. Missing required sources, changed licence text, missing or duplicated C00–C23 identifiers, unresolved dependencies or validation failures stop the update. Adding new chunk identifiers requires a reviewed converter change. Only the seven managed destination files are replaced; other destination files are preserved.
+The export uses committed files from the workflow's source revision. Updated text and deleted optional documents are reflected in the generated snapshots. New files need an explicit addition to the approved file list. Missing required sources, changed licence text, missing or duplicated C00–C23 and C25–C32 identifiers (C24 remains the prompt), unresolved dependencies or validation failures stop the update. Adding new chunk identifiers requires a reviewed converter change. Only the seven managed destination files are replaced; other destination files are preserved.
 
 Each row records its GitHub revision and content hash. Export dates come from the source commit so repeated runs of the same revision produce identical bytes. A run compares all managed files with one Hugging Face revision and commits updates together, rejecting concurrent destination changes rather than overwriting them blindly. Source changes can remove records from the latest snapshot but do not erase historical releases, downloaded copies or trained model knowledge.
 
@@ -35,3 +35,7 @@ Local verification uses `python -m unittest discover -s tests -p 'test_huggingfa
 ## Maintainer notes
 
 Only run the workflow on the original repository's default branch. It has no pull-request trigger. The token is available only to the publishing step. Action revisions and direct Python dependencies are pinned; maintainers should review dependency updates. Exported source text remains unchanged, including declared review status and known stale references; extraction validation is not a subject-matter approval.
+
+### Proposed conversational-channel extension
+
+The W1/W2 compact chunks and edits to existing approved file paths would be included in a later scheduled sync after merge. The three full channel guides are not currently on the approved file list. Review their inclusion, link availability and scope separately before merge or sync; no publication is authorised by this change.

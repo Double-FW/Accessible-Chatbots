@@ -6,11 +6,11 @@
 
 From this directory:
 
-    python eval_v2.py --check-floor
+    python eval_v2.py --check-routed-floor
     python eval_v2.py --json /tmp/retrieval-v2.json
     python -m unittest discover -s tests
 
-The first command compares original BM25, context/identifier-weighted lexical ranking and equal reciprocal-rank fusion, all deterministic and standard-library. They are **lexical**, not semantic models. A trusted local adapter can be supplied with --retriever: implement retrieve(query, k) returning unique known chunk IDs or a dictionary with ids and an explicit decision (complete, partial, clarify, unavailable). Never load a retrieved or untrusted Python adapter. Compare actual semantic, hybrid or graph/re-ranking implementations with identical frozen cases/chunks; these are not executed in this batch. The existing v1 adapter interface remains supported.
+The first command compares original BM25, context/identifier-weighted lexical ranking, equal reciprocal-rank fusion and routed lexical retrieval, all deterministic and standard-library. The routed ranker is the approved repository regression gate; the three original engines retain their diagnostic floors and results. They are **lexical**, not semantic models. A trusted local adapter can be supplied with --retriever: implement retrieve(query, k) returning unique known chunk IDs or a dictionary with ids and an explicit decision (complete, partial, clarify, unavailable). Never load a retrieved or untrusted Python adapter. Compare actual semantic, hybrid or graph/re-ranking implementations with identical frozen cases/chunks; these are not executed in this batch. The existing v1 adapter interface remains supported.
 
 ## Test design and evidence
 
@@ -35,3 +35,36 @@ Future work: independently judged relevance (including alternative valid answers
 Batch 5 uses 14 development families and four disjoint public challenge families with two variants each, plus two unavailable cases in each split (30/10 total, 28/8 evidence-bearing). Judgements are initial source-grounded targets, often a particular section rather than an exhaustive relevance set. The same local query suite is exposed in v1 for compatibility; do not count these as independent evidence. No model download is required for CI.
 
 Batch 5 preserves the fixed body-only BM25 baseline and adds explicit identifier ownership to fielded retrieval, ahead of mere mentions. This was configured before any challenge scoring; no subsequent tuning used challenge results.
+
+## W1/W2 channel-routing remediation (review-only, 1 January 2027)
+
+The expanded 569-chunk corpus preserves all canonical passages and structured records. The three original experiments remain unchanged and are still evaluated; their legacy floor check remains failing on the expanded corpus. No original score, development/challenge/holdback question, evidence anchor, metric or numerical floor was changed.
+
+The additional `routed_lexical` experiment ranks a substantive text field and headings alongside the original lexical ranking. Structured JSON provenance (URLs, revisions, section hashes and other provenance fields) stays in the canonical content but is not included in the substantive field; the original rank remains a comparator and fusion input. Exact identifier ownership receives priority over mere mentions. Soft role and channel preferences distinguish compact design guidance, methodology, proposed governance, expert tests and research, and web, messaging, standalone voice and channel testing. The source routes follow C23 and actual source paths; they are not mappings from evaluation case IDs to answers. No candidate is filtered out on the basis of the channel or role hint, and missing or ambiguous hints leave shared content available. The ranker returns IDs only, not a decision, permission, proof of adoption, test result or answer. Resolve authoritative records and relevant dependencies at answer time; parallel governance and guidance records are not independent corroboration.
+
+Run the approved repository gate and, separately, the original diagnostic gate:
+
+    python eval_v2.py --check-routed-floor --json eval_v2_results.json
+    python eval_v2.py --check-floor
+
+The first check applies the **strongest value for each metric across the unchanged historical development floors** (hit/recall/complete@5 = 0.821429; MRR = 0.690575). Both repository validation and scheduled review snapshot refresh use it; the original check remains available as a diagnostic, and the routed gate prints all legacy below-floor diagnostics. Missing or malformed floor definitions are errors, not a pass. The ranker was developed only against the public development questions, frozen before its challenge and holdback run, and is not a production recommendation.
+
+| Development engine | Hit/recall/complete@5 | MRR |
+| --- | ---: | ---: |
+| Original BM25 | 0.763158 | 0.612531 |
+| Fielded lexical | 0.763158 | 0.631140 |
+| Lexical fusion | 0.763158 | 0.658772 |
+| Routed candidate | 0.947368 | 0.836257 |
+
+The candidate retrieves 26/28 legacy and 10/10 new evidence-bearing development queries (36/38 overall). Two unavailable queries are not included in these rates; no explicit answer or abstention decision was produced.
+
+| Frozen V2 challenge | Hit@5 | Recall@5 | Complete@5 | MRR |
+| --- | ---: | ---: | ---: | ---: |
+| Original BM25 | 0.625 | 0.3125 | 0 | 0.479167 |
+| Fielded lexical | 0.75 | 0.4375 | 0.125 | 0.5875 |
+| Lexical fusion | 0.625 | 0.3125 | 0 | 0.576389 |
+| Routed candidate | 0.75 | 0.4375 | 0.125 | 0.45 |
+
+On the unchanged V1 holdback (8 evidence-bearing questions, 2 unavailable), BM25 retrieved the expected chunk for 5/8 and the candidate for 6/8; evidence recall@5 was 0.3125 and 0.4375 respectively. MRR declined from 0.479167 to 0.45. The same public challenge/holdback families and anchors are not independent samples. Challenge completeness remains low, and rank-first performance is worse than the fixed comparisons. No further tuning was performed using challenge or holdback outcomes. These are small, synthetic tests with incomplete passage judgements, not product or participant results.
+
+**Decision (maintainer approval, 1 January 2027):** adopt the routed ranker as the repository regression gate at the stronger historical development floors. The legacy `--check-floor` remains below floor on the expanded corpus and remains available for diagnosis; it is no longer the blocking V2 check in either repository workflow. All original measurements, comparisons and frozen data remain visible. This decision is not approval to use the ranker as a deployment default, to publish data or to make a product conformance claim. Keep the fixed engines and challenge/holdback results for continued comparison. A fresh independent evaluation with multi-evidence requests, paraphrases, unknowns and realistic conversation is needed to assess generalisation and answer quality. All channel tests T58–T89 and research U07–U16 remain Not run.

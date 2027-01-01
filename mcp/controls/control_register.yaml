@@ -1991,5 +1991,2078 @@
     "applicability": "Vendor SDK where installed",
     "criteria_handling": "Assess criterion applicability independently in the testing brief ledger. Case mappings alone do not establish conformance.",
     "human_review_required": true
+  },
+  {
+    "id": "Control-031",
+    "type": "control",
+    "title": "Establish the channel contract",
+    "description": "The service MUST record supported platform, API and client versions, devices, carrier/region where relevant, languages, relevant access modes, message types and limits, presentation ownership, interaction lifetime, delivery state meanings, privacy, costs and actual alternate routes. Check capability where the provider supports it, and verify on real devices. Record inaccessible platform behaviour, affected journeys and accountable mitigations; do not imply that a third-party limitation excuses service exclusion. Do not infer an access need from a capability signal.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 19,
+        "end_line": 25,
+        "heading": "### M17 — Establish the channel contract",
+        "section_sha256": "4823b5cc8ea8bfeb5afe99d7b660b434a0818d0b3e1d048cd44e4732fb75a47d",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L19-L25"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T58",
+      "U09"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-017",
+      "Risk-031",
+      "T58",
+      "U09"
+    ],
+    "policy_id": "Policy-017",
+    "requirement": {
+      "id": "REQ-031",
+      "statement": "The service MUST record supported platform, API and client versions, devices, carrier/region where relevant, languages, relevant access modes, message types and limits, presentation ownership, interaction lifetime, delivery state meanings, privacy, costs and actual alternate routes. Check capability where the provider supports it, and verify on real devices. Record inaccessible platform behaviour, affected journeys and accountable mitigations; do not imply that a third-party limitation excuses service exclusion. Do not infer an access need from a capability signal."
+    },
+    "methodology_id": "M17",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M17",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-032",
+    "type": "control",
+    "title": "Present manageable, complete messages",
+    "description": "Put the purpose, essential conditions and next action together. Use short paragraphs, meaningful labels and plain language; offer more detail, one step at a time, or a summary on request without losing access to the complete content. Preserve deadlines, exceptions, eligibility and consequences in shorter versions. Avoid arbitrary universal length thresholds.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 40,
+        "end_line": 46,
+        "heading": "### M18 — Present manageable, complete messages",
+        "section_sha256": "2855954449186e190c89f8d0a6e79c219ff1c55fab8c3311b80d65627fc01bd2",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L40-L46"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T59",
+      "U07",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-018",
+      "Risk-032",
+      "T59",
+      "U07",
+      "U16"
+    ],
+    "policy_id": "Policy-018",
+    "requirement": {
+      "id": "REQ-032",
+      "statement": "Put the purpose, essential conditions and next action together. Use short paragraphs, meaningful labels and plain language; offer more detail, one step at a time, or a summary on request without losing access to the complete content. Preserve deadlines, exceptions, eligibility and consequences in shorter versions. Avoid arbitrary universal length thresholds."
+    },
+    "methodology_id": "M18",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M18",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-033",
+    "type": "control",
+    "title": "Split and order messages without losing meaning",
+    "description": "Count using the provider's actual encoding and message-type limits. Do not split a grapheme cluster, escape sequence, link, amount/unit, date, instruction or condition in a way that changes its meaning. Prefer complete semantic units; where separately visible messages form a sequence, use an intelligible sequence indicator and task reference when useful. Avoid repeated long preambles and unnecessary message bursts. Distinguish a single concatenated SMS from multiple separate application messages; do not promise reassembly. If critical information is incomplete or stale, do not invite a consequential decision until it is restored. Permit a request for the complete answer or summary.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 48,
+        "end_line": 54,
+        "heading": "### M19 — Split and order messages without losing meaning",
+        "section_sha256": "7ac5ad377cea35daa2106b51cba1a0ee22deced75d174b031d1bc0772d82709f",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L48-L54"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T60",
+      "U07",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-019",
+      "Risk-033",
+      "T60",
+      "U07",
+      "U15"
+    ],
+    "policy_id": "Policy-019",
+    "requirement": {
+      "id": "REQ-033",
+      "statement": "Count using the provider's actual encoding and message-type limits. Do not split a grapheme cluster, escape sequence, link, amount/unit, date, instruction or condition in a way that changes its meaning. Prefer complete semantic units; where separately visible messages form a sequence, use an intelligible sequence indicator and task reference when useful. Avoid repeated long preambles and unnecessary message bursts. Distinguish a single concatenated SMS from multiple separate application messages; do not promise reassembly. If critical information is incomplete or stale, do not invite a consequential decision until it is restored. Permit a request for the complete answer or summary."
+    },
+    "methodology_id": "M19",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M19",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-034",
+    "type": "control",
+    "title": "Validate content length and segmentation with users",
+    "description": "Compare one complete message with shorter coherent messages using the same task information. Examine completion, recall of conditions, notification burden, loss of place and recovery using preferred AT. Evaluate with affected users before fixing a default. Allow preferences without requiring disclosure.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 56,
+        "end_line": 62,
+        "heading": "### M20 — Validate content length and segmentation with users",
+        "section_sha256": "050baa71c6b4f7d07823eb341cfd0730c6e4564a6b808363d993e0efe42941c7",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L56-L62"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "U07"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-020",
+      "Risk-034",
+      "U07"
+    ],
+    "policy_id": "Policy-020",
+    "requirement": {
+      "id": "REQ-034",
+      "statement": "Compare one complete message with shorter coherent messages using the same task information. Examine completion, recall of conditions, notification burden, loss of place and recovery using preferred AT. Evaluate with affected users before fixing a default. Allow preferences without requiring disclosure."
+    },
+    "methodology_id": "M20",
+    "requirement_class": "RESEARCH",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M20",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-035",
+    "type": "control",
+    "title": "Provide understandable and recoverable choices",
+    "description": "Name options by outcome; preserve their relationship to the question. If numbered choices are used, give the list in the current context and support repetition or a plain-language response where feasible, with an honest alternative when free text is unsupported. Avoid requiring a number alone if it could refer to more than one question. Clarify ambiguous, invalid or unexpected replies without discarding progress. Do not assume that a free-text prompt is easier than a small set of choices.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 66,
+        "end_line": 72,
+        "heading": "### M21 — Provide understandable and recoverable choices",
+        "section_sha256": "10426488e98c5e9b1343135a22343943a2c4c0d32f813dd71baf6b5c6d656c12",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L66-L72"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T61",
+      "U09",
+      "U13"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-021",
+      "Risk-035",
+      "T61",
+      "U09",
+      "U13"
+    ],
+    "policy_id": "Policy-021",
+    "requirement": {
+      "id": "REQ-035",
+      "statement": "Name options by outcome; preserve their relationship to the question. If numbered choices are used, give the list in the current context and support repetition or a plain-language response where feasible, with an honest alternative when free text is unsupported. Avoid requiring a number alone if it could refer to more than one question. Clarify ambiguous, invalid or unexpected replies without discarding progress. Do not assume that a free-text prompt is easier than a small set of choices."
+    },
+    "methodology_id": "M21",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M21",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-036",
+    "type": "control",
+    "title": "Make controls and their consequences equivalent",
+    "description": "Use distinctive meaningful labels and instructions. Verify the actual client, including when suggestions disappear, become inactive or are unsupported. Retain meaningful text describing the question and available choices; where interaction is not usable, provide a text or other equivalent route. Bind actions to the correct question and state. On selection, confirm what was chosen where needed. Re-evaluate a stale or superseded control rather than acting on it; use M10/C13 for consequential confirmation.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 74,
+        "end_line": 80,
+        "heading": "### M22 — Make controls and their consequences equivalent",
+        "section_sha256": "6520678de8aaa7fc98584311ac359df735af7b173d1b4aeeb6758dbd667db11a",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L74-L80"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T62",
+      "U09"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-022",
+      "Risk-036",
+      "T62",
+      "U09"
+    ],
+    "policy_id": "Policy-022",
+    "requirement": {
+      "id": "REQ-036",
+      "statement": "Use distinctive meaningful labels and instructions. Verify the actual client, including when suggestions disappear, become inactive or are unsupported. Retain meaningful text describing the question and available choices; where interaction is not usable, provide a text or other equivalent route. Bind actions to the correct question and state. On selection, confirm what was chosen where needed. Re-evaluate a stale or superseded control rather than acting on it; use M10/C13 for consequential confirmation."
+    },
+    "methodology_id": "M22",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M22",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-037",
+    "type": "control",
+    "title": "Avoid reliance on unavailable presentation and interaction semantics",
+    "description": "Use supported structure when available, with clear wording that survives formatting loss. Do not present raw markup or spacing-based tables that become unintelligible. Do not depend on colour, visual alignment or bold text alone to convey meaning. Test punctuation, language switching, labels, bidirectional text and link destinations on supported clients. Provide clear context before an exposed URL; do not rely on visual previews. Apply C11 and applicable web requirements to linked content.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 82,
+        "end_line": 88,
+        "heading": "### M23 — Avoid reliance on unavailable presentation and interaction semantics",
+        "section_sha256": "3dea32369d772ad95f1121890133c50a26e383513f17e1eaf67f106d660ef671",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L82-L88"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T63",
+      "U09"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-023",
+      "Risk-037",
+      "T63",
+      "U09"
+    ],
+    "policy_id": "Policy-023",
+    "requirement": {
+      "id": "REQ-037",
+      "statement": "Use supported structure when available, with clear wording that survives formatting loss. Do not present raw markup or spacing-based tables that become unintelligible. Do not depend on colour, visual alignment or bold text alone to convey meaning. Test punctuation, language switching, labels, bidirectional text and link destinations on supported clients. Provide clear context before an exposed URL; do not rely on visual previews. Apply C11 and applicable web requirements to linked content."
+    },
+    "methodology_id": "M23",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M23",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-038",
+    "type": "control",
+    "title": "Preserve factual and emotional meaning",
+    "description": "Use these as contextual or expressive additions, not the sole carrier of important instructions, state or consequential choices. Use clear accompanying words; avoid excessive repetition and ambiguous cultural references. Do not ban expressive symbols indiscriminately and do not alter a person's own input unnecessarily. A user may request a text-only presentation. Do not infer their needs from their use or non-use of emoji.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 92,
+        "end_line": 98,
+        "heading": "### M24 — Preserve factual and emotional meaning",
+        "section_sha256": "92916d37e2033aea337a317ac910bf0b9764d8ec683e54c9741744494c1204f8",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L92-L98"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T64",
+      "U08"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-024",
+      "Risk-038",
+      "T64",
+      "U08"
+    ],
+    "policy_id": "Policy-024",
+    "requirement": {
+      "id": "REQ-038",
+      "statement": "Use these as contextual or expressive additions, not the sole carrier of important instructions, state or consequential choices. Use clear accompanying words; avoid excessive repetition and ambiguous cultural references. Do not ban expressive symbols indiscriminately and do not alter a person's own input unnecessarily. A user may request a text-only presentation. Do not infer their needs from their use or non-use of emoji."
+    },
+    "methodology_id": "M24",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M24",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-039",
+    "type": "control",
+    "title": "Provide context-appropriate equivalents for meaningful non-text content",
+    "description": "Meet SC 1.1.1 with an appropriate text alternative or applicable exception. Decorative items must be ignorable by AT in the web implementation; describe the purpose rather than a filename or arbitrary short code. Evaluate each item in context. For native/third-party messaging, M27 applies when an authoring field or semantic alternative is unavailable.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 100,
+        "end_line": 106,
+        "heading": "### M25 — Provide context-appropriate equivalents for meaningful non-text content",
+        "section_sha256": "aa5b0b4f648e24ba11c78e0e3c48053e28b4a821428230260ab6dbaa8f67b7df",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L100-L106"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T65"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "accessibility_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-025",
+      "Risk-039",
+      "T65"
+    ],
+    "policy_id": "Policy-025",
+    "requirement": {
+      "id": "REQ-039",
+      "statement": "Meet SC 1.1.1 with an appropriate text alternative or applicable exception. Decorative items must be ignorable by AT in the web implementation; describe the purpose rather than a filename or arbitrary short code. Evaluate each item in context. For native/third-party messaging, M27 applies when an authoring field or semantic alternative is unavailable."
+    },
+    "methodology_id": "M25",
+    "requirement_class": "BASELINE",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M25; specifically applicable controlled web surface only",
+    "criteria_handling": "Assess actual WCAG applicability separately; the classification does not establish conformance or legal applicability.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-040",
+    "type": "control",
+    "title": "Avoid flashing and uncontrolled moving content",
+    "description": "Meet SC 2.3.1: do not flash more than three times in any one second unless below the applicable general and red-flash thresholds. Use appropriate analysis before exposure; never recruit people to test suspected unsafe flashing. Prefer non-flashing content. Distinguish flashing from motion, and assess animation controls separately under M28.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 108,
+        "end_line": 114,
+        "heading": "### M26 — Avoid flashing and uncontrolled moving content",
+        "section_sha256": "1e7812badfd13fb15e84de937bd10100dca63e741d7473d555ea727962be6721",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L108-L114"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T66"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "accessibility_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-026",
+      "Risk-040",
+      "T66"
+    ],
+    "policy_id": "Policy-026",
+    "requirement": {
+      "id": "REQ-040",
+      "statement": "Meet SC 2.3.1: do not flash more than three times in any one second unless below the applicable general and red-flash thresholds. Use appropriate analysis before exposure; never recruit people to test suspected unsafe flashing. Prefer non-flashing content. Distinguish flashing from motion, and assess animation controls separately under M28."
+    },
+    "methodology_id": "M26",
+    "requirement_class": "BASELINE",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M26; specifically applicable controlled web surface only",
+    "criteria_handling": "Assess actual WCAG applicability separately; the classification does not establish conformance or legal applicability.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-041",
+    "type": "control",
+    "title": "Mitigate client limitations for meaningful symbols and media",
+    "description": "Supply the relevant meaning/function in adjacent ordinary text or an equivalent accessible artefact or route; custom emoji descriptions must be meaningful when supported. Verify spoken and braille output, and whether the platform exposes the authored alternative. Provide the task-relevant information and necessary values, not merely “image”. For time-based media, apply relevant media requirements to controlled web content and document the separate format scope; offer appropriate transcripts/captions/visual descriptions. An inaccessible formatting field cannot be repaired by pretending markup works. Avoid data-heavy media where an equivalent low-bandwidth route exists. Follow M11/C14–C15 for independent artefact assessment.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 116,
+        "end_line": 122,
+        "heading": "### M27 — Mitigate client limitations for meaningful symbols and media",
+        "section_sha256": "8458d45489850f1dc0fc91f0755224471f7f4ff1927e738b1de8ee072ea489e2",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L116-L122"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T67",
+      "U08"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-027",
+      "Risk-041",
+      "T67",
+      "U08"
+    ],
+    "policy_id": "Policy-027",
+    "requirement": {
+      "id": "REQ-041",
+      "statement": "Supply the relevant meaning/function in adjacent ordinary text or an equivalent accessible artefact or route; custom emoji descriptions must be meaningful when supported. Verify spoken and braille output, and whether the platform exposes the authored alternative. Provide the task-relevant information and necessary values, not merely “image”. For time-based media, apply relevant media requirements to controlled web content and document the separate format scope; offer appropriate transcripts/captions/visual descriptions. An inaccessible formatting field cannot be repaired by pretending markup works. Avoid data-heavy media where an equivalent low-bandwidth route exists. Follow M11/C14–C15 for independent artefact assessment."
+    },
+    "methodology_id": "M27",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M27",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-042",
+    "type": "control",
+    "title": "Control motion and automatic updates where required",
+    "description": "Apply the pause, stop or hide route (or for auto-updating information the applicable frequency control), subject to the actual conditions and essential exception in SC 2.2.2. A library of approved assets should avoid rapid or unnecessary animation; assess limitations in third-party clients with M29.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "0b23d565b8141de6cedc23d20953410db4656dcb",
+        "start_line": 124,
+        "end_line": 130,
+        "heading": "### M28 — Control motion and automatic updates where required",
+        "section_sha256": "5fd4316dd2610f6bdac28e6bae9faceb69e31ab26bfeaa21b306e36954799057",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/0b23d565b8141de6cedc23d20953410db4656dcb/Accessible_Messaging_Channels.md#L124-L130"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T68"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "accessibility_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-028",
+      "Risk-042",
+      "T68"
+    ],
+    "policy_id": "Policy-028",
+    "requirement": {
+      "id": "REQ-042",
+      "statement": "Apply the pause, stop or hide route (or for auto-updating information the applicable frequency control), subject to the actual conditions and essential exception in SC 2.2.2. A library of approved assets should avoid rapid or unnecessary animation; assess limitations in third-party clients with M29."
+    },
+    "methodology_id": "M28",
+    "requirement_class": "BASELINE",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M28; specifically applicable controlled web surface only",
+    "criteria_handling": "Assess actual WCAG applicability separately; the classification does not establish conformance or legal applicability.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-043",
+    "type": "control",
+    "title": "Use safe and adaptable animation in messaging clients",
+    "description": "Prefer static, non-flashing images, especially when autoplay, motion settings or stop controls cannot be assured. If animation is essential to meaning, assess it before dispatch and provide an equivalent static/text route. Check transparent and opaque backgrounds in light, dark and high-contrast presentations; avoid assuming transparency gives good contrast. Verify client behaviour rather than claiming the service can suppress recipient-side autoplay. Offer a text-only or non-animated service-controlled presentation without requiring diagnosis.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 132,
+        "end_line": 138,
+        "heading": "### M29 — Use safe and adaptable animation in messaging clients",
+        "section_sha256": "7f7cc712cbe7c23654e79a6a3ad58b56a536103351496a34fa04f9015f5746a8",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L132-L138"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T69",
+      "U08"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-029",
+      "Risk-043",
+      "T69",
+      "U08"
+    ],
+    "policy_id": "Policy-029",
+    "requirement": {
+      "id": "REQ-043",
+      "statement": "Prefer static, non-flashing images, especially when autoplay, motion settings or stop controls cannot be assured. If animation is essential to meaning, assess it before dispatch and provide an equivalent static/text route. Check transparent and opaque backgrounds in light, dark and high-contrast presentations; avoid assuming transparency gives good contrast. Verify client behaviour rather than claiming the service can suppress recipient-side autoplay. Offer a text-only or non-animated service-controlled presentation without requiring diagnosis."
+    },
+    "methodology_id": "M29",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M29",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-044",
+    "type": "control",
+    "title": "Evaluate emotional equivalence and symbol interpretation",
+    "description": "Compare messages with and without expressive symbols using actual language, context, client and AT. Ask what the message means and how it feels; distinguish preference from successful comprehension. Include screen reader, braille, cognitive and sensory access needs. Do not extrapolate from sighted author preferences to recipients.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 140,
+        "end_line": 146,
+        "heading": "### M30 — Evaluate emotional equivalence and symbol interpretation",
+        "section_sha256": "d2b9632113f01e2bb9fe2bb2842c03ad058d48e8a7933ef446f48ee6cacb5ed8",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L140-L146"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "U08",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-030",
+      "Risk-044",
+      "U08",
+      "U16"
+    ],
+    "policy_id": "Policy-030",
+    "requirement": {
+      "id": "REQ-044",
+      "statement": "Compare messages with and without expressive symbols using actual language, context, client and AT. Ask what the message means and how it feels; distinguish preference from successful comprehension. Include screen reader, braille, cognitive and sensory access needs. Do not extrapolate from sighted author preferences to recipients."
+    },
+    "methodology_id": "M30",
+    "requirement_class": "RESEARCH",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M30",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-045",
+    "type": "control",
+    "title": "Find previous information and recover context",
+    "description": "Offer service-controlled summaries, repeat or retrieval commands for authorised context. Include task reference, confirmed decisions, current state, missing information and next step. Distinguish historical information from current verified status; do not promise retrieval where history has been deleted or privacy limits apply. Do not require native app search or scroll navigation as the only way to recover essential information.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 150,
+        "end_line": 156,
+        "heading": "### M31 — Find previous information and recover context",
+        "section_sha256": "881b9aca0b18f3771d133e39e2430807f370a7cd908fe210048370c942fa3237",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L150-L156"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T70",
+      "U09",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-031",
+      "Risk-045",
+      "T70",
+      "U09",
+      "U15"
+    ],
+    "policy_id": "Policy-031",
+    "requirement": {
+      "id": "REQ-045",
+      "statement": "Offer service-controlled summaries, repeat or retrieval commands for authorised context. Include task reference, confirmed decisions, current state, missing information and next step. Distinguish historical information from current verified status; do not promise retrieval where history has been deleted or privacy limits apply. Do not require native app search or scroll navigation as the only way to recover essential information."
+    },
+    "methodology_id": "M31",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M31",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-046",
+    "type": "control",
+    "title": "Reconcile delivery, delayed replies and uncertain outcomes",
+    "description": "Distinguish accepted by provider, delivered where evidence exists, read where supported, and actual service outcome. None proves comprehension or successful action. Use message/request identifiers, correlate responses with task and version, reconcile authoritative state, deduplicate and make consequential operations idempotent where supported. Do not blindly retry or send fallback messages on uncertain delivery; follow verified provider-specific receipt/revocation rules. Where unresolved, state uncertainty and offer a way to check. Keep retry behaviour separate from consent for additional messages and disclose material expiry.",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 158,
+        "end_line": 164,
+        "heading": "### M32 — Reconcile delivery, delayed replies and uncertain outcomes",
+        "section_sha256": "2183481a9297cba4b6459cbae6294c524f15deed3a3f68e071d5916acb9e3281",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Messaging_Channels.md#L158-L164"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T71",
+      "U09",
+      "U13",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-032",
+      "Risk-046",
+      "T71",
+      "U09",
+      "U13",
+      "U15"
+    ],
+    "policy_id": "Policy-032",
+    "requirement": {
+      "id": "REQ-046",
+      "statement": "Distinguish accepted by provider, delivered where evidence exists, read where supported, and actual service outcome. None proves comprehension or successful action. Use message/request identifiers, correlate responses with task and version, reconcile authoritative state, deduplicate and make consequential operations idempotent where supported. Do not blindly retry or send fallback messages on uncertain delivery; follow verified provider-specific receipt/revocation rules. Where unresolved, state uncertainty and offer a way to check. Keep retry behaviour separate from consent for additional messages and disclose material expiry."
+    },
+    "methodology_id": "M32",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M32",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-047",
+    "type": "control",
+    "title": "Provide a usable equivalent route and protect privacy",
+    "description": "Identify an actual usable alternative independently of the failed interaction; compare information, actions, cost, delay, authentication, support and privacy with the original service. Provide understandable entry and next steps, not a generic promise of support. Obtain appropriate consent and allow correction of any transferred summary; minimise data and avoid unsolicited disclosure in previews or shared-device notifications. Do not require disclosure or force a person to use voice. Record unresolved essential-task exclusion for accountable release review. Evaluate equivalence with the [channel testing and optimisation guide](Accessible_Conversational_Channels_Testing_and_Optimisation.md) (C17/C19/C20/C22).",
+    "source": [
+      {
+        "path": "Accessible_Messaging_Channels.md",
+        "revision": "0b23d565b8141de6cedc23d20953410db4656dcb",
+        "start_line": 166,
+        "end_line": 172,
+        "heading": "### M33 — Provide a usable equivalent route and protect privacy",
+        "section_sha256": "be6a453650c3df76e25d051e676e819324c44e239dc1e2bbfcfd37903a6390e8",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/0b23d565b8141de6cedc23d20953410db4656dcb/Accessible_Messaging_Channels.md#L166-L172"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T72",
+      "U09",
+      "U14",
+      "U15",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-033",
+      "Risk-047",
+      "T72",
+      "U09",
+      "U14",
+      "U15",
+      "U16"
+    ],
+    "policy_id": "Policy-033",
+    "requirement": {
+      "id": "REQ-047",
+      "statement": "Identify an actual usable alternative independently of the failed interaction; compare information, actions, cost, delay, authentication, support and privacy with the original service. Provide understandable entry and next steps, not a generic promise of support. Obtain appropriate consent and allow correction of any transferred summary; minimise data and avoid unsolicited disclosure in previews or shared-device notifications. Do not require disclosure or force a person to use voice. Record unresolved essential-task exclusion for accountable release review. Evaluate equivalence with the [channel testing and optimisation guide](Accessible_Conversational_Channels_Testing_and_Optimisation.md) (C17/C19/C20/C22)."
+    },
+    "methodology_id": "M33",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Messaging channels as scoped in M33",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-048",
+    "type": "control",
+    "title": "Define the voice service and ownership contract",
+    "description": "Record purpose, automated identity, scope and limits, actual capabilities, supported languages and channels, input/output combinations, ownership of recognition and playback, service state, retention and alternative routes. Distinguish vendor functionality from implemented and tested behaviour. Identify availability of keypad input, explicit end-of-turn, text, relay and human assistance where applicable; do not promise any unsupported route. Apply current applicable ICT/sector requirements separately and record owners. Assess whether a voice-only route can achieve the intended outcome; do not make speech or hearing mandatory for access to the underlying essential service.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 19,
+        "end_line": 25,
+        "heading": "### M34 — Define the voice service and ownership contract",
+        "section_sha256": "163afe18fa629678a59202a6b97ccfc65a10e67665fe8cad31dbbe8d7dd6d72c",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L19-L25"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T73",
+      "U12"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-034",
+      "Risk-048",
+      "T73",
+      "U12"
+    ],
+    "policy_id": "Policy-034",
+    "requirement": {
+      "id": "REQ-048",
+      "statement": "Record purpose, automated identity, scope and limits, actual capabilities, supported languages and channels, input/output combinations, ownership of recognition and playback, service state, retention and alternative routes. Distinguish vendor functionality from implemented and tested behaviour. Identify availability of keypad input, explicit end-of-turn, text, relay and human assistance where applicable; do not promise any unsupported route. Apply current applicable ICT/sector requirements separately and record owners. Assess whether a voice-only route can achieve the intended outcome; do not make speech or hearing mandatory for access to the underlying essential service."
+    },
+    "methodology_id": "M34",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M34",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-049",
+    "type": "control",
+    "title": "Communicate state and turn ownership",
+    "description": "Define and expose the relevant conversational state through concise, understandable cues appropriate to the mode. Do not rely solely on a tone, light or unseen display where an essential state needs an equivalent explanation. Distinguish recognition, service interpretation, speech playback and actual delegated execution. Do not claim continuous listening or privacy when it cannot be verified. Avoid repeating full prompts or announcing every internal transition; communicate only material changes and next steps. Coordinate voice output, screen reader speech and other audio when a hybrid interface is used.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 27,
+        "end_line": 33,
+        "heading": "### M35 — Communicate state and turn ownership",
+        "section_sha256": "788a53531b8db11702be543432c6fe140c7306c7e557829fc464dcc3a07978a9",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L27-L33"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T74",
+      "U10",
+      "U13",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-035",
+      "Risk-049",
+      "T74",
+      "U10",
+      "U13",
+      "U15"
+    ],
+    "policy_id": "Policy-035",
+    "requirement": {
+      "id": "REQ-049",
+      "statement": "Define and expose the relevant conversational state through concise, understandable cues appropriate to the mode. Do not rely solely on a tone, light or unseen display where an essential state needs an equivalent explanation. Distinguish recognition, service interpretation, speech playback and actual delegated execution. Do not claim continuous listening or privacy when it cannot be verified. Avoid repeating full prompts or announcing every internal transition; communicate only material changes and next steps. Coordinate voice output, screen reader speech and other audio when a hybrid interface is used."
+    },
+    "methodology_id": "M35",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M35",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-050",
+    "type": "control",
+    "title": "Present manageable, contextual information",
+    "description": "Start with purpose and immediate next step. Use understandable words, coherent short spoken units, and meaningful pauses. When offering choices, say what an option does and then the digit or command, where appropriate to the channel; do not depend on remembering codes from earlier turns. Avoid long irrelevant prompts, promotional interruptions and deep menus. Offer repeat, stepwise or fuller explanations without withholding conditions. Do not fix a number of choices solely on an assumed impairment; make explicit choice and natural language available where feasible.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 51,
+        "end_line": 57,
+        "heading": "### M36 — Present manageable, contextual information",
+        "section_sha256": "00f94f654ce9c7a8b66b5b3b724f3bb1a799ebf8a3200875cdd4a51c5ede8976",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L51-L57"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T75",
+      "U10",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-036",
+      "Risk-050",
+      "T75",
+      "U10",
+      "U16"
+    ],
+    "policy_id": "Policy-036",
+    "requirement": {
+      "id": "REQ-050",
+      "statement": "Start with purpose and immediate next step. Use understandable words, coherent short spoken units, and meaningful pauses. When offering choices, say what an option does and then the digit or command, where appropriate to the channel; do not depend on remembering codes from earlier turns. Avoid long irrelevant prompts, promotional interruptions and deep menus. Offer repeat, stepwise or fuller explanations without withholding conditions. Do not fix a number of choices solely on an assumed impairment; make explicit choice and natural language available where feasible."
+    },
+    "methodology_id": "M36",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M36",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-051",
+    "type": "control",
+    "title": "Give orientation, progress and a way back",
+    "description": "Provide concise context, current step, next choice and meaningful progress when known. Offer back, change, repeat or appropriate recovery. Preserve verified earlier information and explicit preferences where authorised. Do not imply a fixed total where steps are dynamic. State material expiry and which information may be lost. Avoid relying on memory of previous turns.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 59,
+        "end_line": 65,
+        "heading": "### M37 — Give orientation, progress and a way back",
+        "section_sha256": "2963e80c6d1ec8942af8dabb39f1ee9e91f00bff8d113acfbb86e47f9826adb7",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L59-L65"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T76",
+      "U10",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-037",
+      "Risk-051",
+      "T76",
+      "U10",
+      "U15"
+    ],
+    "policy_id": "Policy-037",
+    "requirement": {
+      "id": "REQ-051",
+      "statement": "Provide concise context, current step, next choice and meaningful progress when known. Offer back, change, repeat or appropriate recovery. Preserve verified earlier information and explicit preferences where authorised. Do not imply a fixed total where steps are dynamic. State material expiry and which information may be lost. Avoid relying on memory of previous turns."
+    },
+    "methodology_id": "M37",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M37",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-052",
+    "type": "control",
+    "title": "Repeat, recap and resume",
+    "description": "Provide a recognisable repeat/recap route suitable for the channel and make it discoverable. Distinguish repeat (same meaning), simpler explanation, summary or replay where available. Retain essential qualifications, confirmed decisions, unresolved items and next step; distinguish historical from current status. On re-entry check expiry and state; protect privacy, authentication and authorised retention. Don't force replay of the whole conversation or repeatedly recite sensitive information.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 67,
+        "end_line": 73,
+        "heading": "### M38 — Repeat, recap and resume",
+        "section_sha256": "1070e80452d7f9e8ca9b27758ddd626cc422ab5305a4643000f89e48e10fabec",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L67-L73"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T77",
+      "U10",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-038",
+      "Risk-052",
+      "T77",
+      "U10",
+      "U15"
+    ],
+    "policy_id": "Policy-038",
+    "requirement": {
+      "id": "REQ-052",
+      "statement": "Provide a recognisable repeat/recap route suitable for the channel and make it discoverable. Distinguish repeat (same meaning), simpler explanation, summary or replay where available. Retain essential qualifications, confirmed decisions, unresolved items and next step; distinguish historical from current status. On re-entry check expiry and state; protect privacy, authentication and authorised retention. Don't force replay of the whole conversation or repeatedly recite sensitive information."
+    },
+    "methodology_id": "M38",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M38",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-053",
+    "type": "control",
+    "title": "Respect turn boundaries and support alternatives",
+    "description": "Design endpoint detection and turn boundaries to accommodate pauses and varied speech. Offer an explicit end-of-turn control or suitable alternate route where supported; explain how it works. Distinguish no input, partial recognition and unrecognised input. Do not treat tentative transcription as a command to commit an action. Support relevant keypad/text or assisted input as alternatives where available; do not require exact phrasing or fluent speech to correct an error. Define interaction with competing audio and accidental triggers.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 77,
+        "end_line": 83,
+        "heading": "### M39 — Respect turn boundaries and support alternatives",
+        "section_sha256": "b4bd22a6dd56e469d91a862119606da5b60c10fb71fda99ec72acbdb2f740174",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L77-L83"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T78",
+      "U11",
+      "U12"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-039",
+      "Risk-053",
+      "T78",
+      "U11",
+      "U12"
+    ],
+    "policy_id": "Policy-039",
+    "requirement": {
+      "id": "REQ-053",
+      "statement": "Design endpoint detection and turn boundaries to accommodate pauses and varied speech. Offer an explicit end-of-turn control or suitable alternate route where supported; explain how it works. Distinguish no input, partial recognition and unrecognised input. Do not treat tentative transcription as a command to commit an action. Support relevant keypad/text or assisted input as alternatives where available; do not require exact phrasing or fluent speech to correct an error. Define interaction with competing audio and accidental triggers."
+    },
+    "methodology_id": "M39",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M39",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-054",
+    "type": "control",
+    "title": "Handle silence and time pressure without forcing a response",
+    "description": "Separate waiting for input, a pause within input, system delay, lost connection and security/session expiry. Offer an appropriate way to request more time or repeat; use measured settings for the actual environment, not a universal seconds value. Avoid repeated impatient prompts. Do not treat silence as consent, refusal or diagnosis; if an action requires consent it remains unapproved. Explain necessary timeout or privacy constraints and preserve authorised progress where feasible; after expiry give a usable route to resume or start again. Avoid indefinite undisclosed recording. Where WCAG timing is applicable, assess M49 independently.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 85,
+        "end_line": 91,
+        "heading": "### M40 — Handle silence and time pressure without forcing a response",
+        "section_sha256": "06571f51e36e30a48a3de8746cee2c12c472b374f4832c8b81deda6909177824",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L85-L91"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T79",
+      "U11",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-040",
+      "Risk-054",
+      "T79",
+      "U11",
+      "U15"
+    ],
+    "policy_id": "Policy-040",
+    "requirement": {
+      "id": "REQ-054",
+      "statement": "Separate waiting for input, a pause within input, system delay, lost connection and security/session expiry. Offer an appropriate way to request more time or repeat; use measured settings for the actual environment, not a universal seconds value. Avoid repeated impatient prompts. Do not treat silence as consent, refusal or diagnosis; if an action requires consent it remains unapproved. Explain necessary timeout or privacy constraints and preserve authorised progress where feasible; after expiry give a usable route to resume or start again. Avoid indefinite undisclosed recording. Where WCAG timing is applicable, assess M49 independently."
+    },
+    "methodology_id": "M40",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M40",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-055",
+    "type": "control",
+    "title": "Interrupt, pause and stop with precise effects",
+    "description": "Provide a discoverable mechanism to interrupt/stop playback, with an available alternative if speech interruption cannot work (e.g. supported keypad or direct control). Distinguish stopping audio, ending generation, suspending the session and cancelling a delegated action. Communicate which was achieved and whether anything remains pending or irreversible. Do not assume a platform's barge-in feature ensures control across all playback or phone integrations; verify actual operation and avoid interpreting background speech as an authorisation. Preserve the option to resume or recap.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 93,
+        "end_line": 99,
+        "heading": "### M41 — Interrupt, pause and stop with precise effects",
+        "section_sha256": "1df9e2e0480552fbd53253d545119a9a2379bdf81397ab527066d19952580add",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L93-L99"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T80",
+      "U11",
+      "U13"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-041",
+      "Risk-055",
+      "T80",
+      "U11",
+      "U13"
+    ],
+    "policy_id": "Policy-041",
+    "requirement": {
+      "id": "REQ-055",
+      "statement": "Provide a discoverable mechanism to interrupt/stop playback, with an available alternative if speech interruption cannot work (e.g. supported keypad or direct control). Distinguish stopping audio, ending generation, suspending the session and cancelling a delegated action. Communicate which was achieved and whether anything remains pending or irreversible. Do not assume a platform's barge-in feature ensures control across all playback or phone integrations; verify actual operation and avoid interpreting background speech as an authorisation. Preserve the option to resume or recap."
+    },
+    "methodology_id": "M41",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M41",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-056",
+    "type": "control",
+    "title": "Support user-controlled presentation and pacing",
+    "description": "Where technically possible provide understandable speech, appropriate pronunciation and explicit presentation controls independent of input wait and endpoint settings. Apply confirmed preferences within their chosen duration; allow reset and fuller information. Offer meaningful alternatives when the current engine cannot support a requested pacing or pronunciation adjustment. Do not assume slowing speech helps everyone. SSML or engine settings are implementation mechanisms, not outcome evidence.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 101,
+        "end_line": 107,
+        "heading": "### M42 — Support user-controlled presentation and pacing",
+        "section_sha256": "bcacc887d11dfd00452bd922a960bd880b5bf6c165f58ead1a1bb6d9a375f66f",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L101-L107"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T81",
+      "U11"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-042",
+      "Risk-056",
+      "T81",
+      "U11"
+    ],
+    "policy_id": "Policy-042",
+    "requirement": {
+      "id": "REQ-056",
+      "statement": "Where technically possible provide understandable speech, appropriate pronunciation and explicit presentation controls independent of input wait and endpoint settings. Apply confirmed preferences within their chosen duration; allow reset and fuller information. Offer meaningful alternatives when the current engine cannot support a requested pacing or pronunciation adjustment. Do not assume slowing speech helps everyone. SSML or engine settings are implementation mechanisms, not outcome evidence."
+    },
+    "methodology_id": "M42",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M42",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-057",
+    "type": "control",
+    "title": "Evaluate speech interaction preferences and cognitive load",
+    "description": "Evaluate variants with people who have relevant cognitive, memory, vision, hearing and speech needs, including older people with self-described comprehension or processing needs. Compare the same task and information across formats, record comprehension, premature interruptions, corrections, abandonment, effort and preferences. Distinguish preference from actual outcome; no universal numeric threshold without evidence. Do not infer age or impairment from interaction data.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 109,
+        "end_line": 115,
+        "heading": "### M43 — Evaluate speech interaction preferences and cognitive load",
+        "section_sha256": "5e15cebace448851437e1b63d3ec954acc93fe7233c008fa91e9b6d6586f4d48",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L109-L115"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "U10",
+      "U11",
+      "U12",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-043",
+      "Risk-057",
+      "U10",
+      "U11",
+      "U12",
+      "U16"
+    ],
+    "policy_id": "Policy-043",
+    "requirement": {
+      "id": "REQ-057",
+      "statement": "Evaluate variants with people who have relevant cognitive, memory, vision, hearing and speech needs, including older people with self-described comprehension or processing needs. Compare the same task and information across formats, record comprehension, premature interruptions, corrections, abandonment, effort and preferences. Distinguish preference from actual outcome; no universal numeric threshold without evidence. Do not infer age or impairment from interaction data."
+    },
+    "methodology_id": "M43",
+    "requirement_class": "RESEARCH",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M43",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-058",
+    "type": "control",
+    "title": "Repair misrecognition and misunderstanding",
+    "description": "Distinguish speech recognition from intention and verified service facts. Ask the smallest useful clarification; preserve unaffected confirmed details. Re-state key uncertain information without assigning blame and offer alternatives such as keypad, spell-out or accessible structured/text/human route where supported. Never rely on a confidence score as proof of correctness or identify a medical condition from recognition patterns. Escalate or change route after persistent failure rather than trapping the person in repeated recognition attempts. Check that corrections actually change the interpreted state and invalidate stale approvals. Do not read sensitive input aloud without considering M47.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 119,
+        "end_line": 125,
+        "heading": "### M44 — Repair misrecognition and misunderstanding",
+        "section_sha256": "6b889b1339e18f27082c120b6ae497747721f3d94336367268a43b8914164956",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L119-L125"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T82",
+      "U11",
+      "U12",
+      "U13"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-044",
+      "Risk-058",
+      "T82",
+      "U11",
+      "U12",
+      "U13"
+    ],
+    "policy_id": "Policy-044",
+    "requirement": {
+      "id": "REQ-058",
+      "statement": "Distinguish speech recognition from intention and verified service facts. Ask the smallest useful clarification; preserve unaffected confirmed details. Re-state key uncertain information without assigning blame and offer alternatives such as keypad, spell-out or accessible structured/text/human route where supported. Never rely on a confidence score as proof of correctness or identify a medical condition from recognition patterns. Escalate or change route after persistent failure rather than trapping the person in repeated recognition attempts. Check that corrections actually change the interpreted state and invalidate stale approvals. Do not read sensitive input aloud without considering M47."
+    },
+    "methodology_id": "M44",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M44",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-059",
+    "type": "control",
+    "title": "Verify and confirm consequential actions through the voice route",
+    "description": "Present a clear spoken review of target, effect, cost/recipient/conditions where relevant and the actual choice. Provide time and a repeat/correct/decline route; accept only an unambiguous current approval tied to the reviewed action and version. Unrelated speech, silence, ambiguous recognition or another person's background speech must not authorise it. Superseded approvals are invalid. Confirm actual backend result; when uncertain explain how to check and avoid duplicate retries. Where spoken review is unsuitable or unsafe, give an actual accessible alternative with appropriate authentication and privacy. Enforce authority and idempotency in the service independently of generated text. Assess the separately applicable baseline M48.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 127,
+        "end_line": 133,
+        "heading": "### M45 — Verify and confirm consequential actions through the voice route",
+        "section_sha256": "3cb20d090ab8c31e9a6a554711cb21e1594d0483669ff43312837385f187b3ed",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L127-L133"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T83",
+      "U13"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-045",
+      "Risk-059",
+      "T83",
+      "U13"
+    ],
+    "policy_id": "Policy-045",
+    "requirement": {
+      "id": "REQ-059",
+      "statement": "Present a clear spoken review of target, effect, cost/recipient/conditions where relevant and the actual choice. Provide time and a repeat/correct/decline route; accept only an unambiguous current approval tied to the reviewed action and version. Unrelated speech, silence, ambiguous recognition or another person's background speech must not authorise it. Superseded approvals are invalid. Confirm actual backend result; when uncertain explain how to check and avoid duplicate retries. Where spoken review is unsuitable or unsafe, give an actual accessible alternative with appropriate authentication and privacy. Enforce authority and idempotency in the service independently of generated text. Assess the separately applicable baseline M48."
+    },
+    "methodology_id": "M45",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M45",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-060",
+    "type": "control",
+    "title": "End, pause or transfer without ambiguous consequences",
+    "description": "Explain relevant confirmed outcomes and unresolved actions; distinguish ending audio, ending session, stopping delegated work and clearing data. Do not force extra questions, reminders or promotional messages after a clear end request. Provide a usable re-entry route where available, with retention/delete consequences explained. Transfer only with appropriate agreement, minimum necessary data and opportunity to correct the summary. Describe actual support availability and fallback. Do not force someone to repeat avoidably retained context or claim someone will call back if not arranged.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 135,
+        "end_line": 141,
+        "heading": "### M46 — End, pause or transfer without ambiguous consequences",
+        "section_sha256": "ec87ff2772fef198524da80b3f9da9ef5e8957ef2a91647c34b59a593d0c0760",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L135-L141"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T84",
+      "U12",
+      "U13",
+      "U14",
+      "U15"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-046",
+      "Risk-060",
+      "T84",
+      "U12",
+      "U13",
+      "U14",
+      "U15"
+    ],
+    "policy_id": "Policy-046",
+    "requirement": {
+      "id": "REQ-060",
+      "statement": "Explain relevant confirmed outcomes and unresolved actions; distinguish ending audio, ending session, stopping delegated work and clearing data. Do not force extra questions, reminders or promotional messages after a clear end request. Provide a usable re-entry route where available, with retention/delete consequences explained. Transfer only with appropriate agreement, minimum necessary data and opportunity to correct the summary. Describe actual support availability and fallback. Do not force someone to repeat avoidably retained context or claim someone will call back if not arranged."
+    },
+    "methodology_id": "M46",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M46",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-061",
+    "type": "control",
+    "title": "Protect conversational privacy in both surroundings and systems",
+    "description": "Explain material listening/recording/retention behaviour and who can access voice data; distinguish device-controlled from service-controlled processing. Do not assume a person is alone, and avoid reading sensitive details aloud unnecessarily. Offer a discreet or non-speech route and suitable authentication where available. Use explicit preferences or consent where required, never inferred disability, age or diagnostic labels. Explain what stopping/deleting does and does not remove; do not promise control of provider-side retention without verification. Minimise logs and protect bystander data; seek accountable data-protection/security review.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 145,
+        "end_line": 151,
+        "heading": "### M47 — Protect conversational privacy in both surroundings and systems",
+        "section_sha256": "eb1e5ac647d9b967984a892d7731c3fdb228bb1bcc78fc3b2af34ff4bf3c38fa",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L145-L151"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T85",
+      "U14",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-047",
+      "Risk-061",
+      "T85",
+      "U14",
+      "U16"
+    ],
+    "policy_id": "Policy-047",
+    "requirement": {
+      "id": "REQ-061",
+      "statement": "Explain material listening/recording/retention behaviour and who can access voice data; distinguish device-controlled from service-controlled processing. Do not assume a person is alone, and avoid reading sensitive details aloud unnecessarily. Offer a discreet or non-speech route and suitable authentication where available. Use explicit preferences or consent where required, never inferred disability, age or diagnostic labels. Explain what stopping/deleting does and does not remove; do not promise control of provider-side retention without verification. Minimise logs and protect bystander data; seek accountable data-protection/security review."
+    },
+    "methodology_id": "M47",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M47",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-062",
+    "type": "control",
+    "title": "Assess applicable web consequential-action safeguards separately",
+    "description": "Provide at least one permitted safeguard: make the submission reversible; check input for errors and allow correction; or provide a mechanism to review, confirm and correct information before finalising the submission. Apply the actual criterion and scope. Do not assume a spoken confirmation alone meets web conformance; assess independently and apply M45 for voice-only delivery.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "0b23d565b8141de6cedc23d20953410db4656dcb",
+        "start_line": 153,
+        "end_line": 159,
+        "heading": "### M48 — Assess applicable web consequential-action safeguards separately",
+        "section_sha256": "d8a327f3eaf591a3d7523299d33a92ea6060ceb41d69648d3663a8f9d0f8beeb",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/0b23d565b8141de6cedc23d20953410db4656dcb/Accessible_Voice_Conversational_Experiences.md#L153-L159"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T86",
+      "U13"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "accessibility_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-048",
+      "Risk-062",
+      "T86",
+      "U13"
+    ],
+    "policy_id": "Policy-048",
+    "requirement": {
+      "id": "REQ-062",
+      "statement": "Provide at least one permitted safeguard: make the submission reversible; check input for errors and allow correction; or provide a mechanism to review, confirm and correct information before finalising the submission. Apply the actual criterion and scope. Do not assume a spoken confirmation alone meets web conformance; assess independently and apply M45 for voice-only delivery."
+    },
+    "methodology_id": "M48",
+    "requirement_class": "BASELINE",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M48; specifically applicable controlled web surface only",
+    "criteria_handling": "Assess actual WCAG applicability separately; the classification does not establish conformance or legal applicability.",
+    "human_review_required": true,
+    "research_evidence_scope": "U13 informs user outcome only; it does not establish a WCAG criterion pass."
+  },
+  {
+    "id": "Control-063",
+    "type": "control",
+    "title": "Meet applicable web timing requirements",
+    "description": "Select and verify a permitted timing route or genuine exception; for the extension route, warn before expiry, give at least 20 seconds to extend by a simple action and allow at least ten extensions, resetting the actual timer. Document the applicable conditions and exceptions. Do not transplant this extension rule into every voice endpoint detector or telephony timeout without establishing applicability; M40 addresses voice-only delivery.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "0b23d565b8141de6cedc23d20953410db4656dcb",
+        "start_line": 161,
+        "end_line": 167,
+        "heading": "### M49 — Meet applicable web timing requirements",
+        "section_sha256": "0d5b74587177a329856796c6774d2ccef14325af5f8fe28a02bc7d6fa824e22f",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/0b23d565b8141de6cedc23d20953410db4656dcb/Accessible_Voice_Conversational_Experiences.md#L161-L167"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T87"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "accessibility_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-049",
+      "Risk-063",
+      "T87"
+    ],
+    "policy_id": "Policy-049",
+    "requirement": {
+      "id": "REQ-063",
+      "statement": "Select and verify a permitted timing route or genuine exception; for the extension route, warn before expiry, give at least 20 seconds to extend by a simple action and allow at least ten extensions, resetting the actual timer. Document the applicable conditions and exceptions. Do not transplant this extension rule into every voice endpoint detector or telephony timeout without establishing applicability; M40 addresses voice-only delivery."
+    },
+    "methodology_id": "M49",
+    "requirement_class": "BASELINE",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M49; specifically applicable controlled web surface only",
+    "criteria_handling": "Assess actual WCAG applicability separately; the classification does not establish conformance or legal applicability.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-064",
+    "type": "control",
+    "title": "Set specialist safety boundaries for in-car and other safety-critical contexts",
+    "description": "Require qualified automotive/safety, human factors, accessibility and regulatory owners to determine permissible tasks, distraction and workload assessment, movement/context restrictions, choice of driver/passenger interaction, interruption, safe deferral, privacy, and appropriate specialist test procedures. Determine applicable local rules and standards; do not presume voice-only, hands-free or short responses are safe. If suitability for a context is unresolved, do not recommend the risky interaction for use in that context; provide an appropriate deferral or alternative for when safe. Do not test a hazardous interaction with participants on public roads as ordinary accessibility research.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 169,
+        "end_line": 175,
+        "heading": "### M50 — Set specialist safety boundaries for in-car and other safety-critical contexts",
+        "section_sha256": "095dd8aea65bffb8f930a0c0c9c07d7c47900afe4e8fbb3723583dfe30aba30f",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L169-L175"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T88"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-050",
+      "Risk-064",
+      "T88"
+    ],
+    "policy_id": "Policy-050",
+    "requirement": {
+      "id": "REQ-064",
+      "statement": "Require qualified automotive/safety, human factors, accessibility and regulatory owners to determine permissible tasks, distraction and workload assessment, movement/context restrictions, choice of driver/passenger interaction, interruption, safe deferral, privacy, and appropriate specialist test procedures. Determine applicable local rules and standards; do not presume voice-only, hands-free or short responses are safe. If suitability for a context is unresolved, do not recommend the risky interaction for use in that context; provide an appropriate deferral or alternative for when safe. Do not test a hazardous interaction with participants on public roads as ordinary accessibility research."
+    },
+    "methodology_id": "M50",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M50",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-065",
+    "type": "control",
+    "title": "Provide and assess equivalent non-speech/non-hearing routes",
+    "description": "Provide discoverable, actual and suitable alternatives, independent of the unusable interaction: e.g. accessible text, real-time text or relay where appropriate and supported, accessible web, or an appropriately staffed service. Keypad input may help a person who cannot speak but does not itself enable someone who cannot hear to understand spoken output. Consider both input and output and the complete journey, including authentication, corrections, approvals, support and privacy. Do not require calling a number through speech to discover the alternative; expose it through other available entry routes. Minimise repeated work with consented context transfer. Compare cost, delay, quality and independence; test actual user outcomes, not simply channel availability. Block an essential-task release recommendation for unresolved exclusion under C20/M15. Specific legal/ICT obligations (including real-time communication requirements) must be reviewed separately; do not equate asynchronous SMS with real-time text.",
+    "source": [
+      {
+        "path": "Accessible_Voice_Conversational_Experiences.md",
+        "revision": "d00165d422e55c930d998cbc31eaf41299b821fa",
+        "start_line": 177,
+        "end_line": 183,
+        "heading": "### M51 — Provide and assess equivalent non-speech/non-hearing routes",
+        "section_sha256": "cbe2c940ea3b65904eae9febbfa23b8b8a8d06636915d91095c66dbd8fae319a",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/d00165d422e55c930d998cbc31eaf41299b821fa/Accessible_Voice_Conversational_Experiences.md#L177-L183"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T89",
+      "U12",
+      "U14",
+      "U16"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-051",
+      "Risk-065",
+      "T89",
+      "U12",
+      "U14",
+      "U16"
+    ],
+    "policy_id": "Policy-051",
+    "requirement": {
+      "id": "REQ-065",
+      "statement": "Provide discoverable, actual and suitable alternatives, independent of the unusable interaction: e.g. accessible text, real-time text or relay where appropriate and supported, accessible web, or an appropriately staffed service. Keypad input may help a person who cannot speak but does not itself enable someone who cannot hear to understand spoken output. Consider both input and output and the complete journey, including authentication, corrections, approvals, support and privacy. Do not require calling a number through speech to discover the alternative; expose it through other available entry routes. Minimise repeated work with consented context transfer. Compare cost, delay, quality and independence; test actual user outcomes, not simply channel availability. Block an essential-task release recommendation for unresolved exclusion under C20/M15. Specific legal/ICT obligations (including real-time communication requirements) must be reviewed separately; do not equate asynchronous SMS with real-time text."
+    },
+    "methodology_id": "M51",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Voice-only and hybrid channels as scoped in M51",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
   }
 ]

@@ -76,7 +76,7 @@ for path,t in texts.items():
 
 t=texts['chatbot_RAG.md']
 matches=list(re.finditer(r'(?m)^(?:##\s+)?(C\d{2})\s*\|[^\n]*',t))
-assert [m[1] for m in matches]==[f'C{i:02}' for i in range(24)]
+assert [m[1] for m in matches]==[f'C{i:02}' for i in range(24)] + [f'C{i:02}' for i in range(25, 33)]
 chunks=[]
 for i,m in enumerate(matches):
     end=matches[i+1].start() if i+1<len(matches) else len(t)
@@ -98,7 +98,7 @@ if sha256(license_bytes)!=config['approved_license_sha256']:
 (OUT/'LICENSE').write_bytes(license_bytes)
 write_json('provenance.json',dict(dataset_version=VERSION,export_date=DATE,
     source_repository=REPO,source_commit=SHA,files=manifest,
-    rag_preamble=prefix,conversion='Exact UTF-8 document copies and anchored C00-C23 slices; no model rewriting.',
+    rag_preamble=prefix,conversion='Exact UTF-8 document copies and anchored C00-C23 and C25-C32 slices; no model rewriting.',
     omitted_from_document_rows=['LICENSE (provided separately)'],
     external_linked_content_fetched=False,weekly_sync_enabled=True))
 
@@ -142,7 +142,7 @@ A source-traceable English-language knowledge corpus for accessible chatbot desi
 
 | Configuration | Records | Purpose |
 | --- | ---: | --- |
-| `knowledge_chunks` (default) | {len(chunks)} | Complete source sections C00–C23, retaining rules, exceptions, acceptance checks and dependency links |
+| `knowledge_chunks` (default) | {len(chunks)} | Complete source sections C00–C23 and C25–C32, retaining rules, exceptions, acceptance checks and dependency links |
 | `documents` | {len(documents)} | Complete Markdown documents, including agent instructions, prompts, RAG guidance, delivery methodologies, testing brief and repository orientation |
 
 These are alternative views with overlapping content. Do not concatenate them blindly: the full RAG document duplicates the chunk view, and supporting documents cover related material. `train` is a loader split name only; this export is not an independently validated fine-tuning or benchmark dataset. It contains no generated question/answer pairs and no held-out evaluation split.
@@ -163,7 +163,7 @@ The converter copies complete documents without rewriting. It recognises anchore
 
 ## Record fields
 
-Each row contains `id`, `title`, `text`, `record_type`, repository/path/commit/URL, source start/end lines, language, licence, author, dataset version, export date, text checksum, dependencies, mandatory core IDs and review status. See `record_schema.json` for types and required fields. IDs are namespaced document paths or the existing C00–C23 IDs; source revisions are separate from record identity. Language is recorded as `en-GB` per row and `en` in Hub discovery metadata.
+Each row contains `id`, `title`, `text`, `record_type`, repository/path/commit/URL, source start/end lines, language, licence, author, dataset version, export date, text checksum, dependencies, mandatory core IDs and review status. See `record_schema.json` for types and required fields. IDs are namespaced document paths or the existing C00–C23 and C25–C32 IDs; source revisions are separate from record identity. Language is recorded as `en-GB` per row and `en` in Hub discovery metadata.
 
 ## Loading
 
