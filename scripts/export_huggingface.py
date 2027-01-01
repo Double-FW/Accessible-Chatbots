@@ -22,6 +22,12 @@ SHA = git('rev-parse','HEAD').decode().strip()
 DATE = git('show','-s','--format=%cs','HEAD').decode().strip()
 REPO = 'https://github.com/' + config['source_repository']
 VERSION = config['dataset_version']
+PROPOSED_CHANNEL_DOCS = {
+    'Accessible_Conversational_Channels_Testing_and_Optimisation.md',
+    'Accessible_Messaging_Channels.md',
+    'Accessible_Voice_Conversational_Experiences.md',
+}
+PROPOSED_CHANNEL_CHUNKS = {f'C{i:02}' for i in range(25, 33)}
 # Read committed blobs, never untracked files or workflow secrets.
 meta = {'files': []}
 for path in config['files']:
@@ -62,7 +68,9 @@ def record(path, identifier, title, text, kind, start, end, deps=None):
                 dataset_version=VERSION,export_date=DATE,
                 text_sha256=sha256(text.encode('utf-8')),
                 dependencies=deps or [],always_retrieve_ids=['C00','C01','C02','C20'],
-                review_status='extraction_checked_content_not_independently_reviewed')
+                review_status=('proposed_guidance_not_adopted_or_product_tested'
+                               if path in PROPOSED_CHANNEL_DOCS or identifier in PROPOSED_CHANNEL_CHUNKS
+                               else 'extraction_checked_content_not_independently_reviewed'))
 
 documents=[]
 for path,t in texts.items():
@@ -143,7 +151,7 @@ A source-traceable English-language knowledge corpus for accessible chatbot desi
 | Configuration | Records | Purpose |
 | --- | ---: | --- |
 | `knowledge_chunks` (default) | {len(chunks)} | Complete source sections C00–C23 and C25–C32, retaining rules, exceptions, acceptance checks and dependency links |
-| `documents` | {len(documents)} | Complete Markdown documents, including agent instructions, prompts, RAG guidance, delivery methodologies, testing brief and repository orientation |
+| `documents` | {len(documents)} | Complete Markdown documents, including agent instructions, prompts, RAG guidance, delivery methodologies, messaging and voice guidance, channel testing and repository orientation |
 
 These are alternative views with overlapping content. Do not concatenate them blindly: the full RAG document duplicates the chunk view, and supporting documents cover related material. `train` is a loader split name only; this export is not an independently validated fine-tuning or benchmark dataset. It contains no generated question/answer pairs and no held-out evaluation split.
 
@@ -153,7 +161,7 @@ Use for retrieval, source-grounded design assistance, governance integration and
 
 ## Retrieval contract
 
-Always include C00, C01, C02 and C20; retrieve task-relevant sections and recursively include their dependencies with cycle detection and deduplication. Do not rely on semantic top-k alone. Preserve full rules, applicability, exceptions and acceptance checks together. C23 describes feature routes. C24 is a separate prompt in `Reusable generation prompt.md`, available in the documents view; it is not a missing knowledge chunk. Consult full testing guidance for detailed procedures.
+Always include C00, C01, C02 and C20; retrieve task-relevant sections and recursively include their dependencies with cycle detection and deduplication. Do not rely on semantic top-k alone. Preserve full rules, applicability, exceptions and acceptance checks together. C23 describes feature routes. C24 is a separate prompt in `Reusable generation prompt.md`, available in the documents view; it is not a missing knowledge chunk. For messaging retrieve C25–C28 and for standalone voice C29–C31, with C32 for channel testing and optimisation. Consult the three complete channel guides in the documents view for detailed procedures and source limits. Do not apply web-specific rules to an uncontrolled native or screenless service.
 
 ## Provenance and preparation
 
@@ -181,7 +189,8 @@ Private repositories require authenticated access. Pin a Hugging Face revision f
 - AGENTS.md flags stale filenames in the README and standalone prompt. These are retained faithfully; actual source paths in this dataset's provenance are authoritative for locating the exported files.
 - Source metadata describes agent instructions as proposed for adoption. Export validation does not imply maintainer approval of those instructions or this dataset.
 - The guidance distinguishes applicable WCAG baseline requirements, additional delivery rules and research outcomes. Preserve those distinctions; a MUST is not automatically a WCAG requirement.
-- The material primarily concerns web chatbots and contains conditional vendor guidance. Do not generalise vendor behaviour or treat guidance as actual product test evidence.
+- The material covers web chatbots, messaging and voice-only conversational services. C25–C32 and the three full channel guides are proposed, not adopted requirements or executed tests. A Not run case is not a pass. Do not generalise platform behaviour or treat guidance as actual product test evidence.
+- The full documents may link to other public GitHub sources, including the LGIR+S discussion draft, that are not exported. Resolve these at the pinned source revision; the exporter does not fetch linked content. Retrieval challenge/holdback questions and results, structured governance registers and private project evidence are outside the allowlist.
 - The corpus is a curated organisational viewpoint, not a representative sample of all disabled people, languages, technologies or accessibility practices. Research with affected people and human accountability remain necessary.
 - No model training, runtime enforcement, model performance evaluation or external-link validation was performed.
 
@@ -195,7 +204,7 @@ GitHub remains the authoring source. The GitHub workflow is configured for Monda
 
 ## Changelog
 
-- 0.1.0 (2026-10-29): Initial manual pilot export.\n- 0.2.0 (2026-10-29): Repeatable weekly exporter and publisher. Each snapshot records its exact source revision and file hashes.
+- 0.1.0 (2026-10-29): Initial manual pilot export.\n- 0.2.0 (2026-10-29): Repeatable weekly exporter and publisher. Each snapshot records its exact source revision and file hashes.\n- 0.3.0: Proposed messaging and voice-only channel extension, C25–C32 and three complete supporting guidance documents; no product or participant validation.
 '''
 (OUT/'README.md').write_text(card,encoding='utf-8')
 parsed=yaml.safe_load(card.split('---',2)[1])
