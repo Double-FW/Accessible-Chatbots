@@ -57,6 +57,51 @@ class SyncTests(unittest.TestCase):
         self.export()
         self.assertEqual(before,{p.name:p.read_bytes() for p in self.out.iterdir()})
 
+    def test_channel_documents_required_and_proposed(self):
+        paths = {
+            'Accessible_Conversational_Channels_Testing_and_Optimisation.md',
+            'Accessible_Messaging_Channels.md',
+            'Accessible_Voice_Conversational_Experiences.md',
+        }
+        config = json.loads((self.repo/'huggingface/export-config.json').read_text())
+        self.assertTrue(paths <= set(config['files']))
+        self.assertTrue(paths <= set(config['required_files']))
+        self.export()
+        docs = [json.loads(x) for x in (self.out/'documents.jsonl').read_text().splitlines()]
+        self.assertEqual({r['source_path'] for r in docs}, set(config['files']) - {'LICENSE'})
+        proposed = 'proposed_guidance_not_adopted_or_product_tested'
+        self.assertEqual({r['source_path'] for r in docs if r['review_status'] == proposed}, paths)
+        for r in docs:
+            if r['source_path'] in paths:
+                self.assertIn('Not run', r['text'])
+                self.assertEqual(r['dataset_version'], '0.3.0')
+        chunks = [json.loads(x) for x in (self.out/'knowledge_chunks.jsonl').read_text().splitlines()]
+        self.assertEqual({r['id'] for r in chunks if r['review_status'] == proposed},
+                         {f'C{i:02}' for i in range(25, 33)})
+        for path in sorted(paths):
+            with self.subTest(missing=path):
+                (self.repo/path).unlink()
+                self.commit()
+                self.export(ok=False)
+                self.git('reset', '--hard', 'HEAD~1')
+
+    def test_evaluator_and_project_evidence_excluded(self):
+        for path in ('rag/assurance/eval_holdback.json', 'rag/assurance/eval_v2_challenge.json',
+                     'rag/assurance/eval_v2_results.json', 'mcp/evidence/project_record.json',
+                     'LGIR_S_Design_Thinking_for_Accessible_Chat.md'):
+            fixture = self.repo/path
+            fixture.parent.mkdir(parents=True, exist_ok=True)
+            fixture.write_text('EXCLUDED_FIXTURE_MARKER')
+        self.commit()
+        self.export()
+        manifest = json.loads((self.out/'provenance.json').read_text())
+        config = json.loads((self.repo/'huggingface/export-config.json').read_text())
+        self.assertEqual({r['path'] for r in manifest['files']}, set(config['files']))
+        self.assertFalse(manifest['external_linked_content_fetched'])
+        self.assertEqual({p.name for p in self.out.iterdir()}, set(publisher.MANAGED))
+        for name in publisher.MANAGED:
+            self.assertNotIn('EXCLUDED_FIXTURE_MARKER', (self.out/name).read_text())
+
     def test_invalid_dependency_blocks_export(self):
         p=self.repo/'chatbot_RAG.md'
         p.write_text(p.read_text().replace('Dependencies: none.','Dependencies: C99.',1))

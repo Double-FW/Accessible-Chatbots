@@ -36,6 +36,14 @@ Local verification uses `python -m unittest discover -s tests -p 'test_huggingfa
 
 Only run the workflow on the original repository's default branch. It has no pull-request trigger. The token is available only to the publishing step. Action revisions and direct Python dependencies are pinned; maintainers should review dependency updates. Exported source text remains unchanged, including declared review status and known stale references; extraction validation is not a subject-matter approval.
 
-### Proposed conversational-channel extension
+### Conversational-channel export (0.3.0)
 
-The W1/W2 compact chunks and edits to existing approved file paths would be included in a later scheduled sync after merge. The three full channel guides are not currently on the approved file list. Review their inclusion, link availability and scope separately before merge or sync; no publication is authorised by this change.
+The proposed W1/W2 export adds three complete source documents to the explicit allowlist and required files:
+
+- `Accessible_Messaging_Channels.md`
+- `Accessible_Voice_Conversational_Experiences.md`
+- `Accessible_Conversational_Channels_Testing_and_Optimisation.md`
+
+These accompany C25–C32, preserving their original proposed status and Not run evidence status. The test guide contains proposed procedures and fictional fixtures, not project evidence or the protected retrieval evaluation datasets. It is not an executed test report. The exporter keeps the source text unchanged and marks these document and chunk rows as proposed guidance. It never fetches linked documents, including the separate LGIR+S discussion draft; follow the original GitHub source links where a referenced file is not in the dataset.
+
+The allowlist does not include the assurance evaluation questions, holdbacks, reports, governance registers, project records or credentials. The seven managed destination files and publishing safeguards are unchanged. This change prepares the next scheduled default-branch sync; merging will make the new content eligible for the schedule. Review and authorise publication before merging or manually triggering a sync.

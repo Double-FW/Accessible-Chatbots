@@ -1,12 +1,15 @@
 {
   "source_repository": "Double-FW/Accessible-Chatbots",
   "destination_dataset": "GarethFW/accessible-chatbots",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "files": [
     "AGENTS.md",
     "Accessible_Branded_Chatbot_Generation_Prompt_Template.md",
     "Accessible_Chatbot_Delivery_Methodologies.md",
     "Accessible_Chatbot_Testing_Brief.md",
+    "Accessible_Conversational_Channels_Testing_and_Optimisation.md",
+    "Accessible_Messaging_Channels.md",
+    "Accessible_Voice_Conversational_Experiences.md",
     "Inclusive_Chatbot_Interface_Reference.md",
     "LICENSE",
     "README.md",
@@ -15,6 +18,9 @@
   ],
   "required_files": [
     "AGENTS.md",
+    "Accessible_Conversational_Channels_Testing_and_Optimisation.md",
+    "Accessible_Messaging_Channels.md",
+    "Accessible_Voice_Conversational_Experiences.md",
     "LICENSE",
     "chatbot_RAG.md"
   ],
