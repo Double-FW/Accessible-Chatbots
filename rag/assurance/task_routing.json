@@ -16,7 +16,7 @@
       "scope, version and specific evidence",
       "actual authority, decisions and unknowns"
     ],
-    "limitations": "Preserve C00–C23 and C25–C32, M01–M51, T01–T89 and U01–U16 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+    "limitations": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
     "unresolved_paths": []
   },
   {
@@ -36,7 +36,7 @@
       "scope, version and specific evidence",
       "actual authority, decisions and unknowns"
     ],
-    "limitations": "Preserve C00–C23 and C25–C32, M01–M51, T01–T89 and U01–U16 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+    "limitations": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
     "unresolved_paths": []
   },
   {
@@ -64,7 +64,7 @@
       "scope, version and specific evidence",
       "actual authority, decisions and unknowns"
     ],
-    "limitations": "Preserve C00–C23 and C25–C32, M01–M51, T01–T89 and U01–U16 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+    "limitations": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
     "unresolved_paths": []
   },
   {
@@ -84,7 +84,7 @@
       "scope, version and specific evidence",
       "actual authority, decisions and unknowns"
     ],
-    "limitations": "Preserve C00–C23 and C25–C32, M01–M51, T01–T89 and U01–U16 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+    "limitations": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
     "unresolved_paths": []
   },
   {
@@ -104,7 +104,7 @@
       "scope, version and specific evidence",
       "actual authority, decisions and unknowns"
     ],
-    "limitations": "Preserve C00–C23 and C25–C32, M01–M51, T01–T89 and U01–U16 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+    "limitations": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
     "unresolved_paths": []
   },
   {
@@ -177,6 +177,78 @@
       "applicable scope, evidence status and alternative route"
     ],
     "limitations": "Proposed guidance only. Never infer disability or treat test descriptions as results. Actual client/AT and participant evidence required; no generic safety or legal claim.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Cognition and memory across channels",
+    "start_with": [
+      {
+        "path": "chatbot_RAG.md",
+        "source_id": "ACB-S001"
+      },
+      {
+        "path": "Accessible_Cognition_and_Memory.md",
+        "source_id": "ACB-S013"
+      },
+      {
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md",
+        "source_id": "ACB-S015"
+      }
+    ],
+    "required_context": [
+      "actual task and supported access modes",
+      "state, preferences and applicable source constraints",
+      "actual evidence and unknowns"
+    ],
+    "limitations": "Proposed review-only guidance. No inferred disability, universal thresholds, or product test claims. Follow Double FW design authority.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Speech and language differences, AAC and communication repair",
+    "start_with": [
+      {
+        "path": "chatbot_RAG.md",
+        "source_id": "ACB-S001"
+      },
+      {
+        "path": "Accessible_Speech_and_Language_Differences.md",
+        "source_id": "ACB-S014"
+      },
+      {
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md",
+        "source_id": "ACB-S015"
+      }
+    ],
+    "required_context": [
+      "actual task and supported access modes",
+      "state, preferences and applicable source constraints",
+      "actual evidence and unknowns"
+    ],
+    "limitations": "Proposed review-only guidance. No inferred disability, universal thresholds, or product test claims. Follow Double FW design authority.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Cognition and communication testing and optimisation",
+    "start_with": [
+      {
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md",
+        "source_id": "ACB-S015"
+      },
+      {
+        "path": "Accessible_Cognition_and_Memory.md",
+        "source_id": "ACB-S013"
+      },
+      {
+        "path": "Accessible_Speech_and_Language_Differences.md",
+        "source_id": "ACB-S014"
+      }
+    ],
+    "required_context": [
+      "actual task and supported access modes",
+      "state, preferences and applicable source constraints",
+      "actual evidence and unknowns"
+    ],
+    "limitations": "Proposed review-only guidance. No inferred disability, universal thresholds, or product test claims. Follow Double FW design authority.",
     "unresolved_paths": []
   }
 ]
