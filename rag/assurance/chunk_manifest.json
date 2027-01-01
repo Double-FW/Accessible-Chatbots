@@ -1,10 +1,10 @@
 {
-  "chunker_version": "0.6.0",
+  "chunker_version": "0.6.1",
   "schema_version": "1.1.0",
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/Accessible-Chatbots",
-  "source_revision": "9c5b34c01a4644010b28391321eae990104ed083",
+  "source_revision": "0cf5aa4e3396931377c05d182e5b034c34e322da",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
@@ -12,25 +12,25 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 569,
-  "source_count": 12,
+  "chunk_count": 757,
+  "source_count": 15,
   "char_count": {
-    "min": 31,
-    "median": 1824,
+    "min": 24,
+    "median": 1841,
     "max": 5184
   },
-  "chunks_below_min": 30,
-  "chunks_above_max": 23,
-  "sources_without_frontmatter": 12,
+  "chunks_below_min": 37,
+  "chunks_above_max": 35,
+  "sources_without_frontmatter": 15,
   "frontmatter_keys_seen": [],
   "frontmatter_keys_carried_verbatim_only": [],
-  "routing_rows": 8,
+  "routing_rows": 11,
   "routing_unresolved": 0,
   "per_source": [
     {
       "source_id": "ACB-S001",
       "path": "chatbot_RAG.md",
-      "chunks": 33,
+      "chunks": 39,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -160,7 +160,7 @@
     {
       "source_id": "ACB-S006",
       "path": "mcp/controls/control_register.yaml",
-      "chunks": 65,
+      "chunks": 87,
       "frontmatter_present": false,
       "metadata_gaps": [
         "approval_status",
@@ -188,7 +188,7 @@
     {
       "source_id": "ACB-S007",
       "path": "mcp/policies/policy_register.yaml",
-      "chunks": 51,
+      "chunks": 73,
       "frontmatter_present": false,
       "metadata_gaps": [
         "approval_status",
@@ -216,7 +216,7 @@
     {
       "source_id": "ACB-S008",
       "path": "mcp/risks/risk_register.yaml",
-      "chunks": 65,
+      "chunks": 87,
       "frontmatter_present": false,
       "metadata_gaps": [
         "approval_status",
@@ -244,7 +244,7 @@
     {
       "source_id": "ACB-S009",
       "path": "mcp/evidence/evidence_requirements.yaml",
-      "chunks": 105,
+      "chunks": 134,
       "frontmatter_present": false,
       "metadata_gaps": [
         "approval_status",
@@ -346,39 +346,129 @@
         "licence_source_key": null,
         "declared_metadata": {}
       }
+    },
+    {
+      "source_id": "ACB-S013",
+      "path": "Accessible_Cognition_and_Memory.md",
+      "chunks": 22,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Accessible cognition and memory in conversational experiences",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ACB-S014",
+      "path": "Accessible_Speech_and_Language_Differences.md",
+      "chunks": 18,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Accessible speech and language differences in conversational experiences",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ACB-S015",
+      "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md",
+      "chunks": 47,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Accessible cognition and communication — testing and optimisation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     }
   ],
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "77070aa59b734ee335020aa056be785fd64845588f9aec8de08add803587732b",
-      "bytes": 749188,
-      "records": 172
+      "decoded_sha256": "47f9023de3279532dbc9bcde2c879c2ae3a9b51c4905677874953a489a6c43ca",
+      "bytes": 747405,
+      "records": 174
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "35e142fbc8663537a4e06b2da8e037fd74732d83fd5341f492d8afe90b773d69",
-      "bytes": 743874,
-      "records": 91
+      "decoded_sha256": "96e26ef700d4110b63f19752cecc6b500c46f99c1e4bbf1af7c3ebc8cb58d965",
+      "bytes": 746276,
+      "records": 86
     },
     {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "23114e6471f62850d2f0b526c04fc6cb6349203c08c250a1857b49ff1ac0fd18",
-      "bytes": 749007,
-      "records": 104
+      "decoded_sha256": "a9d9059cadb58bdadcd01ce52df4deda217f3e6fe1692dc956df8da5ddc6a27c",
+      "bytes": 749231,
+      "records": 95
     },
     {
       "path": "chunks-004.jsonl.gz",
-      "decoded_sha256": "5fceac570e669a487b1fda4ef886c20f14186346de8a5635b59338fa542222e8",
-      "bytes": 747207,
-      "records": 125
+      "decoded_sha256": "6f266bdc8581dfef5f93479e0c5788f9e9315da7b4aed1ddccd5e8a0bb28964f",
+      "bytes": 745361,
+      "records": 113
     },
     {
       "path": "chunks-005.jsonl.gz",
-      "decoded_sha256": "43442e46b7d773b30731a89449eec6163a25ec5d4012972e05e8fbcc483abd8b",
-      "bytes": 375630,
-      "records": 77
+      "decoded_sha256": "0c9b7526a7bdaf09d7c2f04b9be0e0fbd8a3cac3158c731c8a8c3a0e26345554",
+      "bytes": 749075,
+      "records": 118
+    },
+    {
+      "path": "chunks-006.jsonl.gz",
+      "decoded_sha256": "28a223c46b0c84e49bf5a8f750a67f44f3afe4fbc1f1d3af5ba3ca6b1d6b808c",
+      "bytes": 747704,
+      "records": 154
+    },
+    {
+      "path": "chunks-007.jsonl.gz",
+      "decoded_sha256": "b91c3bb3d3a2f28efc6ae9a836fc0456f45b33c631e93f11b97173d7892a783a",
+      "bytes": 85004,
+      "records": 17
     }
   ],
-  "corpus_sha256": "5600218c431fb5eadb2d79fbb40656a90026b0431cb5ef03432247daee5e008e"
+  "corpus_sha256": "7cfb95b3a5a114849a7d31754774145458ee2302df4074f24d5430451a239c2e"
 }

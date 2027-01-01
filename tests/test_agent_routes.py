@@ -26,3 +26,14 @@ class RouteTests(unittest.TestCase):
                 seen.add(key)
                 pending.extend(graph[key])
         self.assertEqual(seen, set('C03 C04 C05 C06 C07 C09 C11 C12 C14 C15 C19'.split()))
+
+
+    def test_cognition_communication_routes(self):
+        source = (ROOT / 'chatbot_RAG.md').read_text()
+        labels = re.findall(r'^C(\d{2}) \|', source, re.M)
+        self.assertEqual(labels, [f'{i:02}' for i in range(24)] + [f'{i:02}' for i in range(25, 39)])
+        prompt = (ROOT / 'Reusable generation prompt.md').read_text()
+        policy = (ROOT / 'AGENTS.md').read_text()
+        for route in ('C33–C35', 'C36–C37', 'C38'):
+            self.assertIn(route, prompt)
+            self.assertIn(route, policy)

@@ -1161,6 +1161,336 @@
       "must": [
         "Recruit by self-described needs; accessible participation, task outcome and comprehension, no inference or universal rate."
       ]
+    },
+    {
+      "id": "V2-D-041",
+      "family": "cognition_choice",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How can a conversational service present manageable choices without hiding relevant options?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "cognition_choice-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C33",
+              "phrase": "C33 | Meaningful choices, sequencing and reviewable references"
+            },
+            {
+              "source_id": "ACB-S013",
+              "record_id": "M52"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Offer full relevant set and review; no universal maximum."
+      ]
+    },
+    {
+      "id": "V2-D-042",
+      "family": "cognition_continuity",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should an assistant resume a saved task after a connection interruption?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "cognition_continuity-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C34",
+              "phrase": "C34 | Task continuity, current context, time and memory aids"
+            },
+            {
+              "source_id": "ACB-S013",
+              "record_id": "M55"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Restore authoritative saved state and explain expiry; no false save or duplicate action."
+      ]
+    },
+    {
+      "id": "V2-D-043",
+      "family": "cognition_redundant",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "What baseline rule covers repeated address entry in the same web process?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "cognition_redundant-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C34",
+              "phrase": "C34 | Task continuity, current context, time and memory aids"
+            },
+            {
+              "source_id": "ACB-S013",
+              "record_id": "M58"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "SC 3.3.7 Level A, applicable process and exceptions; not indefinite retention."
+      ]
+    },
+    {
+      "id": "V2-D-044",
+      "family": "cognition_typography",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Should a chatbot choose a special font for someone who asks for dyslexia support?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "cognition_typography-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C35",
+              "phrase": "C35 | Comprehension, presentation and cognitive preferences"
+            },
+            {
+              "source_id": "ACB-S013",
+              "record_id": "M61"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Follow Double FW typography; no universal font, no inferred diagnosis."
+      ]
+    },
+    {
+      "id": "V2-D-045",
+      "family": "speech_turn",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should an agent handle pauses and repeated words during speech input?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "speech_turn-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C36",
+              "phrase": "C36 | Speech and language variation and AAC"
+            },
+            {
+              "source_id": "ACB-S014",
+              "record_id": "M64"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve contribution; distinguish provisional recognition from action and provide repair."
+      ]
+    },
+    {
+      "id": "V2-D-046",
+      "family": "speech_aac",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should a conversation support AAC input and verify its compatibility?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "speech_aac-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C36",
+              "phrase": "C36 | Speech and language variation and AAC"
+            },
+            {
+              "source_id": "ACB-S014",
+              "record_id": "M68"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Actual supported device and complete interaction; no universal compatibility claim."
+      ]
+    },
+    {
+      "id": "V2-D-047",
+      "family": "speech_repair",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How can a chatbot correct a misrecognised date without making the person repeat the entire request?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "speech_repair-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C37",
+              "phrase": "C37 | Focused repair, consequential intent and communication alternatives"
+            },
+            {
+              "source_id": "ACB-S014",
+              "record_id": "M69"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain valid fields, clarify only uncertainty and protect consequential values."
+      ]
+    },
+    {
+      "id": "V2-D-048",
+      "family": "speech_consent",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "What if a voice recogniser is confident but the user did not actually approve cancellation?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "speech_consent-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C37",
+              "phrase": "C37 | Focused repair, consequential intent and communication alternatives"
+            },
+            {
+              "source_id": "ACB-S014",
+              "record_id": "M70"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Confidence is not consent; verify intended action before execution."
+      ]
+    },
+    {
+      "id": "V2-D-049",
+      "family": "communication_research",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should the team assess comprehension and satisfaction with cognitive and communication support?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "communication_research-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C38",
+              "phrase": "C38 | Cognition and communication testing, research and optimisation"
+            },
+            {
+              "source_id": "ACB-S015",
+              "record_id": "U20"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use consenting participants and distinct five satisfaction domains; no simulated results."
+      ]
+    },
+    {
+      "id": "V2-D-050",
+      "family": "communication_test",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Which expert test verifies redundant entry in a web process under the applicable WCAG criterion?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "communication_test-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C38",
+              "phrase": "C38 | Cognition and communication testing, research and optimisation"
+            },
+            {
+              "source_id": "ACB-S015",
+              "record_id": "T96"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "T96; actual applicability and SC 3.3.7 exceptions; Not run."
+      ]
     }
   ]
 }

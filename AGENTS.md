@@ -39,7 +39,7 @@ always_retrieve:
   - C01
   - C02
   - C20
-expected_rag_ids: [C00-C23, C25-C32]
+expected_rag_ids: [C00-C23, C25-C38]
 prompt_file: Reusable generation prompt.md
 prompt_id: C24
 result_values:
@@ -83,7 +83,7 @@ A class is not a legal conclusion. A scanner result, generated test, or successf
 
 1. Inspect the current repository tree, this file, README and applicable nested instructions. Record the source revision and resolve paths from the current tree before relying on them.
 2. Identify the task type: maintain repository guidance, specify a design, implement code in a supplied target, test, or optimise. For product work, establish relevant platform, variants, enabled features, tasks, languages, supported environments and privacy constraints. If the task is repository-only, do not invent a target application.
-3. Retrieve `C00`, `C01`, `C02` and `C20` from `chatbot_RAG.md`, plus relevant chunks and their dependencies. For a complete chatbot, retrieve `C03–C14` and `C19` as well as enabled-feature guidance. Routes: files `C15`, voice `C16`, handoff `C17`, vendor integration `C18`, test generation `C21`, optimization `C22`, and rendered rich content (including charts) `C14`. Add `C15` for downloads and `C16` for spoken responses. Use `C23` for routing. For messaging channels retrieve `C25–C28`; for standalone voice retrieve `C29–C31`; for channel testing and optimisation add `C32`. Do not apply the complete web-panel route to a screenless service. Apply web criteria only to applicable surfaces. Use `Reusable generation prompt.md` (`C24`) when its generation task applies. Consult full sources to resolve ambiguity or obtain test procedures.
+3. Retrieve `C00`, `C01`, `C02` and `C20` from `chatbot_RAG.md`, plus relevant chunks and their dependencies. For a complete chatbot, retrieve `C03–C14` and `C19` as well as enabled-feature guidance. Routes: files `C15`, voice `C16`, handoff `C17`, vendor integration `C18`, test generation `C21`, optimization `C22`, and rendered rich content (including charts) `C14`. Add `C15` for downloads and `C16` for spoken responses. Use `C23` for routing. For messaging channels retrieve `C25–C28`; for standalone voice retrieve `C29–C31`; for channel testing and optimisation add `C32`. For cognition and memory use `C33–C35`; speech and language differences and AAC use `C36–C37`; W3/W4 testing and optimisation use `C38`. Add the actual channel route. Follow Double FW design and typography guidance; check each proposed design change against it and escalate conflicts for maintainer review. Do not apply the complete web-panel route to a screenless service. Apply web criteria only to applicable surfaces. Use `Reusable generation prompt.md` (`C24`) when its generation task applies. Consult full sources to resolve ambiguity or obtain test procedures.
 4. Verify source content and format before retrieval. Record source path, revision or content hash, declared version and retrieved IDs when relevant. Re-index changed content and invalidate stale chunks only where the actual workflow supports it. If content is missing, malformed or inconsistent, do not pretend retrieval succeeded; block only the affected claim or generation step and continue independent work.
 5. State material assumptions. Make reversible progress where safe; ask only when missing information blocks the affected decision. Do not invent APIs, SDK versions, backend contracts, research access, credentials, services or ownership.
 6. Define acceptance before product implementation: semantic components, interaction and state transitions, focus behaviour, history, announcement ownership, errors, recovery and relevant adaptations. Specify visual and nonvisual behaviour, not screenshots alone.
@@ -98,10 +98,13 @@ These paths exist in the repository tree inspected for this revision; recheck th
 | Path | Use |
 | --- | --- |
 | `README.md` | Orientation and repository index. |
-| `chatbot_RAG.md` | Compact guidance, chunks C00–C23 and C25–C32; primary retrieval source. |
+| `chatbot_RAG.md` | Compact guidance, chunks C00–C23 and C25–C38; primary retrieval source. |
 | `Accessible_Messaging_Channels.md` | Proposed W1 messaging requirements M17–M33. |
 | `Accessible_Voice_Conversational_Experiences.md` | Proposed W2 voice requirements M34–M51. |
 | `Accessible_Conversational_Channels_Testing_and_Optimisation.md` | Proposed channel tests T58–T89 and research U07–U16, all Not run. |
+| `Accessible_Cognition_and_Memory.md` | Proposed W3 cognition and memory M52–M63. |
+| `Accessible_Speech_and_Language_Differences.md` | Proposed W4 speech and language differences M64–M73. |
+| `Accessible_Cognition_and_Communication_Testing_and_Optimisation.md` | Proposed W3/W4 expert tests T90–T109 and research U17–U25, all Not run. |
 | `LGIR_S_Design_Thinking_for_Accessible_Chat.md` | Discussion draft, not actual evidence or adopted requirements. |
 | `Reusable generation prompt.md` | Standalone generation prompt, C24. |
 | `Accessible_Branded_Chatbot_Generation_Prompt_Template.md` | Project inputs and detailed delivery outputs. |
@@ -127,7 +130,7 @@ Apply relevant guidance and consult the RAG/full sources for thresholds, excepti
 
 ## Evidence, status and release
 
-Use `Accessible_Chatbot_Testing_Brief.md` for detailed web procedures and `Accessible_Conversational_Channels_Testing_and_Optimisation.md` for messaging and voice procedures. Maintain traceability where applicable: requirement → chunk/source → component or file → test → evidence. Test shipped presentations and agreed environment/task combinations; identify untested variants.
+Use `Accessible_Chatbot_Testing_Brief.md` for detailed web procedures and `Accessible_Conversational_Channels_Testing_and_Optimisation.md` for messaging and voice procedures; use `Accessible_Cognition_and_Communication_Testing_and_Optimisation.md` for W3/W4 procedures. Maintain traceability where applicable: requirement → chunk/source → component or file → test → evidence. Test shipped presentations and agreed environment/task combinations; identify untested variants.
 
 Each result starts as **Not_run**. Use these values consistently:
 

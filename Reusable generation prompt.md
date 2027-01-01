@@ -9,7 +9,7 @@ Features: [streaming, cards, files, voice, authentication, handoff, others].
 Design system, languages, supported environments and retention: [values].
 Use [chatbot_RAG.md](chatbot_RAG.md) as the accessibility specification.
 Retrieve C00,C01,C02,C20 plus task/feature chunks; recursively expand dependencies, visiting each ID once.
-For a full web chatbot follow C23's complete-chatbot route. For messaging retrieve C25–C28, for standalone voice C29–C31, and for channel testing or optimisation C32. Specify channel/provider/client capabilities, input/output alternatives and ownership; do not transplant focus or scroll behaviour into a screenless route. Use actual state and user-controlled recovery. If retrieval is not
+For a full web chatbot follow C23's complete-chatbot route. For messaging retrieve C25–C28, for standalone voice C29–C31, and for channel testing or optimisation C32. For cognition/memory retrieve C33–C35; speech/language differences and AAC C36–C37; related testing and optimisation C38. Follow Double FW design and typography guidance; escalate design conflicts for maintainer review. Specify channel/provider/client capabilities, input/output alternatives and ownership; do not transplant focus or scroll behaviour into a screenless route. Use actual state and user-controlled recovery. If retrieval is not
 available, apply the whole supplied file. Do not silently drop applicable rules.
 State material assumptions. Produce the requested artifact with semantic
 components, state transitions, focus/announcement ownership and recovery.

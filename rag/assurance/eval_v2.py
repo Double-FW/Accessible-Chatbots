@@ -191,6 +191,9 @@ class RoutedLexical:
             return "voice"
         if path == "Accessible_Conversational_Channels_Testing_and_Optimisation.md" or rid == "C32":
             return "channel_test"
+        if path in ("Accessible_Cognition_and_Memory.md", "Accessible_Speech_and_Language_Differences.md",
+                    "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md") or re.fullmatch(r"C3[3-8]", rid):
+            return "shared"
         if path in ("chatbot_RAG.md", "Accessible_Chatbot_Delivery_Methodologies.md",
                     "Accessible_Chatbot_Testing_Brief.md", "Inclusive_Chatbot_Interface_Reference.md"):
             return "web"

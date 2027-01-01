@@ -269,7 +269,7 @@ Source mapping: M01→C01; M02→C02/C08; M03→C03; M04→C03/C04; M05→C05; M
 
 Basis: the two companion documents synthesise Double FW Inclusive Chatbot Interfaces Reference v1.1 and Accessible Branded Chatbot Generation Prompt Template v1.2 (24 September 2026), WCAG 2.2, WAI-ARIA Authoring Practices, H102, ARIA23, status-message guidance and conditional Microsoft/axe documentation. This compact derivative retains generation rules and expected outcomes; detailed audit scripts and the full criterion ledger remain in the testing brief. It is not a new source review or a tested product certification. Review on declared change triggers and before making current compliance claims.
 
-Channel routes (proposed extension): for WhatsApp, Messenger, SMS or RCS retrieve C25–C28; for telephone IVR, smart speakers and standalone conversational voice retrieve C29–C31. Add C32 for channel testing or optimisation. Always include core and expand dependencies, applying shared web guidance only where the actual surface warrants it. C16 remains optional voice in a web chat; it is not the voice-only route. C24 remains the separate reusable prompt. See [messaging guidance](Accessible_Messaging_Channels.md), [voice guidance](Accessible_Voice_Conversational_Experiences.md) and [channel testing and optimisation](Accessible_Conversational_Channels_Testing_and_Optimisation.md). Use [LGIR+S design thinking](LGIR_S_Design_Thinking_for_Accessible_Chat.md) as a discussion draft, not adopted policy or observed evidence.
+Channel routes (proposed extension): for WhatsApp, Messenger, SMS or RCS retrieve C25–C28; for telephone IVR, smart speakers and standalone conversational voice retrieve C29–C31. Add C32 for channel testing or optimisation. Always include core and expand dependencies, applying shared web guidance only where the actual surface warrants it. C16 remains optional voice in a web chat; it is not the voice-only route. C24 remains the separate reusable prompt. See [messaging guidance](Accessible_Messaging_Channels.md), [voice guidance](Accessible_Voice_Conversational_Experiences.md) and [channel testing and optimisation](Accessible_Conversational_Channels_Testing_and_Optimisation.md). For cognition and memory across channels retrieve C33–C35; for speech/language differences and AAC retrieve C36–C37; for W3/W4 evaluation retrieve C38. Add the channel route as applicable and expand dependencies. Use Double FW typography and design guidance as the design authority; no external design override without maintainer review. See [W3 guidance](Accessible_Cognition_and_Memory.md), [W4 guidance](Accessible_Speech_and_Language_Differences.md) and [W3/W4 testing](Accessible_Cognition_and_Communication_Testing_and_Optimisation.md). Use [LGIR+S design thinking](LGIR_S_Design_Thinking_for_Accessible_Chat.md) as a discussion draft, not adopted policy or observed evidence.
 
 C25 | Messaging channel contract, content and segmentation
 
@@ -346,3 +346,60 @@ DELIVERY: Use the separate Accessible_Conversational_Channels_Testing_and_Optimi
 RESEARCH: Recruit by self-described needs, including vision, hearing, speech/AAC, cognition and age-related comprehension or memory, without forced disclosure; accessible consent, tools, breaks and choice of participation. Measure outcome, material conditions, recovery, effort, privacy, dignity and exclusion separately. Never infer disability from behaviour or combine research and WCAG results into a conformance score.
 
 Accept: separate actual evidence, participant findings, unknowns and accountable release decisions; remediate and retest affected journeys. No test result, adopted control or legal claim is created by this guide.
+
+
+C33 | Meaningful choices, sequencing and reviewable references
+
+Tags: cognition, working memory, attention, choices, recap, M52, M53, M54. Dependencies: C11, C12. Tests: T90–T92, U17–U20.
+
+DELIVERY: Make meaningful choices comparable and recoverable, provide the full relevant set and optional grouping, no universal menu-size cap. Extra turns can increase effort. Orient to goal, current question and next action; accept valid multi-answer input, preserve earlier answers, allow backtracking and avoid unrelated interruptions. Distinguish exact repeat, summary and alternate explanation; preserve material terms and current state. Text can provide reviewable references; in voice use targeted repeat and recap rather than scroll position. Use M52–M54 in Accessible_Cognition_and_Memory.md and the channel-specific rules.
+
+Accept: options remain available, task orientation accurate, material facts findable and reviewable.
+
+C34 | Task continuity, current context, time and memory aids
+
+Tags: cognition, memory, resumption, expiry, changed conditions, reminders, redundant entry, M55, M56, M57, M58, M59. Dependencies: C12, C13, C19. Tests: T93–T97, U18–U21.
+
+DELIVERY: Restore only actual authorised saved progress; distinguish confirmed, pending, unsaved and expired state. Bind similar tasks to current identifiers; explain changed material terms and obtain renewed approval where needed. Distinguish service delay, user response time, actual deadlines and security expiry; support available pause and resume without assuming consent from inactivity. Offer optional reliable memory cues with actual action, reference, expiry, persistence and consent; do not promise unsupported reminders or mistake delivery for completion.
+
+BASELINE: M58, WCAG 2.2 SC 3.3.7 A, information previously entered by or provided to a user required again in the same web process must be auto-populated or available for selection except essential re-entry, security or no-longer-valid information. This is not indefinite retention, universal non-web conformance or permission to expose sensitive data. Other timing and authentication baseline duties remain in C13.
+
+Accept: actual state matches user's task and authorised actions; applicable redundant-entry safeguards work.
+
+C35 | Comprehension, presentation and cognitive preferences
+
+Tags: dyslexia, attention, age-related comprehension, typography, reading, preferences, M60, M61, M62, M63. Dependencies: C11, C33, C34. Tests: T98–T100, U17–U21.
+
+DELIVERY: Preserve material conditions, uncertainty and meaning when simplifying; offer layered explanations, suitable examples and available presentation preferences. Follow Double FW Accessible Typography for UX and Brand Systems, Cognitive UX Design, Design Thinking and Cosmos UX Design for design; do not override with outside design recommendations without checking and maintainer approval. No mandatory dyslexia font, fixed reading width, universal reading age, inferred capacity or forced disclosure. Do not claim control over a third-party client. Existing applicable resize/reflow/spacing and semantic baseline rules remain under their owning web chunks.
+
+RESEARCH: M63 evaluate actual understanding, memory, recovery, effort and five separate satisfaction domains with affected people, not speed alone.
+
+Accept: meaning, choice and agency preserved in preferred mode.
+
+C36 | Speech and language variation and AAC
+
+Tags: speech, stammering, dysarthria, accents, aphasia, spelling, AAC, turn completion, M64, M65, M66, M67, M68. Dependencies: C11, C12, C35. Tests: T101–T105, U22–U24.
+
+DELIVERY: Distinguish provisional recognition, finished contribution, interpretation and consent; respect pauses and revisions, avoid guessed sentence completion or repeated commands. Respond to uncertainty neutrally, clarify the smallest material ambiguity; accept meaningful spelling/grammar variation, do not silently alter consequential fields or negation. Offer contextual keywords or choices with a genuine other-intent route; do not presume comprehension or capacity from expression. Support actual compatible AAC, text, switch/keyboard, keypad or other input where offered; allow composition and correction, verify device/client interoperability. No diagnosis, accent or identity inference, universal recogniser accuracy or AAC claim. For voice add C29–C31.
+
+Accept: user can finish, correct and express intent using actual supported methods.
+
+C37 | Focused repair, consequential intent and communication alternatives
+
+Tags: misrecognition, repair, confirmation, alternatives, privacy, M69, M70, M71, M72, M73. Dependencies: C12, C13, C19, C36. Tests: T106–T109, U22–U25.
+
+DELIVERY: Keep valid parts and clarify only uncertain details, preserve negation, exact values, task state and accessible consequential review. Confidence, silence or provisional recognition is not approval. Offer discoverable genuine alternatives without forced disclosure or repeated failures; consented minimal context transfer only. Explain actual availability and limits; do not infer disability, ethnicity, age, capacity or language identity from behaviour. Do not collect speech/AAC/transcripts for unrelated profiling or training merely because recognition failed. Existing web error-prevention and authentication baseline checks apply separately where relevant.
+
+RESEARCH: M73 evaluate intended meaning, repair, false confirmations, extra turns, complete service access and satisfaction; word-error rate alone is insufficient.
+
+Accept: consequential action matches intended consent; usable recovery and alternative routes, privacy and agency retained.
+
+C38 | Cognition and communication testing, research and optimisation
+
+Tags: cognition, memory, language, AAC, expert tests, moderated research, satisfaction, Not run. Dependencies: C20, C21, C22, C35, C37. Tests: T90–T109, U17–U25.
+
+DELIVERY: Use Accessible_Cognition_and_Communication_Testing_and_Optimisation.md for actual setup, steps, expected outcomes and evidence. All new cases Not run. Use actual supported device/client/AT/model configurations and safe fictional fixtures, test correct backend state and false-success controls. T96 is BASELINE only for applicable web SC 3.3.7; other new expert tests are DELIVERY. Existing applicable checks remain in their owning guidance.
+
+RESEARCH: M63/M73 recruit via accessible voluntary participation; cover cognitive, vision, hearing, speech, language, AAC and age-related comprehension/memory needs without inference or required disclosure. Use Double FW Cognitive Accessibility User Research and Data Plan; record Navigation, Task Completion, Task Time Expectation, Content Consumption and User Preference Support separately with actual outcomes, comprehension, effort, repair, harms, privacy and participant feedback. No simulated disability or spelling fixtures substitute for user research. Keep missing/excluded results explicit. Improve, retest, assign accountable owners; no synthetic test or aggregate result establishes conformance.
+
+Accept: scoped traceability and real evidence distinguished from proposed tests; no deployment, approval or user finding inferred.
