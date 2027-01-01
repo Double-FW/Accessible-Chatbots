@@ -183,3 +183,6 @@ This document defines delivery expectations. It is not evidence that any particu
 ## Channel extension
 
 For proposed W1/W2 continuation M17–M51 see [messaging channels](Accessible_Messaging_Channels.md) and [voice conversational experiences](Accessible_Voice_Conversational_Experiences.md).
+
+
+For proposed W3/W4 continuation M52–M73 see [cognition and memory](Accessible_Cognition_and_Memory.md) and [speech and language differences](Accessible_Speech_and_Language_Differences.md).

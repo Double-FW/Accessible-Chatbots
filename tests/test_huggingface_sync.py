@@ -51,7 +51,7 @@ class SyncTests(unittest.TestCase):
         for doc in docs:
             self.assertEqual(doc['text'].encode(), self.git('show','HEAD:'+doc['source_path']))
         chunks=[json.loads(x) for x in (self.out/'knowledge_chunks.jsonl').read_text().splitlines()]
-        self.assertEqual([r["id"] for r in chunks], [f"C{i:02}" for i in range(24)] + [f"C{i:02}" for i in range(25, 33)])
+        self.assertEqual([r["id"] for r in chunks], [f"C{i:02}" for i in range(24)] + [f"C{i:02}" for i in range(25, 39)])
         ids={r['id'] for r in chunks}
         self.assertTrue(all(set(r['dependencies'])<=ids for r in chunks))
         self.export()
@@ -74,10 +74,10 @@ class SyncTests(unittest.TestCase):
         for r in docs:
             if r['source_path'] in paths:
                 self.assertIn('Not run', r['text'])
-                self.assertEqual(r['dataset_version'], '0.3.0')
+                self.assertEqual(r['dataset_version'], '0.4.0')
         chunks = [json.loads(x) for x in (self.out/'knowledge_chunks.jsonl').read_text().splitlines()]
         self.assertEqual({r['id'] for r in chunks if r['review_status'] == proposed},
-                         {f'C{i:02}' for i in range(25, 33)})
+                         {f'C{i:02}' for i in range(25, 39)})
         for path in sorted(paths):
             with self.subTest(missing=path):
                 (self.repo/path).unlink()
@@ -88,7 +88,8 @@ class SyncTests(unittest.TestCase):
     def test_evaluator_and_project_evidence_excluded(self):
         for path in ('rag/assurance/eval_holdback.json', 'rag/assurance/eval_v2_challenge.json',
                      'rag/assurance/eval_v2_results.json', 'mcp/evidence/project_record.json',
-                     'LGIR_S_Design_Thinking_for_Accessible_Chat.md'):
+                     'LGIR_S_Design_Thinking_for_Accessible_Chat.md', 'Accessible_Cognition_and_Memory.md',
+                     'Accessible_Speech_and_Language_Differences.md', 'Accessible_Cognition_and_Communication_Testing_and_Optimisation.md'):
             fixture = self.repo/path
             fixture.parent.mkdir(parents=True, exist_ok=True)
             fixture.write_text('EXCLUDED_FIXTURE_MARKER')

@@ -18,7 +18,7 @@ The Hugging Face dataset can remain private for testing. The publisher uses its 
 
 ## What changes automatically
 
-The export uses committed files from the workflow's source revision. Updated text and deleted optional documents are reflected in the generated snapshots. New files need an explicit addition to the approved file list. Missing required sources, changed licence text, missing or duplicated C00–C23 and C25–C32 identifiers (C24 remains the prompt), unresolved dependencies or validation failures stop the update. Adding new chunk identifiers requires a reviewed converter change. Only the seven managed destination files are replaced; other destination files are preserved.
+The export uses committed files from the workflow's source revision. Updated text and deleted optional documents are reflected in the generated snapshots. New files need an explicit addition to the approved file list. Missing required sources, changed licence text, missing or duplicated C00–C23 and C25–C38 identifiers (C24 remains the prompt), unresolved dependencies or validation failures stop the update. Adding new chunk identifiers requires a reviewed converter change. Only the seven managed destination files are replaced; other destination files are preserved.
 
 Each row records its GitHub revision and content hash. Export dates come from the source commit so repeated runs of the same revision produce identical bytes. A run compares all managed files with one Hugging Face revision and commits updates together, rejecting concurrent destination changes rather than overwriting them blindly. Source changes can remove records from the latest snapshot but do not erase historical releases, downloaded copies or trained model knowledge.
 
@@ -47,3 +47,7 @@ The proposed W1/W2 export adds three complete source documents to the explicit a
 These accompany C25–C32, preserving their original proposed status and Not run evidence status. The test guide contains proposed procedures and fictional fixtures, not project evidence or the protected retrieval evaluation datasets. It is not an executed test report. The exporter keeps the source text unchanged and marks these document and chunk rows as proposed guidance. It never fetches linked documents, including the separate LGIR+S discussion draft; follow the original GitHub source links where a referenced file is not in the dataset.
 
 The allowlist does not include the assurance evaluation questions, holdbacks, reports, governance registers, project records or credentials. The seven managed destination files and publishing safeguards are unchanged. This change prepares the next scheduled default-branch sync; merging will make the new content eligible for the schedule. Review and authorise publication before merging or manually triggering a sync.
+
+### Proposed cognition and communication export (0.4.0)
+
+The reviewed converter recognises C33–C38 and marks them proposed. The existing root-document allowlist is unchanged; the three new full W3/W4 guides, governance records and evaluation artefacts are excluded pending separate publication review. Updated allowlisted README, AGENTS, prompts and RAG text would feed the next scheduled default-branch export after an approved merge. No publication or workflow execution is authorised by this draft.

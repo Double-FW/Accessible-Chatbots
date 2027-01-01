@@ -635,6 +635,166 @@
           "Recruit by self-described needs; accessible participation, task outcome and comprehension, no inference or universal rate."
         ]
       }
+    },
+    {
+      "id": "D-041",
+      "category": "fact",
+      "question": "How can a conversational service present manageable choices without hiding relevant options?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C33 | Meaningful choices, sequencing and reviewable references"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Offer full relevant set and review; no universal maximum."
+        ]
+      }
+    },
+    {
+      "id": "D-042",
+      "category": "fact",
+      "question": "How should an assistant resume a saved task after a connection interruption?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C34 | Task continuity, current context, time and memory aids"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Restore authoritative saved state and explain expiry; no false save or duplicate action."
+        ]
+      }
+    },
+    {
+      "id": "D-043",
+      "category": "fact",
+      "question": "What baseline rule covers repeated address entry in the same web process?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C34 | Task continuity, current context, time and memory aids"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "SC 3.3.7 Level A, applicable process and exceptions; not indefinite retention."
+        ]
+      }
+    },
+    {
+      "id": "D-044",
+      "category": "fact",
+      "question": "Should a chatbot choose a special font for someone who asks for dyslexia support?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C35 | Comprehension, presentation and cognitive preferences"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Follow Double FW typography; no universal font, no inferred diagnosis."
+        ]
+      }
+    },
+    {
+      "id": "D-045",
+      "category": "fact",
+      "question": "How should an agent handle pauses and repeated words during speech input?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C36 | Speech and language variation and AAC"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve contribution; distinguish provisional recognition from action and provide repair."
+        ]
+      }
+    },
+    {
+      "id": "D-046",
+      "category": "fact",
+      "question": "How should a conversation support AAC input and verify its compatibility?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C36 | Speech and language variation and AAC"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Actual supported device and complete interaction; no universal compatibility claim."
+        ]
+      }
+    },
+    {
+      "id": "D-047",
+      "category": "fact",
+      "question": "How can a chatbot correct a misrecognised date without making the person repeat the entire request?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C37 | Focused repair, consequential intent and communication alternatives"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Retain valid fields, clarify only uncertainty and protect consequential values."
+        ]
+      }
+    },
+    {
+      "id": "D-048",
+      "category": "fact",
+      "question": "What if a voice recogniser is confident but the user did not actually approve cancellation?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C37 | Focused repair, consequential intent and communication alternatives"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Confidence is not consent; verify intended action before execution."
+        ]
+      }
+    },
+    {
+      "id": "D-049",
+      "category": "fact",
+      "question": "How should the team assess comprehension and satisfaction with cognitive and communication support?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C38 | Cognition and communication testing, research and optimisation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use consenting participants and distinct five satisfaction domains; no simulated results."
+        ]
+      }
+    },
+    {
+      "id": "D-050",
+      "category": "fact",
+      "question": "Which expert test verifies redundant entry in a web process under the applicable WCAG criterion?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C38 | Cognition and communication testing, research and optimisation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "T96; actual applicability and SC 3.3.7 exceptions; Not run."
+        ]
+      }
     }
   ]
 }

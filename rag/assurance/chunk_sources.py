@@ -31,7 +31,7 @@ import yaml
 from pathlib import Path
 from urllib.parse import unquote
 
-CHUNKER_VERSION = "0.6.0"
+CHUNKER_VERSION = "0.6.1"
 SCHEMA_VERSION = "1.1.0"
 import ast
 SOFT_HYPHEN = "\u00ad"
@@ -238,7 +238,10 @@ def owner_id(source, path, meta):
              "Accessible_Chatbot_Testing_Brief.md": r"^([TU]\d{2})\b",
              "Accessible_Messaging_Channels.md": r"^(M\d{2})\b",
              "Accessible_Voice_Conversational_Experiences.md": r"^(M\d{2})\b",
-             "Accessible_Conversational_Channels_Testing_and_Optimisation.md": r"^([TU]\d{2})\b"}
+             "Accessible_Conversational_Channels_Testing_and_Optimisation.md": r"^([TU]\d{2})\b",
+             "Accessible_Cognition_and_Memory.md": r"^(M\d{2})\b",
+             "Accessible_Speech_and_Language_Differences.md": r"^(M\d{2})\b",
+             "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md": r"^([TU]\d{2,3})\b"}
     pattern = rules.get(source["path"])
     match = re.match(pattern, heading) if pattern else None
     return match.group(1) if match else meta.get("guide_id") or meta.get("asset_id")
@@ -452,7 +455,7 @@ def build(root, inventory, min_chars, max_chars):
         for c in chunks:
             c["source_context"] = source.get("source_context", {})
             # Exact IDs retained with their evidence; source-level document ID is also carried.
-            c["record_ids"] = sorted(set(re.findall(r"\b(?:[CHAMTUDR]\d{2}|SX-?\d+|ACC-\d+|Control-\d+|Risk-\d+|Policy-\d+|p-[a-z]+-\d+)\b",c["text"]+" "+" ".join(c["heading_path"]))))
+            c["record_ids"] = sorted(set(re.findall(r"\b(?:[CHAMTUDR]\d{2,3}|SX-?\d+|ACC-\d+|Control-\d+|Risk-\d+|Policy-\d+|p-[a-z]+-\d+)\b",c["text"]+" "+" ".join(c["heading_path"]))))
             owned = [c["canonical_record_id"]] if c.get("canonical_record_id") else []
             if source["path"] == "Accessibility_and_Inclusion_Policy_RACI_and_Steering_Group_Guide.md":
                 owned += re.findall(r"^\|\s*([HAD]\d{2})\b",c["text"],flags=re.M)

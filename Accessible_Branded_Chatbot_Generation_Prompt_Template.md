@@ -90,3 +90,8 @@ Analyse survey answers alongside moderated research, accessibility tests, task a
 ## Messaging and standalone voice extension
 
 Where the project uses messaging or standalone voice, use [channel messaging guidance](Accessible_Messaging_Channels.md) (C25–C28) or [voice guidance](Accessible_Voice_Conversational_Experiences.md) (C29–C31). Record actual channel/client/provider, presentation and turn ownership, equivalent routes, privacy and limits. State which web-specific rules apply to owned surfaces and which do not transfer. Use [channel testing and optimisation](Accessible_Conversational_Channels_Testing_and_Optimisation.md) (C32) and retain proposed / Not run status until evidence exists.
+
+
+## Cognition and communication extension
+
+Use [W3](Accessible_Cognition_and_Memory.md) (C33–C35) and [W4](Accessible_Speech_and_Language_Differences.md) (C36–C37) across relevant channels. Follow Double FW design and typography guidance; do not infer diagnoses or require disclosure. Retrieve [testing and optimisation](Accessible_Cognition_and_Communication_Testing_and_Optimisation.md) (C38). All cases Not run.

@@ -32,6 +32,16 @@ The proposed W1/W2 extension covers conversational journeys beyond a web panel. 
 
 Retrieve C25–C28 for messaging, C29–C31 for voice, and C32 for channel evaluation. The original web route and C24 prompt remain available.
 
+## Cognition, memory, speech and language
+
+The proposed W3/W4 extension applies across conversational channels. Follow Double FW design and typography guidance; do not infer disability or require disclosure for alternate modes.
+
+- [Cognition and memory](Accessible_Cognition_and_Memory.md) — M52–M63, choices, sequencing, review, task continuity, timing and preferences.
+- [Speech and language differences](Accessible_Speech_and_Language_Differences.md) — M64–M73, speech variation, spelling, aphasia, AAC, repair and agency.
+- [Cognition and communication testing and optimisation](Accessible_Cognition_and_Communication_Testing_and_Optimisation.md) — T90–T109 and U17–U25, all Not run.
+
+Retrieve C33–C35 for cognition and memory, C36–C37 for speech and language differences, and C38 for evaluation. Add relevant channel routes; no web-only assumption.
+
 ## Purpose
 
 The repository supports teams in creating chatbot experiences that are accessible to users with:

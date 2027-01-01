@@ -27,7 +27,7 @@ PROPOSED_CHANNEL_DOCS = {
     'Accessible_Messaging_Channels.md',
     'Accessible_Voice_Conversational_Experiences.md',
 }
-PROPOSED_CHANNEL_CHUNKS = {f'C{i:02}' for i in range(25, 33)}
+PROPOSED_CHANNEL_CHUNKS = {f'C{i:02}' for i in range(25, 39)}
 # Read committed blobs, never untracked files or workflow secrets.
 meta = {'files': []}
 for path in config['files']:
@@ -84,7 +84,7 @@ for path,t in texts.items():
 
 t=texts['chatbot_RAG.md']
 matches=list(re.finditer(r'(?m)^(?:##\s+)?(C\d{2})\s*\|[^\n]*',t))
-assert [m[1] for m in matches]==[f'C{i:02}' for i in range(24)] + [f'C{i:02}' for i in range(25, 33)]
+assert [m[1] for m in matches]==[f'C{i:02}' for i in range(24)] + [f'C{i:02}' for i in range(25, 39)]
 chunks=[]
 for i,m in enumerate(matches):
     end=matches[i+1].start() if i+1<len(matches) else len(t)
@@ -106,7 +106,7 @@ if sha256(license_bytes)!=config['approved_license_sha256']:
 (OUT/'LICENSE').write_bytes(license_bytes)
 write_json('provenance.json',dict(dataset_version=VERSION,export_date=DATE,
     source_repository=REPO,source_commit=SHA,files=manifest,
-    rag_preamble=prefix,conversion='Exact UTF-8 document copies and anchored C00-C23 and C25-C32 slices; no model rewriting.',
+    rag_preamble=prefix,conversion='Exact UTF-8 document copies and anchored C00-C23 and C25-C38 slices; no model rewriting.',
     omitted_from_document_rows=['LICENSE (provided separately)'],
     external_linked_content_fetched=False,weekly_sync_enabled=True))
 
@@ -150,7 +150,7 @@ A source-traceable English-language knowledge corpus for accessible chatbot desi
 
 | Configuration | Records | Purpose |
 | --- | ---: | --- |
-| `knowledge_chunks` (default) | {len(chunks)} | Complete source sections C00–C23 and C25–C32, retaining rules, exceptions, acceptance checks and dependency links |
+| `knowledge_chunks` (default) | {len(chunks)} | Complete source sections C00–C23 and C25–C38, retaining rules, exceptions, acceptance checks and dependency links |
 | `documents` | {len(documents)} | Complete Markdown documents, including agent instructions, prompts, RAG guidance, delivery methodologies, messaging and voice guidance, channel testing and repository orientation |
 
 These are alternative views with overlapping content. Do not concatenate them blindly: the full RAG document duplicates the chunk view, and supporting documents cover related material. `train` is a loader split name only; this export is not an independently validated fine-tuning or benchmark dataset. It contains no generated question/answer pairs and no held-out evaluation split.
@@ -161,7 +161,7 @@ Use for retrieval, source-grounded design assistance, governance integration and
 
 ## Retrieval contract
 
-Always include C00, C01, C02 and C20; retrieve task-relevant sections and recursively include their dependencies with cycle detection and deduplication. Do not rely on semantic top-k alone. Preserve full rules, applicability, exceptions and acceptance checks together. C23 describes feature routes. C24 is a separate prompt in `Reusable generation prompt.md`, available in the documents view; it is not a missing knowledge chunk. For messaging retrieve C25–C28 and for standalone voice C29–C31, with C32 for channel testing and optimisation. Consult the three complete channel guides in the documents view for detailed procedures and source limits. Do not apply web-specific rules to an uncontrolled native or screenless service.
+Always include C00, C01, C02 and C20; retrieve task-relevant sections and recursively include their dependencies with cycle detection and deduplication. Do not rely on semantic top-k alone. Preserve full rules, applicability, exceptions and acceptance checks together. C23 describes feature routes. C24 is a separate prompt in `Reusable generation prompt.md`, available in the documents view; it is not a missing knowledge chunk. For messaging retrieve C25–C28 and for standalone voice C29–C31, with C32 for channel testing and optimisation. For cognition and memory retrieve C33–C35; speech and language differences and AAC C36–C37; and their evaluation C38. Consult the three W1/W2 channel guides in the documents view. The W3/W4 full guides remain outside the allowlist; consult their source repository paths for detailed procedures and limits. Do not apply web-specific rules to an uncontrolled native or screenless service.
 
 ## Provenance and preparation
 
@@ -171,7 +171,7 @@ The converter copies complete documents without rewriting. It recognises anchore
 
 ## Record fields
 
-Each row contains `id`, `title`, `text`, `record_type`, repository/path/commit/URL, source start/end lines, language, licence, author, dataset version, export date, text checksum, dependencies, mandatory core IDs and review status. See `record_schema.json` for types and required fields. IDs are namespaced document paths or the existing C00–C23 and C25–C32 IDs; source revisions are separate from record identity. Language is recorded as `en-GB` per row and `en` in Hub discovery metadata.
+Each row contains `id`, `title`, `text`, `record_type`, repository/path/commit/URL, source start/end lines, language, licence, author, dataset version, export date, text checksum, dependencies, mandatory core IDs and review status. See `record_schema.json` for types and required fields. IDs are namespaced document paths or the existing C00–C23 and C25–C38 IDs; source revisions are separate from record identity. Language is recorded as `en-GB` per row and `en` in Hub discovery metadata.
 
 ## Loading
 
@@ -189,7 +189,7 @@ Private repositories require authenticated access. Pin a Hugging Face revision f
 - AGENTS.md flags stale filenames in the README and standalone prompt. These are retained faithfully; actual source paths in this dataset's provenance are authoritative for locating the exported files.
 - Source metadata describes agent instructions as proposed for adoption. Export validation does not imply maintainer approval of those instructions or this dataset.
 - The guidance distinguishes applicable WCAG baseline requirements, additional delivery rules and research outcomes. Preserve those distinctions; a MUST is not automatically a WCAG requirement.
-- The material covers web chatbots, messaging and voice-only conversational services. C25–C32 and the three full channel guides are proposed, not adopted requirements or executed tests. A Not run case is not a pass. Do not generalise platform behaviour or treat guidance as actual product test evidence.
+- The material covers web chatbots, messaging, voice-only conversational services, cognition, memory, speech and language differences. C25–C38 and the three full channel guides are proposed, not adopted requirements or executed tests. A Not run case is not a pass. Do not generalise platform behaviour or treat guidance as actual product test evidence.
 - The full documents may link to other public GitHub sources, including the LGIR+S discussion draft, that are not exported. Resolve these at the pinned source revision; the exporter does not fetch linked content. Retrieval challenge/holdback questions and results, structured governance registers and private project evidence are outside the allowlist.
 - The corpus is a curated organisational viewpoint, not a representative sample of all disabled people, languages, technologies or accessibility practices. Research with affected people and human accountability remain necessary.
 - No model training, runtime enforcement, model performance evaluation or external-link validation was performed.
@@ -204,7 +204,7 @@ GitHub remains the authoring source. The GitHub workflow is configured for Monda
 
 ## Changelog
 
-- 0.1.0 (2026-10-29): Initial manual pilot export.\n- 0.2.0 (2026-10-29): Repeatable weekly exporter and publisher. Each snapshot records its exact source revision and file hashes.\n- 0.3.0: Proposed messaging and voice-only channel extension, C25–C32 and three complete supporting guidance documents; no product or participant validation.
+- 0.1.0 (2026-10-29): Initial manual pilot export.\n- 0.2.0 (2026-10-29): Repeatable weekly exporter and publisher. Each snapshot records its exact source revision and file hashes.\n- 0.3.0: Proposed messaging and voice-only channel extension, C25–C32 and three complete supporting guidance documents; no product or participant validation.\n- 0.4.0: Proposed cognition and communication extension C33–C38; existing document allowlist unchanged. No product or participant validation or approval to publish.
 '''
 (OUT/'README.md').write_text(card,encoding='utf-8')
 parsed=yaml.safe_load(card.split('---',2)[1])

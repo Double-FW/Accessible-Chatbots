@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "source_revision": "238ff6dcdab041ff1971821763732efcbcc814f3",
   "source_repository": "Double-FW/Accessible-Chatbots",
   "baseline_paths": [
@@ -1228,6 +1228,99 @@
       "related_documents": [
         "rag/README.md"
       ]
+    },
+    {
+      "path": "Accessible_Cognition_and_Memory.md",
+      "title": "Accessible cognition and memory",
+      "summary": "Proposed M52–M63 across conversational channels.",
+      "keywords": [
+        "cognition",
+        "memory",
+        "communication",
+        "speech",
+        "AAC",
+        "accessibility"
+      ],
+      "topic": "delivery",
+      "authority_level": "guidance",
+      "retrieval_priority": 80,
+      "related_documents": [
+        "Accessible_Speech_and_Language_Differences.md",
+        "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md",
+        "chatbot_RAG.md"
+      ]
+    },
+    {
+      "path": "Accessible_Speech_and_Language_Differences.md",
+      "title": "Accessible speech and language differences",
+      "summary": "Proposed M64–M73 across conversational channels.",
+      "keywords": [
+        "cognition",
+        "memory",
+        "communication",
+        "speech",
+        "AAC",
+        "accessibility"
+      ],
+      "topic": "delivery",
+      "authority_level": "guidance",
+      "retrieval_priority": 80,
+      "related_documents": [
+        "Accessible_Cognition_and_Memory.md",
+        "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md",
+        "chatbot_RAG.md"
+      ]
+    },
+    {
+      "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md",
+      "title": "Accessible cognition and communication testing and optimisation",
+      "summary": "Proposed T90–T109 and U17–U25; all Not run.",
+      "keywords": [
+        "cognition",
+        "memory",
+        "communication",
+        "speech",
+        "AAC",
+        "accessibility"
+      ],
+      "topic": "verification",
+      "authority_level": "guidance",
+      "retrieval_priority": 80,
+      "related_documents": [
+        "Accessible_Cognition_and_Memory.md",
+        "Accessible_Speech_and_Language_Differences.md",
+        "chatbot_RAG.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/chunks-006.jsonl.gz",
+      "title": "chunks-006.jsonl.gz",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/chunks-007.jsonl.gz",
+      "title": "chunks-007.jsonl.gz",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
     }
   ],
   "source_index": {
@@ -1486,6 +1579,116 @@
         "id": "M51",
         "title": "Provide and assess equivalent non-speech/non-hearing routes",
         "path": "Accessible_Voice_Conversational_Experiences.md"
+      },
+      {
+        "id": "M52",
+        "title": "Make choices meaningful and manageable",
+        "path": "Accessible_Cognition_and_Memory.md"
+      },
+      {
+        "id": "M53",
+        "title": "Sequence the task and maintain orientation",
+        "path": "Accessible_Cognition_and_Memory.md"
+      },
+      {
+        "id": "M54",
+        "title": "Provide a reliable recap and a reviewable reference",
+        "path": "Accessible_Cognition_and_Memory.md"
+      },
+      {
+        "id": "M55",
+        "title": "Resume from the actual saved task state",
+        "path": "Accessible_Cognition_and_Memory.md"
+      },
+      {
+        "id": "M56",
+        "title": "Distinguish old, current and changed information",
+        "path": "Accessible_Cognition_and_Memory.md"
+      },
+      {
+        "id": "M57",
+        "title": "Avoid preventable time pressure",
+        "path": "Accessible_Cognition_and_Memory.md"
+      },
+      {
+        "id": "M58",
+        "title": "Avoid redundant entry within an applicable web process",
+        "path": "Accessible_Cognition_and_Memory.md"
+      },
+      {
+        "id": "M59",
+        "title": "Offer reliable, optional memory aids",
+        "path": "Accessible_Cognition_and_Memory.md"
+      },
+      {
+        "id": "M60",
+        "title": "Support comprehension without losing meaning",
+        "path": "Accessible_Cognition_and_Memory.md"
+      },
+      {
+        "id": "M61",
+        "title": "Respect reading and presentation preferences",
+        "path": "Accessible_Cognition_and_Memory.md"
+      },
+      {
+        "id": "M62",
+        "title": "Make cognitive support discoverable and user-controlled",
+        "path": "Accessible_Cognition_and_Memory.md"
+      },
+      {
+        "id": "M63",
+        "title": "Evaluate comprehension, memory and cognitive effort",
+        "path": "Accessible_Cognition_and_Memory.md"
+      },
+      {
+        "id": "M64",
+        "title": "Preserve the intended contribution across speech differences",
+        "path": "Accessible_Speech_and_Language_Differences.md"
+      },
+      {
+        "id": "M65",
+        "title": "Respond to unclear recognition without judging the speaker",
+        "path": "Accessible_Speech_and_Language_Differences.md"
+      },
+      {
+        "id": "M66",
+        "title": "Tolerate variations in written and multimodal input",
+        "path": "Accessible_Speech_and_Language_Differences.md"
+      },
+      {
+        "id": "M67",
+        "title": "Support clarification and expression using different methods",
+        "path": "Accessible_Speech_and_Language_Differences.md"
+      },
+      {
+        "id": "M68",
+        "title": "Make alternative input and AAC access usable",
+        "path": "Accessible_Speech_and_Language_Differences.md"
+      },
+      {
+        "id": "M69",
+        "title": "Repair only the uncertain part of a contribution",
+        "path": "Accessible_Speech_and_Language_Differences.md"
+      },
+      {
+        "id": "M70",
+        "title": "Protect consequential values and decisions",
+        "path": "Accessible_Speech_and_Language_Differences.md"
+      },
+      {
+        "id": "M71",
+        "title": "Recover through an alternative route without losing agency",
+        "path": "Accessible_Speech_and_Language_Differences.md"
+      },
+      {
+        "id": "M72",
+        "title": "Protect communication preferences and identity",
+        "path": "Accessible_Speech_and_Language_Differences.md"
+      },
+      {
+        "id": "M73",
+        "title": "Evaluate recognition, repair and comparable service access",
+        "path": "Accessible_Speech_and_Language_Differences.md"
       }
     ],
     "test_and_research_cases": [
@@ -2013,6 +2216,151 @@
         "id": "U16",
         "title": "Comparative service outcome and preferences",
         "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T90",
+        "title": "Meaningful choices and complete comparison",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T91",
+        "title": "Sequencing, orientation and attention",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T92",
+        "title": "Recoverable recaps and reviewable reference",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T93",
+        "title": "Recover the actual saved task",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T94",
+        "title": "Current context and changed consequences",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T95",
+        "title": "Time, interruption and recovery",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T96",
+        "title": "Redundant entry in an applicable web process",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T97",
+        "title": "Optional and dependable memory cue",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T98",
+        "title": "Comprehension without lost conditions",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T99",
+        "title": "Reading and presentation preferences",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T100",
+        "title": "Discover, choose and change support",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T101",
+        "title": "Preserve a contribution through pauses and repetition",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T102",
+        "title": "Neutral recognition uncertainty",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T103",
+        "title": "Written and multimodal variation without silent alteration",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T104",
+        "title": "Express and verify meaning in different ways",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T105",
+        "title": "Actual AAC and alternative input compatibility",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T106",
+        "title": "Focused repair preserves valid information",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T107",
+        "title": "Consequential values and decisions remain accurate",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T108",
+        "title": "Viable alternative and continuity after communication failure",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T109",
+        "title": "No inferred identity or forced disclosure",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U17",
+        "title": "Manageable choices and comparison",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U18",
+        "title": "Orientation, interruption and resumption",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U19",
+        "title": "Current context and useful memory aids",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U20",
+        "title": "Meaning, reading and comprehension",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U21",
+        "title": "Time, attention and control of support",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U22",
+        "title": "Speech variation, fluent or non-fluent contribution",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U23",
+        "title": "Language, spelling and supported expression",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U24",
+        "title": "AAC, non-hearing and multimodal route",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U25",
+        "title": "Repair, consequential decisions, privacy and equivalence",
+        "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
       }
     ],
     "retrieval_concepts": [
