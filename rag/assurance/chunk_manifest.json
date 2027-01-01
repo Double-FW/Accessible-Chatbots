@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/Accessible-Chatbots",
-  "source_revision": "a4ee63183f98b3948bbd4847af2123e750032a18",
+  "source_revision": "9c5b34c01a4644010b28391321eae990104ed083",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
@@ -12,25 +12,25 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 294,
-  "source_count": 9,
+  "chunk_count": 569,
+  "source_count": 12,
   "char_count": {
-    "min": 32,
-    "median": 1767,
+    "min": 31,
+    "median": 1824,
     "max": 5184
   },
-  "chunks_below_min": 14,
-  "chunks_above_max": 2,
-  "sources_without_frontmatter": 9,
+  "chunks_below_min": 30,
+  "chunks_above_max": 23,
+  "sources_without_frontmatter": 12,
   "frontmatter_keys_seen": [],
   "frontmatter_keys_carried_verbatim_only": [],
-  "routing_rows": 5,
+  "routing_rows": 8,
   "routing_unresolved": 0,
   "per_source": [
     {
       "source_id": "ACB-S001",
       "path": "chatbot_RAG.md",
-      "chunks": 25,
+      "chunks": 33,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -56,7 +56,7 @@
     {
       "source_id": "ACB-S002",
       "path": "Accessible_Chatbot_Delivery_Methodologies.md",
-      "chunks": 20,
+      "chunks": 21,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -82,7 +82,7 @@
     {
       "source_id": "ACB-S003",
       "path": "Accessible_Chatbot_Testing_Brief.md",
-      "chunks": 83,
+      "chunks": 84,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -160,7 +160,7 @@
     {
       "source_id": "ACB-S006",
       "path": "mcp/controls/control_register.yaml",
-      "chunks": 30,
+      "chunks": 65,
       "frontmatter_present": false,
       "metadata_gaps": [
         "approval_status",
@@ -188,7 +188,7 @@
     {
       "source_id": "ACB-S007",
       "path": "mcp/policies/policy_register.yaml",
-      "chunks": 16,
+      "chunks": 51,
       "frontmatter_present": false,
       "metadata_gaps": [
         "approval_status",
@@ -216,7 +216,7 @@
     {
       "source_id": "ACB-S008",
       "path": "mcp/risks/risk_register.yaml",
-      "chunks": 30,
+      "chunks": 65,
       "frontmatter_present": false,
       "metadata_gaps": [
         "approval_status",
@@ -244,7 +244,7 @@
     {
       "source_id": "ACB-S009",
       "path": "mcp/evidence/evidence_requirements.yaml",
-      "chunks": 63,
+      "chunks": 105,
       "frontmatter_present": false,
       "metadata_gaps": [
         "approval_status",
@@ -268,27 +268,117 @@
           "ownership_status": "role_to_assign"
         }
       }
+    },
+    {
+      "source_id": "ACB-S010",
+      "path": "Accessible_Messaging_Channels.md",
+      "chunks": 29,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Accessible messaging channels",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ACB-S011",
+      "path": "Accessible_Voice_Conversational_Experiences.md",
+      "chunks": 30,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Accessible voice conversational experiences",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ACB-S012",
+      "path": "Accessible_Conversational_Channels_Testing_and_Optimisation.md",
+      "chunks": 59,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Accessible conversational channels — testing and optimisation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     }
   ],
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "bb03f5767f51615eb7dbccea903191ebbae25cb08caa248dab10c4747ee968cd",
-      "bytes": 744552,
-      "records": 168
+      "decoded_sha256": "77070aa59b734ee335020aa056be785fd64845588f9aec8de08add803587732b",
+      "bytes": 749188,
+      "records": 172
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "ce4dbd4f3641ed57b0ee928efc78cedf22e73b5bcc559960ab1c4a1c218392e9",
-      "bytes": 748032,
-      "records": 110
+      "decoded_sha256": "35e142fbc8663537a4e06b2da8e037fd74732d83fd5341f492d8afe90b773d69",
+      "bytes": 743874,
+      "records": 91
     },
     {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "bda89c55d3e0300350a10a12c9bf82b98ce018c1156e94fee5ed16cdb11d7cbd",
-      "bytes": 99707,
-      "records": 16
+      "decoded_sha256": "23114e6471f62850d2f0b526c04fc6cb6349203c08c250a1857b49ff1ac0fd18",
+      "bytes": 749007,
+      "records": 104
+    },
+    {
+      "path": "chunks-004.jsonl.gz",
+      "decoded_sha256": "5fceac570e669a487b1fda4ef886c20f14186346de8a5635b59338fa542222e8",
+      "bytes": 747207,
+      "records": 125
+    },
+    {
+      "path": "chunks-005.jsonl.gz",
+      "decoded_sha256": "43442e46b7d773b30731a89449eec6163a25ec5d4012972e05e8fbcc483abd8b",
+      "bytes": 375630,
+      "records": 77
     }
   ],
-  "corpus_sha256": "7750863421eb3cb3e6f5badd9be3cbcff27249b3442c1d38b94deb83ba6d0a7c"
+  "corpus_sha256": "5600218c431fb5eadb2d79fbb40656a90026b0431cb5ef03432247daee5e008e"
 }
