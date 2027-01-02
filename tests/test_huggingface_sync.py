@@ -51,7 +51,7 @@ class SyncTests(unittest.TestCase):
         for doc in docs:
             self.assertEqual(doc['text'].encode(), self.git('show','HEAD:'+doc['source_path']))
         chunks=[json.loads(x) for x in (self.out/'knowledge_chunks.jsonl').read_text().splitlines()]
-        self.assertEqual([r["id"] for r in chunks], [f"C{i:02}" for i in range(24)] + [f"C{i:02}" for i in range(25, 46)])
+        self.assertEqual([r["id"] for r in chunks], [f"C{i:02}" for i in range(24)] + [f"C{i:02}" for i in range(25, 53)])
         ids={r['id'] for r in chunks}
         self.assertTrue(all(set(r['dependencies'])<=ids for r in chunks))
         self.export()
@@ -74,10 +74,10 @@ class SyncTests(unittest.TestCase):
         for r in docs:
             if r['source_path'] in paths:
                 self.assertIn('Not run', r['text'])
-                self.assertEqual(r['dataset_version'], '0.5.0')
+                self.assertEqual(r['dataset_version'], '0.6.0')
         chunks = [json.loads(x) for x in (self.out/'knowledge_chunks.jsonl').read_text().splitlines()]
         self.assertEqual({r['id'] for r in chunks if r['review_status'] == proposed},
-                         {f'C{i:02}' for i in range(25, 46)})
+                         {f'C{i:02}' for i in range(25, 53)})
         for path in sorted(paths):
             with self.subTest(missing=path):
                 (self.repo/path).unlink()

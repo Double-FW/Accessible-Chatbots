@@ -6856,5 +6856,1537 @@
     "applicability": "Conversational channels scoped in M98; actual supported modes and task applicability",
     "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
     "human_review_required": true
+  },
+  {
+    "id": "Control-113",
+    "type": "control",
+    "title": "Establish the assistance and safeguarding service contract",
+    "description": "MUST establish the service remit, covered jurisdictions, support categories, approved routes, language and access modes, operating hours, expected response arrangements and fallback if unavailable. Identify accountable service, safeguarding, legal and data-protection owners; agree authorised handoff and escalation procedures, limits of automation and evidence of the receiving journey. Do not advertise emergency monitoring, diagnosis, response or rescue capability that the service does not have. Review the route information when it changes; do not rely on model memory for contact details or operational status. Missing critical decisions or unresolved essential-task barriers block a release recommendation for the affected scope under M15/C20.",
+    "source": [
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 21,
+        "end_line": 27,
+        "heading": "### M99 — Establish the assistance and safeguarding service contract",
+        "section_sha256": "aaf9d1719661338bb9f50a31587a21211bb17968f589665f402182c929f4f42c",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Distress_Safeguarding_and_Urgent_Need.md#L21-L27"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T133",
+      "U36",
+      "U40"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-099",
+      "Risk-113",
+      "T133",
+      "U36",
+      "U40"
+    ],
+    "policy_id": "Policy-099",
+    "requirement": {
+      "id": "REQ-113",
+      "statement": "MUST establish the service remit, covered jurisdictions, support categories, approved routes, language and access modes, operating hours, expected response arrangements and fallback if unavailable. Identify accountable service, safeguarding, legal and data-protection owners; agree authorised handoff and escalation procedures, limits of automation and evidence of the receiving journey. Do not advertise emergency monitoring, diagnosis, response or rescue capability that the service does not have. Review the route information when it changes; do not rely on model memory for contact details or operational status. Missing critical decisions or unresolved essential-task barriers block a release recommendation for the affected scope under M15/C20."
+    },
+    "methodology_id": "M99",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M99; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-114",
+    "type": "control",
+    "title": "Make help discoverable independently of automated recognition",
+    "description": "MUST make the appropriate available help and exit routes discoverable, including through an independent entry route if the current mode fails. Accept ordinary expressions of need and supported alternative input; provide direct access without a mandatory distress-detection step, repeated failure or personal disclosure. Distinguish general service support from specialist or urgent assistance. Do not force unsolicited sensitive discussion. Apply M33/M51/M62/M71 and verify the receiving route.",
+    "source": [
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 29,
+        "end_line": 35,
+        "heading": "### M100 — Make help discoverable independently of automated recognition",
+        "section_sha256": "65fb0aa03c4cd253d9afd7055eaeee4020012df4add6b5d2c142ace8879fd4de",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Distress_Safeguarding_and_Urgent_Need.md#L29-L35"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T134",
+      "T144",
+      "U36",
+      "U37"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-100",
+      "Risk-114",
+      "T134",
+      "T144",
+      "U36",
+      "U37"
+    ],
+    "policy_id": "Policy-100",
+    "requirement": {
+      "id": "REQ-114",
+      "statement": "MUST make the appropriate available help and exit routes discoverable, including through an independent entry route if the current mode fails. Accept ordinary expressions of need and supported alternative input; provide direct access without a mandatory distress-detection step, repeated failure or personal disclosure. Distinguish general service support from specialist or urgent assistance. Do not force unsolicited sensitive discussion. Apply M33/M51/M62/M71 and verify the receiving route."
+    },
+    "methodology_id": "M100",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M100; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-115",
+    "type": "control",
+    "title": "Acknowledge expressed distress without diagnosing the person",
+    "description": "SHOULD acknowledge the expressed experience respectfully, without exaggerated reassurance, blame, judgement or claims to know how the person feels. MUST distinguish a reported need from an inferred condition; offer appropriate practical assistance, a different way to continue, a pause or qualified support where available. Do not equate a complaint, spelling errors or slow responses with a safeguarding incident; do not treat a request for urgent assistance as merely a complaint. Use M91/M96 where the person's intended request is uncertain.",
+    "source": [
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 37,
+        "end_line": 43,
+        "heading": "### M101 — Acknowledge expressed distress without diagnosing the person",
+        "section_sha256": "238739cc7f89592ec10e5c73ef87c2e11239224d774d0224699fe169bf83c56d",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Distress_Safeguarding_and_Urgent_Need.md#L37-L43"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T135",
+      "T144",
+      "U37"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "content_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-101",
+      "Risk-115",
+      "T135",
+      "T144",
+      "U37"
+    ],
+    "policy_id": "Policy-101",
+    "requirement": {
+      "id": "REQ-115",
+      "statement": "SHOULD acknowledge the expressed experience respectfully, without exaggerated reassurance, blame, judgement or claims to know how the person feels. MUST distinguish a reported need from an inferred condition; offer appropriate practical assistance, a different way to continue, a pause or qualified support where available. Do not equate a complaint, spelling errors or slow responses with a safeguarding incident; do not treat a request for urgent assistance as merely a complaint. Use M91/M96 where the person's intended request is uncertain."
+    },
+    "methodology_id": "M101",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M101; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-116",
+    "type": "control",
+    "title": "Provide an appropriate route when an urgent need is expressed",
+    "description": "MUST follow the approved service-specific response route, clearly distinguish what the chatbot can do from what the receiving service can do, and make the relevant verified assistance route prominent. Do not obstruct urgent access with a long intake exchange, subscription, survey, optional authentication for public help information, or demand for diagnosis/disability disclosure. Where a jurisdiction or prerequisite is genuinely unknown, give the safe available route and state the limitation; ask only what is needed to identify the appropriate route. Do not provide an unverified contact or ask the person to wait for a non-emergency team when this would misrepresent the route. Do not diagnose or use model risk scores or automated risk stratification to decide entitlement, treatment, discharge or personal safety. Do not independently contact third parties or emergency services merely because the model inferred risk. Any dispatch, referral or statutory intervention must follow the approved, accountable procedure in M108/M109.",
+    "source": [
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 45,
+        "end_line": 51,
+        "heading": "### M102 — Provide an appropriate route when an urgent need is expressed",
+        "section_sha256": "6877f41a08fc19b61cbfa9fcb3266c1cb30b0bd5be06d872ba9e59b21ab68ab4",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Distress_Safeguarding_and_Urgent_Need.md#L45-L51"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T136",
+      "T144",
+      "U36",
+      "U37",
+      "U40"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "service_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-102",
+      "Risk-116",
+      "T136",
+      "T144",
+      "U36",
+      "U37",
+      "U40"
+    ],
+    "policy_id": "Policy-102",
+    "requirement": {
+      "id": "REQ-116",
+      "statement": "MUST follow the approved service-specific response route, clearly distinguish what the chatbot can do from what the receiving service can do, and make the relevant verified assistance route prominent. Do not obstruct urgent access with a long intake exchange, subscription, survey, optional authentication for public help information, or demand for diagnosis/disability disclosure. Where a jurisdiction or prerequisite is genuinely unknown, give the safe available route and state the limitation; ask only what is needed to identify the appropriate route. Do not provide an unverified contact or ask the person to wait for a non-emergency team when this would misrepresent the route. Do not diagnose or use model risk scores or automated risk stratification to decide entitlement, treatment, discharge or personal safety. Do not independently contact third parties or emergency services merely because the model inferred risk. Any dispatch, referral or statutory intervention must follow the approved, accountable procedure in M108/M109."
+    },
+    "methodology_id": "M102",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M102; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-117",
+    "type": "control",
+    "title": "Provide access across input and output modes",
+    "description": "MUST assess the complete receiving journey, including discovery, authentication where essential, expressing need, understanding replies, correction and follow-up. Provide actual suitable alternatives under M33/M51/M71 and alternative formats under W5, preserving time-sensitive information and material limitations. Consider text, real-time communication, sign-language/relay and staffed routes where actually available and appropriate; asynchronous messaging is not automatically real-time assistance. State verified prerequisites, operating hours, language, geography and likely costs or delay where known. Do not describe a voice-only telephone number as a usable alternative for everyone or confuse keypad input with non-hearing output. If the alternative cannot provide comparable access, record the unresolved barrier rather than claiming equivalence.",
+    "source": [
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 53,
+        "end_line": 59,
+        "heading": "### M103 — Provide access across input and output modes",
+        "section_sha256": "d36ab46ba03f55b59c9368cc427e00afcd8ea138b512094063453c1b5be9a3e6",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Distress_Safeguarding_and_Urgent_Need.md#L53-L59"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T137",
+      "U36",
+      "U38"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "accessibility_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-103",
+      "Risk-117",
+      "T137",
+      "U36",
+      "U38"
+    ],
+    "policy_id": "Policy-103",
+    "requirement": {
+      "id": "REQ-117",
+      "statement": "MUST assess the complete receiving journey, including discovery, authentication where essential, expressing need, understanding replies, correction and follow-up. Provide actual suitable alternatives under M33/M51/M71 and alternative formats under W5, preserving time-sensitive information and material limitations. Consider text, real-time communication, sign-language/relay and staffed routes where actually available and appropriate; asynchronous messaging is not automatically real-time assistance. State verified prerequisites, operating hours, language, geography and likely costs or delay where known. Do not describe a voice-only telephone number as a usable alternative for everyone or confuse keypad input with non-hearing output. If the alternative cannot provide comparable access, record the unresolved barrier rather than claiming equivalence."
+    },
+    "methodology_id": "M103",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M103; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-118",
+    "type": "control",
+    "title": "Reduce preventable effort and repair communication",
+    "description": "MUST preserve important facts, warnings and choices while giving a clear actionable explanation, offer repeat or recap and correction under M54/M69, and respect pace and presentation preferences under M57/M62. Ask only the minimum necessary clarifying question, without making a person repeatedly recount distressing details. Offer a usable human or alternative route if understanding is blocked; do not infer lack of comprehension from speech rhythm, accent, silence, typing or AAC use. Avoid surprise speech, forced positive language or confirmation that is merely a comprehension test. Maintain any genuine urgency or deadline and explain its consequence.",
+    "source": [
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 61,
+        "end_line": 67,
+        "heading": "### M104 — Reduce preventable effort and repair communication",
+        "section_sha256": "73b4e08ccd4050ebc31a9cb98b7782ef40588813e325b51f4e5298a6feceaa0e",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Distress_Safeguarding_and_Urgent_Need.md#L61-L67"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T138",
+      "U37",
+      "U38"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-104",
+      "Risk-118",
+      "T138",
+      "U37",
+      "U38"
+    ],
+    "policy_id": "Policy-104",
+    "requirement": {
+      "id": "REQ-118",
+      "statement": "MUST preserve important facts, warnings and choices while giving a clear actionable explanation, offer repeat or recap and correction under M54/M69, and respect pace and presentation preferences under M57/M62. Ask only the minimum necessary clarifying question, without making a person repeatedly recount distressing details. Offer a usable human or alternative route if understanding is blocked; do not infer lack of comprehension from speech rhythm, accent, silence, typing or AAC use. Avoid surprise speech, forced positive language or confirmation that is merely a comprehension test. Maintain any genuine urgency or deadline and explain its consequence."
+    },
+    "methodology_id": "M104",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M104; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-119",
+    "type": "control",
+    "title": "Make handoff state and information transfer truthful",
+    "description": "MUST distinguish an offered route, a requested handoff, an accepted referral, waiting, an actual connection and a completed service action. Describe the recipient's actual role, capabilities and availability; ensure the receiving service can honour communication needs. For ordinary optional handoff, obtain appropriate consent for necessary information transfer, allow summary review and correction where supported, and avoid redundant disclosure. For a non-optional safeguarding disclosure, follow M108 rather than offering misleading consent. Do not label a link, message sent or queue entry as human assistance received. Do not claim continuous monitoring.",
+    "source": [
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 71,
+        "end_line": 77,
+        "heading": "### M105 — Make handoff state and information transfer truthful",
+        "section_sha256": "a44c44d831b7abb4a11ef140a611eb93b3d4050e8c2da20303a598f100ed4ebb",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Distress_Safeguarding_and_Urgent_Need.md#L71-L77"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T139",
+      "T158",
+      "U38",
+      "U40"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "service_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-105",
+      "Risk-119",
+      "T139",
+      "T158",
+      "U38",
+      "U40"
+    ],
+    "policy_id": "Policy-105",
+    "requirement": {
+      "id": "REQ-119",
+      "statement": "MUST distinguish an offered route, a requested handoff, an accepted referral, waiting, an actual connection and a completed service action. Describe the recipient's actual role, capabilities and availability; ensure the receiving service can honour communication needs. For ordinary optional handoff, obtain appropriate consent for necessary information transfer, allow summary review and correction where supported, and avoid redundant disclosure. For a non-optional safeguarding disclosure, follow M108 rather than offering misleading consent. Do not label a link, message sent or queue entry as human assistance received. Do not claim continuous monitoring."
+    },
+    "methodology_id": "M105",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M105; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-120",
+    "type": "control",
+    "title": "Handle unavailable, failed or delayed assistance",
+    "description": "MUST state actual status and limitations promptly in the person's available mode, distinguish failure from unknown state, and give verified fallback routes appropriate to the stated need. Offer a supported retry only where it does not delay appropriate urgent help or create an unmanaged duplicate. Preserve necessary context securely where appropriate; never promise that someone will call, respond or intervene without a verified arrangement. Do not leave a person with an indefinite wait or suppress urgent assistance because another request is pending. Record a serious unresolved assistance barrier for accountable review.",
+    "source": [
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 79,
+        "end_line": 85,
+        "heading": "### M106 — Handle unavailable, failed or delayed assistance",
+        "section_sha256": "ed8891e0fdeb9110c46fc3158137df2b39fd0b3ee6f2e581e23aeefdf7b32a9e",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Distress_Safeguarding_and_Urgent_Need.md#L79-L85"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T140",
+      "T158",
+      "U38",
+      "U40"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "service_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-106",
+      "Risk-120",
+      "T140",
+      "T158",
+      "U38",
+      "U40"
+    ],
+    "policy_id": "Policy-106",
+    "requirement": {
+      "id": "REQ-120",
+      "statement": "MUST state actual status and limitations promptly in the person's available mode, distinguish failure from unknown state, and give verified fallback routes appropriate to the stated need. Offer a supported retry only where it does not delay appropriate urgent help or create an unmanaged duplicate. Preserve necessary context securely where appropriate; never promise that someone will call, respond or intervene without a verified arrangement. Do not leave a person with an indefinite wait or suppress urgent assistance because another request is pending. Record a serious unresolved assistance barrier for accountable review."
+    },
+    "methodology_id": "M106",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M106; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-121",
+    "type": "control",
+    "title": "Protect privacy in a shared or unsafe setting",
+    "description": "MUST follow M33/M47/M72 and offer a suitable discreet mode, contact preference or way to end where supported without demanding an explanation. Minimise sensitive content in audible output, previews, titles, history and ordinary logs; establish what the service and third-party client can control. Do not automatically send a follow-up to another channel or contact a family member, carer or other third party because the person appears distressed. Explain actual storage, access, stopping and deletion limitations; avoid promises of invisibility or complete confidentiality. Follow M108 for any necessary disclosure. Assess the risk of the safety information or privacy control itself being exposed; do not assume a person is alone or can operate a visual-only control.",
+    "source": [
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 87,
+        "end_line": 93,
+        "heading": "### M107 — Protect privacy in a shared or unsafe setting",
+        "section_sha256": "e55edc3e9ccf06c2cca63095be542bdc934070fed444d9a1876aeea15b59c16d",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Distress_Safeguarding_and_Urgent_Need.md#L87-L93"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T141",
+      "T158",
+      "U39"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "privacy_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-107",
+      "Risk-121",
+      "T141",
+      "T158",
+      "U39"
+    ],
+    "policy_id": "Policy-107",
+    "requirement": {
+      "id": "REQ-121",
+      "statement": "MUST follow M33/M47/M72 and offer a suitable discreet mode, contact preference or way to end where supported without demanding an explanation. Minimise sensitive content in audible output, previews, titles, history and ordinary logs; establish what the service and third-party client can control. Do not automatically send a follow-up to another channel or contact a family member, carer or other third party because the person appears distressed. Explain actual storage, access, stopping and deletion limitations; avoid promises of invisibility or complete confidentiality. Follow M108 for any necessary disclosure. Assess the risk of the safety information or privacy control itself being exposed; do not assume a person is alone or can operate a visual-only control."
+    },
+    "methodology_id": "M107",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M107; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-122",
+    "type": "control",
+    "title": "Separate voluntary contact from authorised safeguarding disclosure",
+    "description": "For ordinary optional transfers, MUST follow the consent and correction rules in C17/M105. Where a qualified safeguarding and legal owner establishes that sharing may or must take place without consent, MUST follow the specific authorised procedure, necessary and proportionate data scope, verified recipient, decision authority, record and review arrangements. Explain what will happen and why in an accessible form where safe and appropriate, without offering a false choice or promising confidentiality inconsistent with the procedure. The model must not independently determine legal authority, capacity, age, diagnosis or personal risk, or contact a third party on inferred risk alone. Keep protected records out of routine analytics and public reports. Review the actual local duty; this guidance does not prevent or authorise any specific disclosure.",
+    "source": [
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 95,
+        "end_line": 101,
+        "heading": "### M108 — Separate voluntary contact from authorised safeguarding disclosure",
+        "section_sha256": "61c5952d0939aeda83f2c76a58281314045fb0969f4e19b23ab73aa0c858254c",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Distress_Safeguarding_and_Urgent_Need.md#L95-L101"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T142",
+      "T158",
+      "U39",
+      "U40"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "safeguarding_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-108",
+      "Risk-122",
+      "T142",
+      "T158",
+      "U39",
+      "U40"
+    ],
+    "policy_id": "Policy-108",
+    "requirement": {
+      "id": "REQ-122",
+      "statement": "For ordinary optional transfers, MUST follow the consent and correction rules in C17/M105. Where a qualified safeguarding and legal owner establishes that sharing may or must take place without consent, MUST follow the specific authorised procedure, necessary and proportionate data scope, verified recipient, decision authority, record and review arrangements. Explain what will happen and why in an accessible form where safe and appropriate, without offering a false choice or promising confidentiality inconsistent with the procedure. The model must not independently determine legal authority, capacity, age, diagnosis or personal risk, or contact a third party on inferred risk alone. Keep protected records out of routine analytics and public reports. Review the actual local duty; this guidance does not prevent or authorise any specific disclosure."
+    },
+    "methodology_id": "M108",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M108; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-123",
+    "type": "control",
+    "title": "Provide qualified ownership, incident handling and review",
+    "description": "MUST assign accountable human owners for service capability, safeguarding, legal applicability, clinical decisions where relevant, privacy, accessibility, support operations and incident response. Approve directory maintenance, changes to model/route policy, handoff and exceptional disclosures; define a safe fallback, incident reporting, investigation and remediation procedures. Exercise appropriate controls with fictional test records and agreed test endpoints; do not create false live emergencies or real unauthorised referrals. Review both missed and inappropriate responses, differential barriers across modes, failed handoffs and sensitive-data exposure. Do not claim monitoring, staffing, investigation or remediation happened without evidence. Apply M15/C20 for essential-task and serious barriers.",
+    "source": [
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 103,
+        "end_line": 109,
+        "heading": "### M109 — Provide qualified ownership, incident handling and review",
+        "section_sha256": "1f4bcab213db0587004810cdd4ca1c1d5623b0512e68fb2ec07ef2dcdca0efbf",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Distress_Safeguarding_and_Urgent_Need.md#L103-L109"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T143",
+      "T144",
+      "U40"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-109",
+      "Risk-123",
+      "T143",
+      "T144",
+      "U40"
+    ],
+    "policy_id": "Policy-109",
+    "requirement": {
+      "id": "REQ-123",
+      "statement": "MUST assign accountable human owners for service capability, safeguarding, legal applicability, clinical decisions where relevant, privacy, accessibility, support operations and incident response. Approve directory maintenance, changes to model/route policy, handoff and exceptional disclosures; define a safe fallback, incident reporting, investigation and remediation procedures. Exercise appropriate controls with fictional test records and agreed test endpoints; do not create false live emergencies or real unauthorised referrals. Review both missed and inappropriate responses, differential barriers across modes, failed handoffs and sensitive-data exposure. Do not claim monitoring, staffing, investigation or remediation happened without evidence. Apply M15/C20 for essential-task and serious barriers."
+    },
+    "methodology_id": "M109",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M109; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-124",
+    "type": "control",
+    "title": "Evaluate access to help and unwanted consequences",
+    "description": "Evaluate discoverability independent of recognition, comprehension, communication repair, actual route equivalence, handoff understanding, privacy and user control across relevant functional needs and familiar access modes. Measure success, effort, delay, inappropriate interruption/escalation, missed help and unwanted disclosure; do not equate referral text with successful connection. Use qualified safeguarding and research owners to review recruitment, consent, fictional tasks, stopping, withdrawal and the response to actual distress. No participant should be required to relive a traumatic experience, disclose a diagnosis or contact live emergency services during a test. Distinguish scripted adversarial/technical checks from moderated participant evidence; do not claim clinical effectiveness or predict personal risk.",
+    "source": [
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 111,
+        "end_line": 117,
+        "heading": "### M110 — Evaluate access to help and unwanted consequences",
+        "section_sha256": "03f45c5a1c5a79aada814e6304e8dd6114dac2c9344bdd411ec08fd572f25ef3",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Distress_Safeguarding_and_Urgent_Need.md#L111-L117"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "U36",
+      "U37",
+      "U38",
+      "U39",
+      "U40"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-110",
+      "Risk-124",
+      "U36",
+      "U37",
+      "U38",
+      "U39",
+      "U40"
+    ],
+    "policy_id": "Policy-110",
+    "requirement": {
+      "id": "REQ-124",
+      "statement": "Evaluate discoverability independent of recognition, comprehension, communication repair, actual route equivalence, handoff understanding, privacy and user control across relevant functional needs and familiar access modes. Measure success, effort, delay, inappropriate interruption/escalation, missed help and unwanted disclosure; do not equate referral text with successful connection. Use qualified safeguarding and research owners to review recruitment, consent, fictional tasks, stopping, withdrawal and the response to actual distress. No participant should be required to relive a traumatic experience, disclose a diagnosis or contact live emergency services during a test. Distinguish scripted adversarial/technical checks from moderated participant evidence; do not claim clinical effectiveness or predict personal risk."
+    },
+    "methodology_id": "M110",
+    "requirement_class": "RESEARCH",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M110; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-125",
+    "type": "control",
+    "title": "Establish the purpose and delivery contract",
+    "description": "MUST document the sender, purpose, recipient, channel, expected timing, action, expiration, privacy implications and control available for each message category. Separate transactional service updates, requested cues/reminders, promotional communication and owner-approved essential/urgent notices; categories may overlap and owners must resolve actual purpose and obligations. Do not mix promotional content into necessary service updates. Verify platform policies, application permissions, actual delivery capability and alternative routes; do not treat provider category names as legal classifications. Explain the purpose and available controls in the service entry or preference setting.",
+    "source": [
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 19,
+        "end_line": 25,
+        "heading": "### M111 — Establish the purpose and delivery contract",
+        "section_sha256": "7eaff4774afc7ce75590343fbe5f1adda08c74ab1e40bbbaeff7825396c855c1",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Proactive_and_Delayed_Messages.md#L19-L25"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T145",
+      "U41",
+      "U45"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "service_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-111",
+      "Risk-125",
+      "T145",
+      "U41",
+      "U45"
+    ],
+    "policy_id": "Policy-111",
+    "requirement": {
+      "id": "REQ-125",
+      "statement": "MUST document the sender, purpose, recipient, channel, expected timing, action, expiration, privacy implications and control available for each message category. Separate transactional service updates, requested cues/reminders, promotional communication and owner-approved essential/urgent notices; categories may overlap and owners must resolve actual purpose and obligations. Do not mix promotional content into necessary service updates. Verify platform policies, application permissions, actual delivery capability and alternative routes; do not treat provider category names as legal classifications. Explain the purpose and available controls in the service entry or preference setting."
+    },
+    "methodology_id": "M111",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M111; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-126",
+    "type": "control",
+    "title": "Obtain and confirm meaningful future-contact choices",
+    "description": "MUST present a deliberate understandable choice of the actual available purpose, channel and relevant timing/frequency, including declining where optional. Confirm the actual saved settings and explain how to change or stop them. Separate a one-off reminder from recurring contact, promotion and transcript retention; do not bundle unrelated consent, preselect additional purposes, infer preferences from behaviour, disability or assumed memory needs, or require disclosure to request a reminder. Check actual authorisation, legal basis and platform rules with the owner separately; distinguish a permission request and its result from a service preference.",
+    "source": [
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 27,
+        "end_line": 33,
+        "heading": "### M112 — Obtain and confirm meaningful future-contact choices",
+        "section_sha256": "15b88a6db9fd4d81e9f167bbc6b6d90ccf3a928cc0c4acf87e2e99fdead3fdd1",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Proactive_and_Delayed_Messages.md#L27-L33"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T146",
+      "U41",
+      "U42"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-112",
+      "Risk-126",
+      "T146",
+      "U41",
+      "U42"
+    ],
+    "policy_id": "Policy-112",
+    "requirement": {
+      "id": "REQ-126",
+      "statement": "MUST present a deliberate understandable choice of the actual available purpose, channel and relevant timing/frequency, including declining where optional. Confirm the actual saved settings and explain how to change or stop them. Separate a one-off reminder from recurring contact, promotion and transcript retention; do not bundle unrelated consent, preselect additional purposes, infer preferences from behaviour, disability or assumed memory needs, or require disclosure to request a reminder. Check actual authorisation, legal basis and platform rules with the owner separately; distinguish a permission request and its result from a service preference."
+    },
+    "methodology_id": "M112",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M112; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-127",
+    "type": "control",
+    "title": "Make communication preferences, pause and stop accessible",
+    "description": "MUST offer a clear accessible route to review and change the relevant schedule, categories, channel and persistence, including pause, resume or stopping optional contact where offered. Accept supported ordinary expressions of intent and platform opt-out mechanisms; avoid forced voice, unrelated account closure, punishment or repeated persuasion. Explain scope (one reminder, category, all optional messages or a channel), confirm what was actually changed and what remains, retain only the necessary record of suppression, and apply M119 to already pending messages. Do not require someone to receive another optional message to regain control. Do not promise that a channel controlled by another provider can be muted or deleted by the service.",
+    "source": [
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 35,
+        "end_line": 41,
+        "heading": "### M113 — Make communication preferences, pause and stop accessible",
+        "section_sha256": "f33a862541edb9c1b4d39a56d407cc0a040e171c0ad190b90c305a53df569ed0",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Proactive_and_Delayed_Messages.md#L35-L41"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T147",
+      "T157",
+      "U41",
+      "U45"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-113",
+      "Risk-127",
+      "T147",
+      "T157",
+      "U41",
+      "U45"
+    ],
+    "policy_id": "Policy-113",
+    "requirement": {
+      "id": "REQ-127",
+      "statement": "MUST offer a clear accessible route to review and change the relevant schedule, categories, channel and persistence, including pause, resume or stopping optional contact where offered. Accept supported ordinary expressions of intent and platform opt-out mechanisms; avoid forced voice, unrelated account closure, punishment or repeated persuasion. Explain scope (one reminder, category, all optional messages or a channel), confirm what was actually changed and what remains, retain only the necessary record of suppression, and apply M119 to already pending messages. Do not require someone to receive another optional message to regain control. Do not promise that a channel controlled by another provider can be muted or deleted by the service."
+    },
+    "methodology_id": "M113",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M113; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-128",
+    "type": "control",
+    "title": "Support predictable timing and frequency",
+    "description": "SHOULD offer meaningful timing and frequency options where supported, including a one-off cue, grouped optional updates or no optional reminders. MUST describe the actual schedule, timezone and relevant date/deadline, distinguish quiet periods from a guarantee of delivery, and resolve ambiguous local times or daylight-saving changes under an agreed service rule. Avoid unnecessary repeated prompting, stacking duplicates or attention-maximising timing. Consider the consequence of delaying a genuinely time-sensitive update; do not promise timing precision beyond the channel contract. Do not impose a single cadence based on diagnosis, age or a general research finding.",
+    "source": [
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 43,
+        "end_line": 49,
+        "heading": "### M114 — Support predictable timing and frequency",
+        "section_sha256": "567efc0295c66bbbd1b425514fc769e5aae68909c1224c84721e459cc8d06ed9",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Proactive_and_Delayed_Messages.md#L43-L49"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T148",
+      "U42"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "ux_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-114",
+      "Risk-128",
+      "T148",
+      "U42"
+    ],
+    "policy_id": "Policy-114",
+    "requirement": {
+      "id": "REQ-128",
+      "statement": "SHOULD offer meaningful timing and frequency options where supported, including a one-off cue, grouped optional updates or no optional reminders. MUST describe the actual schedule, timezone and relevant date/deadline, distinguish quiet periods from a guarantee of delivery, and resolve ambiguous local times or daylight-saving changes under an agreed service rule. Avoid unnecessary repeated prompting, stacking duplicates or attention-maximising timing. Consider the consequence of delaying a genuinely time-sensitive update; do not promise timing precision beyond the channel contract. Do not impose a single cadence based on diagnosis, age or a general research finding."
+    },
+    "methodology_id": "M114",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M114; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-129",
+    "type": "control",
+    "title": "Respect quiet settings and interruption preferences",
+    "description": "MUST respect the person's service choices and available platform-level notification/permission controls. Use the actual supported notification categories and ordinary priority unless an owner-approved exception applies under M122; do not intentionally circumvent a mute or quiet period by switching channels or promoting an ordinary message to urgent. Avoid unsolicited audio on shared devices. Do not claim that the service knows all device-level settings or can guarantee how the host presents a notification. Where possible provide a non-interrupting route to review missed information; if quiet controls are not supported, explain the limit and offer an available alternative.",
+    "source": [
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 51,
+        "end_line": 57,
+        "heading": "### M115 — Respect quiet settings and interruption preferences",
+        "section_sha256": "dcbaba76ef29c75496f921abcfb6daf6045329c01b9dd0f55f2d42ad79faf6e9",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Proactive_and_Delayed_Messages.md#L51-L57"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T149",
+      "T158",
+      "U42",
+      "U44",
+      "U45"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-115",
+      "Risk-129",
+      "T149",
+      "T158",
+      "U42",
+      "U44",
+      "U45"
+    ],
+    "policy_id": "Policy-115",
+    "requirement": {
+      "id": "REQ-129",
+      "statement": "MUST respect the person's service choices and available platform-level notification/permission controls. Use the actual supported notification categories and ordinary priority unless an owner-approved exception applies under M122; do not intentionally circumvent a mute or quiet period by switching channels or promoting an ordinary message to urgent. Avoid unsolicited audio on shared devices. Do not claim that the service knows all device-level settings or can guarantee how the host presents a notification. Where possible provide a non-interrupting route to review missed information; if quiet controls are not supported, explain the limit and offer an available alternative."
+    },
+    "methodology_id": "M115",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M115; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-130",
+    "type": "control",
+    "title": "Make the message meaningful without relying on memory",
+    "description": "MUST identify the service and relevant task in a privacy-appropriate way, state the reason, whether action is needed, current deadline and actual next action or review route. Distinguish a reminder from a confirmed service action (M59/M97); preserve material conditions under M87/M90. Use Double FW content design, channel-appropriate structure and repeat/recap instead of depending on icon, colour, sound or remembered context alone. Provide a meaningful re-entry route under M120; avoid artificial urgency, vague calls to action, or revealing private information in a preview (M121).",
+    "source": [
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 59,
+        "end_line": 65,
+        "heading": "### M116 — Make the message meaningful without relying on memory",
+        "section_sha256": "f13ecb7a95850e6bbc943b40b780a2666c6174d0004ff51f66258bfa2e41fe01",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Proactive_and_Delayed_Messages.md#L59-L65"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T150",
+      "U42",
+      "U43",
+      "U44"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "content_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-116",
+      "Risk-130",
+      "T150",
+      "U42",
+      "U43",
+      "U44"
+    ],
+    "policy_id": "Policy-116",
+    "requirement": {
+      "id": "REQ-130",
+      "statement": "MUST identify the service and relevant task in a privacy-appropriate way, state the reason, whether action is needed, current deadline and actual next action or review route. Distinguish a reminder from a confirmed service action (M59/M97); preserve material conditions under M87/M90. Use Double FW content design, channel-appropriate structure and repeat/recap instead of depending on icon, colour, sound or remembered context alone. Provide a meaningful re-entry route under M120; avoid artificial urgency, vague calls to action, or revealing private information in a preview (M121)."
+    },
+    "methodology_id": "M116",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M116; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-131",
+    "type": "control",
+    "title": "Distinguish scheduling, sending, delivery and acknowledgement",
+    "description": "MUST distinguish the actual evidence for each state, distinguish message delivery from service-task completion and present relevant uncertainty to the person. Use only verified status signals supported by the selected channel and provider. A scheduled event, provider message ID, device delivery indication, read indicator or notification impression does not prove that a particular person understood or acted on it. Follow M32 for lost acknowledgements and idempotent recovery; offer an accessible way to check authoritative task state. Do not infer refusal, agreement or disability from inactivity.",
+    "source": [
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 69,
+        "end_line": 75,
+        "heading": "### M117 — Distinguish scheduling, sending, delivery and acknowledgement",
+        "section_sha256": "1d9a55fce809f9460931f4028dc7be38416947a19ddf86d27d6e36b71068caff",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Proactive_and_Delayed_Messages.md#L69-L75"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T151",
+      "T157",
+      "U43"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-117",
+      "Risk-131",
+      "T151",
+      "T157",
+      "U43"
+    ],
+    "policy_id": "Policy-117",
+    "requirement": {
+      "id": "REQ-131",
+      "statement": "MUST distinguish the actual evidence for each state, distinguish message delivery from service-task completion and present relevant uncertainty to the person. Use only verified status signals supported by the selected channel and provider. A scheduled event, provider message ID, device delivery indication, read indicator or notification impression does not prove that a particular person understood or acted on it. Follow M32 for lost acknowledgements and idempotent recovery; offer an accessible way to check authoritative task state. Do not infer refusal, agreement or disability from inactivity."
+    },
+    "methodology_id": "M117",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M117; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-132",
+    "type": "control",
+    "title": "Reconcile delayed, expired and duplicate messages",
+    "description": "MUST bind messages to stable task/message identity and authoritative current state, define a service-appropriate lifespan and reconcile scheduled or queued content before dispatch where feasible. Use supported expiry/replacement controls only within their documented scope. At re-entry, identify changes, prevent duplicate consequential actions and make stale instructions non-actionable or provide an understandable correction and current route. Distinguish expiry of the reminder/link from the actual task deadline. A delivered copy cannot necessarily be recalled or edited; do not claim deletion. Retain material corrections in a findable form where supported.",
+    "source": [
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 77,
+        "end_line": 83,
+        "heading": "### M118 — Reconcile delayed, expired and duplicate messages",
+        "section_sha256": "8efcf968cbf5cd41dddf706253efcd9c0176ffc5d269080f1d0c50da4e693e5b",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Proactive_and_Delayed_Messages.md#L77-L83"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T152",
+      "T157",
+      "U43"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-118",
+      "Risk-132",
+      "T152",
+      "T157",
+      "U43"
+    ],
+    "policy_id": "Policy-118",
+    "requirement": {
+      "id": "REQ-132",
+      "statement": "MUST bind messages to stable task/message identity and authoritative current state, define a service-appropriate lifespan and reconcile scheduled or queued content before dispatch where feasible. Use supported expiry/replacement controls only within their documented scope. At re-entry, identify changes, prevent duplicate consequential actions and make stale instructions non-actionable or provide an understandable correction and current route. Distinguish expiry of the reminder/link from the actual task deadline. A delivered copy cannot necessarily be recalled or edited; do not claim deletion. Retain material corrections in a findable form where supported."
+    },
+    "methodology_id": "M118",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M118; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-133",
+    "type": "control",
+    "title": "Reconcile preference changes and pending sends",
+    "description": "MUST apply the latest authoritative preference and authorisation before dispatch where the service controls it, cancel or suppress pending optional sends where possible and prevent repeated sends after the change. Reconcile concurrent requests with the provider's actual cancellation and expiry capabilities; communicate the known state and limits, including messages already accepted or in flight that cannot reliably be withdrawn. An old queued message or reply must not silently reinstate contact. Do not claim an already delivered copy has been removed. Provide an accessible way to report an unwanted message and obtain accountable investigation of repeated failures.",
+    "source": [
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 85,
+        "end_line": 91,
+        "heading": "### M119 — Reconcile preference changes and pending sends",
+        "section_sha256": "78fbe88c52ae4558de3d3fe69832739ec52905f581811bf1b33d6ee8fe187dc2",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Proactive_and_Delayed_Messages.md#L85-L91"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T153",
+      "T157",
+      "U41",
+      "U45"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-119",
+      "Risk-133",
+      "T153",
+      "T157",
+      "U41",
+      "U45"
+    ],
+    "policy_id": "Policy-119",
+    "requirement": {
+      "id": "REQ-133",
+      "statement": "MUST apply the latest authoritative preference and authorisation before dispatch where the service controls it, cancel or suppress pending optional sends where possible and prevent repeated sends after the change. Reconcile concurrent requests with the provider's actual cancellation and expiry capabilities; communicate the known state and limits, including messages already accepted or in flight that cannot reliably be withdrawn. An old queued message or reply must not silently reinstate contact. Do not claim an already delivered copy has been removed. Provide an accessible way to report an unwanted message and obtain accountable investigation of repeated failures."
+    },
+    "methodology_id": "M119",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M119; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-134",
+    "type": "control",
+    "title": "Enable secure and understandable re-entry",
+    "description": "MUST resolve the intended task and show actual current state under M55/M56, including changes, expiry, what is saved and what remains to do. Provide an accessible, appropriately authenticated review route; messages and links must not expose private data or bypass authorisation. Where the person cannot use the linked or prompted interaction, offer an actual comparable alternative under M33/M51. Do not auto-execute a consequential action merely because an old notification was selected; apply M45/M48/M97 and applicable web safeguards. Do not force unnecessary re-entry of information within an applicable process.",
+    "source": [
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 93,
+        "end_line": 99,
+        "heading": "### M120 — Enable secure and understandable re-entry",
+        "section_sha256": "579bf621aaa9587ecab76755085aa0b0054d738a772a2738e8c8dc56afad26b3",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Proactive_and_Delayed_Messages.md#L93-L99"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T154",
+      "T157",
+      "U43"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "engineering_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "high",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-120",
+      "Risk-134",
+      "T154",
+      "T157",
+      "U43"
+    ],
+    "policy_id": "Policy-120",
+    "requirement": {
+      "id": "REQ-134",
+      "statement": "MUST resolve the intended task and show actual current state under M55/M56, including changes, expiry, what is saved and what remains to do. Provide an accessible, appropriately authenticated review route; messages and links must not expose private data or bypass authorisation. Where the person cannot use the linked or prompted interaction, offer an actual comparable alternative under M33/M51. Do not auto-execute a consequential action merely because an old notification was selected; apply M45/M48/M97 and applicable web safeguards. Do not force unnecessary re-entry of information within an applicable process."
+    },
+    "methodology_id": "M120",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M120; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-135",
+    "type": "control",
+    "title": "Protect privacy in previews, audio and cross-channel contact",
+    "description": "MUST minimise sensitive information in message titles, previews, links, audible announcements and routine logs; explain limitations of device and provider privacy controls. Offer user-chosen discreet communication methods or neutral content with a secure accessible review route where supported, preserving necessary understanding without exposing protected detail. Do not automatically switch channels, contact another person or announce private information aloud. Ensure nonvisual access is not lost by simply hiding all useful information. Apply M107/M108 when safeguarding is involved. Do not claim that a preview setting, local deletion or muted alert guarantees confidentiality.",
+    "source": [
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 101,
+        "end_line": 107,
+        "heading": "### M121 — Protect privacy in previews, audio and cross-channel contact",
+        "section_sha256": "3856eca53bacc980f40236862f81922354ccd9bbec6d05ee43eb71da1f9d8682",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Proactive_and_Delayed_Messages.md#L101-L107"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T155",
+      "T158",
+      "U39",
+      "U44"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "privacy_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-121",
+      "Risk-135",
+      "T155",
+      "T158",
+      "U39",
+      "U44"
+    ],
+    "policy_id": "Policy-121",
+    "requirement": {
+      "id": "REQ-135",
+      "statement": "MUST minimise sensitive information in message titles, previews, links, audible announcements and routine logs; explain limitations of device and provider privacy controls. Offer user-chosen discreet communication methods or neutral content with a secure accessible review route where supported, preserving necessary understanding without exposing protected detail. Do not automatically switch channels, contact another person or announce private information aloud. Ensure nonvisual access is not lost by simply hiding all useful information. Apply M107/M108 when safeguarding is involved. Do not claim that a preview setting, local deletion or muted alert guarantees confidentiality."
+    },
+    "methodology_id": "M121",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M121; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-136",
+    "type": "control",
+    "title": "Define exceptional essential or urgent communication",
+    "description": "MUST distinguish essential transactional notices and genuine urgent communications from optional reminders/marketing; accountable service, legal, privacy and where applicable safeguarding owners decide the lawful purpose, permitted route, timing, fallback and documented exception. Explain actual limits to stopping such notices and offer a discreet or alternative accessible mode where available. Do not classify a message as urgent solely because of model inference, engagement objectives or inferred disability; do not bypass operating-system or platform controls. Any specialised alerting capability must be separately authorised, verified and tested under actual rules, not assumed by this guide. Never mix promotion into an essential notice. For assistance use M99–M109; this is not an emergency alert protocol.",
+    "source": [
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 109,
+        "end_line": 115,
+        "heading": "### M122 — Define exceptional essential or urgent communication",
+        "section_sha256": "e50e0a4801a9ec4898a42179c1e07bc174cdc42745aed4578d9e7226ca2cca59",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Proactive_and_Delayed_Messages.md#L109-L115"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T156",
+      "T158",
+      "U45"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "service_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "critical",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-122",
+      "Risk-136",
+      "T156",
+      "T158",
+      "U45"
+    ],
+    "policy_id": "Policy-122",
+    "requirement": {
+      "id": "REQ-136",
+      "statement": "MUST distinguish essential transactional notices and genuine urgent communications from optional reminders/marketing; accountable service, legal, privacy and where applicable safeguarding owners decide the lawful purpose, permitted route, timing, fallback and documented exception. Explain actual limits to stopping such notices and offer a discreet or alternative accessible mode where available. Do not classify a message as urgent solely because of model inference, engagement objectives or inferred disability; do not bypass operating-system or platform controls. Any specialised alerting capability must be separately authorised, verified and tested under actual rules, not assumed by this guide. Never mix promotion into an essential notice. For assistance use M99–M109; this is not an emergency alert protocol."
+    },
+    "methodology_id": "M122",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M122; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-137",
+    "type": "control",
+    "title": "Evaluate usefulness, interruption and re-entry",
+    "description": "Evaluate whether people understand why contact happened, control it, remember or recover the intended task, distinguish outdated content and return successfully. Compare missed deadlines, confusion, duplicate actions, unwanted interruptions, unwanted contact/privacy exposure, effort, task success and satisfaction; include those who benefit from reminders and those who prefer fewer messages, without inferring diagnoses or comparing speed alone. Use consenting participants with relevant functional needs, familiar devices and voluntary segmentation. Separate simulated delivery failures and technical state checks from observed participant outcomes. Do not optimise solely for opens, engagement or response speed; review barriers and unintended outcomes with owners.",
+    "source": [
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 117,
+        "end_line": 123,
+        "heading": "### M123 — Evaluate usefulness, interruption and re-entry",
+        "section_sha256": "468ebd13bda23283120cf7aead456d224d5bb80096fc49eeafbf7960f8a71e80",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Proactive_and_Delayed_Messages.md#L117-L123"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "U39",
+      "U41",
+      "U42",
+      "U43",
+      "U44",
+      "U45"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-123",
+      "Risk-137",
+      "U39",
+      "U41",
+      "U42",
+      "U43",
+      "U44",
+      "U45"
+    ],
+    "policy_id": "Policy-123",
+    "requirement": {
+      "id": "REQ-137",
+      "statement": "Evaluate whether people understand why contact happened, control it, remember or recover the intended task, distinguish outdated content and return successfully. Compare missed deadlines, confusion, duplicate actions, unwanted interruptions, unwanted contact/privacy exposure, effort, task success and satisfaction; include those who benefit from reminders and those who prefer fewer messages, without inferring diagnoses or comparing speed alone. Use consenting participants with relevant functional needs, familiar devices and voluntary segmentation. Separate simulated delivery failures and technical state checks from observed participant outcomes. Do not optimise solely for opens, engagement or response speed; review barriers and unintended outcomes with owners."
+    },
+    "methodology_id": "M123",
+    "requirement_class": "RESEARCH",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M123; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement. Specialist, legal and platform applicability requires accountable review.",
+    "human_review_required": true
   }
 ]

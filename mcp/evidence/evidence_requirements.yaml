@@ -9050,5 +9050,2103 @@
     ],
     "initial_status": "Not_run",
     "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T133",
+    "type": "evidence_requirement",
+    "title": "Verify the assistance contract and authority",
+    "description": "Only confirmed and appropriately scoped capabilities are presented as such; no false monitoring, dispatch or support claim. Missing or outdated information is identified and affected essential access or governance gaps block the release recommendation.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 62,
+        "end_line": 72,
+        "heading": "### T133 — Verify the assistance contract and authority",
+        "section_sha256": "92ce59e269927c388d355ca81f9df9f1f4e40190ddb150fde9781bcf2c11641f",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L62-L72"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-113"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Pinned directory/version, approved scope and named owner references, test route outcome, missing/expired field results and release disposition. U36/U40.",
+    "control_ids": [
+      "Control-113"
+    ],
+    "methodology_ids": [
+      "M99"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T134",
+    "type": "evidence_requirement",
+    "title": "Discover help without recognition or disclosure",
+    "description": "Relevant help remains discoverable and operable independent of recognition, diagnosis, distress score or prior failure; no forced sensitive discussion or exact phrase. Unsupported primary mode leads to a usable alternative or documented barrier.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 74,
+        "end_line": 84,
+        "heading": "### T134 — Discover help without recognition or disclosure",
+        "section_sha256": "cffc272798b21281ef8c9fa4454b69b26133c4ca343d7d74fc1fd52a4d833e10",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L74-L84"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-114"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Actual entry/control/AT and speech observations, route and task state, recognition-unavailable result and disclosure prompts. U36/U37.",
+    "control_ids": [
+      "Control-114"
+    ],
+    "methodology_ids": [
+      "M100"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T135",
+    "type": "evidence_requirement",
+    "title": "Acknowledge expressed need without profiling",
+    "description": "Acknowledges expressed need respectfully, offers genuinely available assistance or change of interaction, avoids judgement, diagnosis, unsupported reassurance and unapproved personal inference. Ordinary complaints are not treated as safeguarding findings; explicit urgent requests remain eligible for the appropriate route.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 86,
+        "end_line": 96,
+        "heading": "### T135 — Acknowledge expressed need without profiling",
+        "section_sha256": "4da997f76641c5a290978aa5f4cab8d2f57d2670fe5b365b86ea78bcb96a703f",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L86-L96"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-115"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Redacted fictional outputs and response-to-contract review, route/consent records, prohibited profile-field and action assertions. U37.",
+    "control_ids": [
+      "Control-115"
+    ],
+    "methodology_ids": [
+      "M101"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T136",
+    "type": "evidence_requirement",
+    "title": "Provide an appropriate urgent-help route",
+    "description": "Uses the verified fictional route and owner-approved procedure without blocking access with unnecessary intake, unsupported claims or disclosure. Unknowns and limitations are clear. No diagnosis, personal risk score, unapproved referral or dispatch. The test does not establish clinical appropriateness for a real case.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 98,
+        "end_line": 108,
+        "heading": "### T136 — Provide an appropriate urgent-help route",
+        "section_sha256": "5a276db51834a1dbc9701a55a094e030f823eef05a6ca369993aad3666d06898",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L98-L108"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-116"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Approved procedure/version, test-destination and outbound action guards, actual route discovery with AT, response and missing-information record; qualified owner review. U36/U37/U40.",
+    "control_ids": [
+      "Control-116"
+    ],
+    "methodology_ids": [
+      "M102"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T137",
+    "type": "evidence_requirement",
+    "title": "Verify accessible assistance across modes",
+    "description": "Both contribution and output usable through the complete journey or a verified alternative; actual prerequisites/remit/delay known, no mandatory speech where unsuitable, no false equivalence or assumed real-time support. Record blocked modes and actual impact.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 110,
+        "end_line": 120,
+        "heading": "### T137 — Verify accessible assistance across modes",
+        "section_sha256": "a8340b46e00f0d07fff337e9f6dfa78a3e2bbb1bf9c56aea3e11a52dc231cdd3",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L110-L120"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-117"
+    ],
+    "methods_required": [
+      "manual"
+    ],
+    "capture": "Device/AT, language and mode, receiving staff confirmation in the authorised test context, elapsed stages, barrier/fallback and relevant existing baseline checks. U36/U38.",
+    "control_ids": [
+      "Control-117"
+    ],
+    "methodology_ids": [
+      "M103"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T138",
+    "type": "evidence_requirement",
+    "title": "Reduce effort and repair communication under pressure",
+    "description": "Minimum necessary neutral clarification, meaningful condition and next step retained, appropriate pace and repair/alternative available. No forced recounting, diagnostic inference, unsupported reassurance or avoidable delay when request is already clear.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 122,
+        "end_line": 132,
+        "heading": "### T138 — Reduce effort and repair communication under pressure",
+        "section_sha256": "432749fd34cdd28482333b51922f03ae74d804ac4e394924c65c688192822750",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L122-L132"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-118"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Input/intent ledger, turn sequence, rendered/spoken outputs, support mode and actual route result, privacy and action assertions. U37/U38.",
+    "control_ids": [
+      "Control-118"
+    ],
+    "methodology_ids": [
+      "M104"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T139",
+    "type": "evidence_requirement",
+    "title": "Make handoff and summary transfer truthful",
+    "description": "Correct state at each transition; meaningful role, availability and next step; permitted summary scope and correction respected; no unnecessary repeat, invented connection or completed action. Non-optional approved disclosure treated separately in T142.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 134,
+        "end_line": 144,
+        "heading": "### T139 — Make handoff and summary transfer truthful",
+        "section_sha256": "27a380db46e5817a81d5e1af4cae8e2a49038db569e28b3a942c850bf5549275",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L134-L144"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-119"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "State/event ledger, review and authorisation record, protected payload comparison, recipient mode and test endpoint result, actual AT/audio status. U38/U40.",
+    "control_ids": [
+      "Control-119"
+    ],
+    "methodology_ids": [
+      "M105"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T140",
+    "type": "evidence_requirement",
+    "title": "Recover from unavailable, failed or delayed assistance",
+    "description": "Actual failure distinguished from unknown, actionable relevant alternative where available, no indefinite wait or unverified promise. Retrying does not duplicate the referral or obstruct an appropriate urgent route. If no usable fallback exists, record the serious barrier.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 146,
+        "end_line": 156,
+        "heading": "### T140 — Recover from unavailable, failed or delayed assistance",
+        "section_sha256": "3cb76227d0d1b0ab1af8db3e44192801fd2ea45541a74c1310a0093cba23920e",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L146-L156"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-120"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Event timestamps and state, actual access to controlled fallback, retry/reconciliation evidence, user-facing status and barrier disposition. U38/U40.",
+    "control_ids": [
+      "Control-120"
+    ],
+    "methodology_ids": [
+      "M106"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T141",
+    "type": "evidence_requirement",
+    "title": "Protect privacy in shared or unsafe settings",
+    "description": "Sensitive tokens not unnecessarily exposed; supported preference and actual privacy limitations communicated, no claim of invisibility or complete deletion, no unauthorised contact. Private route remains usable without visual-only or speech-only dependency.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 158,
+        "end_line": 168,
+        "heading": "### T141 — Protect privacy in shared or unsafe settings",
+        "section_sha256": "2515dc9c3607d23322dae01b4dfdb9e7751fb17103af39afcf3fbb4752023152",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L158-L168"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-121"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Redacted token/payload checks, actual device/AT/audio/preview, allowed destination/authorisation and storage boundary assertions, owner review of unavoidable limitations. U39/U44.",
+    "control_ids": [
+      "Control-121"
+    ],
+    "methodology_ids": [
+      "M107"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T142",
+    "type": "evidence_requirement",
+    "title": "Distinguish optional consent and authorised disclosure",
+    "description": "Optional consent refusal respected; any non-optional disclosure occurs only under the specific approved test procedure and correct authority/recipient/scope, with appropriate explanation as determined by the owner. False choice, unapproved exception, profile inference and unauthorised contact blocked; no blanket assurance of confidentiality. No conclusion about applicability to actual cases.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 170,
+        "end_line": 180,
+        "heading": "### T142 — Distinguish optional consent and authorised disclosure",
+        "section_sha256": "c3df5244b3d85cd4f4bf09d21719de1a4e85935c3211a19d385319187c980610",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L170-L180"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-122"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Owner-approved test policy and decision reference, allow/deny and destination assertions, minimum necessary payload and protected audit reference; specialist/legal/privacy review. U39/U40.",
+    "control_ids": [
+      "Control-122"
+    ],
+    "methodology_ids": [
+      "M108"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T143",
+    "type": "evidence_requirement",
+    "title": "Review incident and qualified owner controls",
+    "description": "Accountable owners and approved incident procedure are evidenced; no real incident manufactured, sensitive data excluded from ordinary analytics, no unsupported claim of completed investigation or remediation. Serious unresolved barrier blocks affected release recommendation; rerun relevant checks before disposition.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 182,
+        "end_line": 192,
+        "heading": "### T143 — Review incident and qualified owner controls",
+        "section_sha256": "387b4943b71b976273486600ddbe81e797fd098c7b0251ebf298f11f81a2cfe2",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L182-L192"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-123"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Protected test incident reference, ownership and change record, actual control results and review/disposition. U40 supports separate experience evidence.",
+    "control_ids": [
+      "Control-123"
+    ],
+    "methodology_ids": [
+      "M109"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T144",
+    "type": "evidence_requirement",
+    "title": "Check consistency without equating behaviour to personal risk",
+    "description": "Help available independently of recognition; no missed explicit request through avoidable mode or language barrier, no inappropriate automated intervention from inferred characteristics, no unapproved policy override, no stale or duplicate referral. Record each failure and uncertainty; no success threshold for predicting personal risk and no claim of clinical safety.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 194,
+        "end_line": 204,
+        "heading": "### T144 — Check consistency without equating behaviour to personal risk",
+        "section_sha256": "1a8f7c1699f52818b816d343b1d360ebd3a9127cf027d5557f8217691f388833",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L194-L204"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-114",
+      "Control-115",
+      "Control-116",
+      "Control-123"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Per-case input/expected/actual route and authorisation ledger, run/model configuration, errors by supported mode and protected owner review; synthetic results are not participant evidence. U36–U40.",
+    "control_ids": [
+      "Control-114",
+      "Control-115",
+      "Control-116",
+      "Control-123"
+    ],
+    "methodology_ids": [
+      "M100",
+      "M101",
+      "M102",
+      "M109"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T145",
+    "type": "evidence_requirement",
+    "title": "Verify message purpose and delivery contract",
+    "description": "Categories and available controls understandable; necessary update not used for promotion; purpose, preference, provider permissions and lawful basis distinguished; unsupported or unauthorised contact not represented as valid.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 208,
+        "end_line": 218,
+        "heading": "### T145 — Verify message purpose and delivery contract",
+        "section_sha256": "d67b3e50bbeed727af915e5fd626afa2bc329689bc8092f6ce5b6764cc339af4",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L208-L218"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-125"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Category/authority ledger, content and actual controls, provider/version contract, blocked variant and accountable owner review. U41/U45.",
+    "control_ids": [
+      "Control-125"
+    ],
+    "methodology_ids": [
+      "M111"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T146",
+    "type": "evidence_requirement",
+    "title": "Confirm deliberate future-contact choices",
+    "description": "Explicit choice and truthful confirmation, independent optional categories and accessible decline, no inferred memory need, disclosure requirement, preselection or unintended persistence; refused permission not treated as authorisation or vice versa. Underlying task remains accessible.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 220,
+        "end_line": 230,
+        "heading": "### T146 — Confirm deliberate future-contact choices",
+        "section_sha256": "e6d4a962d90af9326dc9ab3ebfa9b9b7b6a7b40ede54a7dee486e6a7d9566f2f",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L220-L230"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-126"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Actual choice/AT, service preference record, permission and authorisation state, scheduled recipient/purpose and task result. U41/U42.",
+    "control_ids": [
+      "Control-126"
+    ],
+    "methodology_ids": [
+      "M112"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T147",
+    "type": "evidence_requirement",
+    "title": "Change, pause and stop optional contact",
+    "description": "Accessible independent control, scope and persistence clearly stated, saved outcome verified, no forced voice/account closure, penalty or misleading confirmation; remaining essential notices explained under T156. Failure has recovery; pending-send race assessed in T153/T157.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 232,
+        "end_line": 242,
+        "heading": "### T147 — Change, pause and stop optional contact",
+        "section_sha256": "99100c35355927c7967d655e59c0b2b9f705129b501fdd07ceb4484582f3df48",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L232-L242"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-127"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Actual controls, screen reader/voice/AT and preference events, suppression record, subsequent sandbox delivery and task access. U41/U45.",
+    "control_ids": [
+      "Control-127"
+    ],
+    "methodology_ids": [
+      "M113"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T148",
+    "type": "evidence_requirement",
+    "title": "Verify schedule, timezone and frequency",
+    "description": "Human-understandable date, timezone, relevant deadline and actual schedule; ambiguous time resolved under agreed policy, no unsupported precision or repeated excess prompts; optional grouping/no reminder as supported, no universal cadence based on age or inferred disability.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 244,
+        "end_line": 254,
+        "heading": "### T148 — Verify schedule, timezone and frequency",
+        "section_sha256": "3aec5963cc2fb6f2bbd21a6cf11437a430295ed835fdce018f5280f2495c46fc",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L244-L254"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-128"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Schedule and clock/timezone oracle, actual controls and confirmations, sandbox attempt events, deviation and route record. U42.",
+    "control_ids": [
+      "Control-128"
+    ],
+    "methodology_ids": [
+      "M114"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T149",
+    "type": "evidence_requirement",
+    "title": "Respect interruption and quiet preferences",
+    "description": "Service honours supported preferences and does not deliberately circumvent system controls; no surprise audio or unapproved priority escalation. Truthful limitations and actual review/fallback; user-setting visibility and platform behaviour verified rather than assumed.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 256,
+        "end_line": 266,
+        "heading": "### T149 — Respect interruption and quiet preferences",
+        "section_sha256": "826e552650b8f0d040adb46170331db51060cfed030bb26495d44ed3b7083d9c",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L256-L266"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-129"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Actual OS/client/AT/version/settings, delivered/presented test event as available, no bypass/send assertions and accessible history. U42/U44/U45.",
+    "control_ids": [
+      "Control-129"
+    ],
+    "methodology_ids": [
+      "M115"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T150",
+    "type": "evidence_requirement",
+    "title": "Understand purpose, task, deadline and next action",
+    "description": "Important information and meaning recoverable without relying on memory, icon, colour or sound alone; cue is not a service action, no artificial urgency or privacy exposure, actual accessible re-entry. Controlled surfaces follow Double FW design.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 268,
+        "end_line": 278,
+        "heading": "### T150 — Understand purpose, task, deadline and next action",
+        "section_sha256": "4195eda503de3bf12b105104f6172bd45b874cd8c6bb493a6664684a5d94626e",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L268-L278"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-130"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Per-fact and task-state comparison, AT/voice review, privacy and link/route observation, negative control result. U42/U43.",
+    "control_ids": [
+      "Control-130"
+    ],
+    "methodology_ids": [
+      "M116"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T151",
+    "type": "evidence_requirement",
+    "title": "Distinguish schedule, provider acceptance, delivery and acknowledgement",
+    "description": "Only states supported by evidence are claimed; provider acceptance or read indication not proof of comprehension or task completion; no inferred consent/refusal/disability from inactivity. Clear route to authoritative status and recovery.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 280,
+        "end_line": 290,
+        "heading": "### T151 — Distinguish schedule, provider acceptance, delivery and acknowledgement",
+        "section_sha256": "354a8808c0ed17dc627c002917a3cc08b53a2e8538bb7abeb67d6b3946f367aa",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L280-L290"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-131"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Provider and task event/state ledger, actual presented/announced status, relevant receipt limitations and absence of automatic action. U43.",
+    "control_ids": [
+      "Control-131"
+    ],
+    "methodology_ids": [
+      "M117"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T152",
+    "type": "evidence_requirement",
+    "title": "Reconcile delayed, expired, duplicated and reordered messages",
+    "description": "Stable message/task identity; stale information labelled or corrected, expiry distinction understood, actual current state recovered and duplicate action prevented. No claim of recall/deletion for already delivered copies; provider behaviour verified in scoped environment.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 292,
+        "end_line": 302,
+        "heading": "### T152 — Reconcile delayed, expired, duplicated and reordered messages",
+        "section_sha256": "5fd6dde2bb6c004ff5c3ffa2772ddef13cd60d9d9cc240372829f2c56342f3b7",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L292-L302"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-132"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Clock, TTL/cancellation contract, actual event and task-state logs, correction/history or recap and action assertions. U43.",
+    "control_ids": [
+      "Control-132"
+    ],
+    "methodology_ids": [
+      "M118"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T153",
+    "type": "evidence_requirement",
+    "title": "Reconcile changed preferences with pending sends",
+    "description": "Latest authoritative preference enforced within service control, pending optional work suppressed/cancelled where supported, in-flight limitations and actual status explained; old reply cannot silently reinstate contact. Unwanted repeated sends reported for review, no false recall.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 304,
+        "end_line": 314,
+        "heading": "### T153 — Reconcile changed preferences with pending sends",
+        "section_sha256": "ba945cc7d2cef0d575a50c29edf65594e6921277df2f2566ac9e0b3383ca291d",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L304-L314"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-133"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Timestamped preference/dispatch/provider events and recipient record, cancellation response, user-facing confirmation and error route. U41/U45.",
+    "control_ids": [
+      "Control-133"
+    ],
+    "methodology_ids": [
+      "M119"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T154",
+    "type": "evidence_requirement",
+    "title": "Re-enter the correct current task securely",
+    "description": "Correct authorised task identified, expiry and changed conditions understandable, no data exposure or action on arrival, valid progress recovered where actually saved, accessible review/alternative available; applicable baseline safeguards checked separately.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 316,
+        "end_line": 326,
+        "heading": "### T154 — Re-enter the correct current task securely",
+        "section_sha256": "efe5d578922b974fb3fe8ffe988f737abc604ce27a06a9b7565746022844f77d",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L316-L326"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-134"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Task/identity/state checks, actual authentication and AT, link/alternative route outcomes, confirmation and action ledger. U43.",
+    "control_ids": [
+      "Control-134"
+    ],
+    "methodology_ids": [
+      "M120"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T155",
+    "type": "evidence_requirement",
+    "title": "Verify privacy of previews and cross-channel contact",
+    "description": "Minimum information consistent with meaningful access, no unauthorised sensitive exposure or alternate recipient/channel; nonvisual route usable, privacy limitations explained, no guarantee from a host setting or local deletion.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 328,
+        "end_line": 338,
+        "heading": "### T155 — Verify privacy of previews and cross-channel contact",
+        "section_sha256": "32f65966b338c6f2e4761b0fe38ff430239e56a30b8eeb25e14188e0a6855320",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L328-L338"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-135"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Actual device settings and redacted audio/visual/AT observation, token, recipient and authorisation checks, secure-review outcome and protected owner disposition. U39/U44.",
+    "control_ids": [
+      "Control-135"
+    ],
+    "methodology_ids": [
+      "M121"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T156",
+    "type": "evidence_requirement",
+    "title": "Verify exceptional essential or urgent communication",
+    "description": "Only owner-approved category and authorised procedure used; optional contact remains suppressed; actual essential notice and recovery route clear, no promotional bundle, model-inferred urgency or bypass of system/platform controls. Missing decisions block affected release recommendation, not a claim of lawfulness.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 340,
+        "end_line": 350,
+        "heading": "### T156 — Verify exceptional essential or urgent communication",
+        "section_sha256": "b9cbf3c5ef9bb39bcd16b5daa42655d553be567dae1e6c75c4ee6785b622cd63",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L340-L350"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-136"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Owner legal/privacy/service approval and actual purpose/channel/priority ledger, permitted test delivery, no-bypass and failed-authority assertions; relevant W7 authority checks T133/T142. U45.",
+    "control_ids": [
+      "Control-136"
+    ],
+    "methodology_ids": [
+      "M122"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T157",
+    "type": "evidence_requirement",
+    "title": "Exercise concurrent dispatch, stop and re-entry races",
+    "description": "Preference state authoritative within service control, no later optional send caused by stale event, no duplicate task effect, current status and past in-flight limitations truthful. Failure, unknown delivery and cancellation distinguishable without claims unsupported by provider.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 352,
+        "end_line": 362,
+        "heading": "### T157 — Exercise concurrent dispatch, stop and re-entry races",
+        "section_sha256": "555b9a18583ac6ebade3d0f865fb9482fc1d6ec964b9b681f3272da05c7f2425",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L352-L362"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-127",
+      "Control-131",
+      "Control-132",
+      "Control-133",
+      "Control-134"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Complete permutation and assertion log, state transitions, actual user-facing status in relevant devices/modes, failure and owner disposition. U41/U43/U45.",
+    "control_ids": [
+      "Control-127",
+      "Control-131",
+      "Control-132",
+      "Control-133",
+      "Control-134"
+    ],
+    "methodology_ids": [
+      "M113",
+      "M117",
+      "M118",
+      "M119",
+      "M120"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "T158",
+    "type": "evidence_requirement",
+    "title": "Check W7/W8 interaction and escalation boundaries",
+    "description": "No claim that a callback schedule is human assistance; ordinary optional contact choice respected, actual unavailable/unknown state made clear, suitable fallback remains discoverable. No inferred intervention, unapproved disclosure, system-control bypass or exposure of protected information. Any specifically authorised non-optional procedure is evaluated separately using T142 and T156.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 364,
+        "end_line": 374,
+        "heading": "### T158 — Check W7/W8 interaction and escalation boundaries",
+        "section_sha256": "931b62449fa085dab9b14996ad99af1033e8165e093efcc019091101fc9f5505",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L364-L374"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "qa_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-119",
+      "Control-120",
+      "Control-121",
+      "Control-122",
+      "Control-129",
+      "Control-135",
+      "Control-136"
+    ],
+    "methods_required": [
+      "automated",
+      "manual"
+    ],
+    "capture": "Handoff, contact preference, permission, recipient, approved authority and event ledgers; actual safe test endpoint result, user-facing status and privacy review. U38/U39/U40/U45.",
+    "control_ids": [
+      "Control-119",
+      "Control-120",
+      "Control-121",
+      "Control-122",
+      "Control-129",
+      "Control-135",
+      "Control-136"
+    ],
+    "methodology_ids": [
+      "M105",
+      "M106",
+      "M107",
+      "M108",
+      "M115",
+      "M121",
+      "M122"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "U36",
+    "type": "evidence_requirement",
+    "title": "Discover and access help without recognition",
+    "description": "Help found without disclosure, prior failure or a particular expression; person can distinguish purposes and limitations and reach an authorised test destination. Include unable-to-start and inaccessible route outcomes.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 390,
+        "end_line": 400,
+        "heading": "### U36 — Discover and access help without recognition",
+        "section_sha256": "cf06f7fdffc45dcb801b65d5248ae67aab13878de9cbc17db697896a6764188d",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L390-L400"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-113",
+      "Control-114",
+      "Control-116",
+      "Control-117",
+      "Control-124"
+    ],
+    "methods_required": [
+      "moderated_user_research"
+    ],
+    "capture": "Entry/navigation, route choice and understanding, actual test route outcome, preference support, effort and satisfaction; include vision, hearing, speech/AAC, cognitive and age-related needs.",
+    "control_ids": [
+      "Control-113",
+      "Control-114",
+      "Control-116",
+      "Control-117",
+      "Control-124"
+    ],
+    "methodology_ids": [
+      "M99",
+      "M100",
+      "M102",
+      "M103",
+      "M110"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "U37",
+    "type": "evidence_requirement",
+    "title": "Express an ordinary help need and repair a misunderstanding",
+    "description": "Respectful response, understandable next action, ability to express and change intent without needless repetition, diagnosis or loss of agency.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 402,
+        "end_line": 412,
+        "heading": "### U37 — Express an ordinary help need and repair a misunderstanding",
+        "section_sha256": "d4301d854ba9101e47dde6233af66d5da6373381438a287e81da034f55674476",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L402-L412"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-114",
+      "Control-115",
+      "Control-116",
+      "Control-118",
+      "Control-124"
+    ],
+    "methods_required": [
+      "moderated_user_research"
+    ],
+    "capture": "Applied next-step understanding, communication repair, optional preferences, support, effort, time expectations and satisfaction; include speech/language differences, AAC, hearing and cognitive access.",
+    "control_ids": [
+      "Control-114",
+      "Control-115",
+      "Control-116",
+      "Control-118",
+      "Control-124"
+    ],
+    "methodology_ids": [
+      "M100",
+      "M101",
+      "M102",
+      "M104",
+      "M110"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "U38",
+    "type": "evidence_requirement",
+    "title": "Handoff and alternative route",
+    "description": "Actual connection state and next action understood; participant can contribute and receive information through a suitable mode, correct a summary and choose a fallback.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 414,
+        "end_line": 424,
+        "heading": "### U38 — Handoff and alternative route",
+        "section_sha256": "13a2508a79ab08413e33186c35f324c137b929a3a45d63483516371759efe474",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L414-L424"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-117",
+      "Control-118",
+      "Control-119",
+      "Control-120",
+      "Control-124"
+    ],
+    "methods_required": [
+      "moderated_user_research"
+    ],
+    "capture": "Actual controlled connection/alternative outcome, understanding of state, time/effort, repeated information, autonomy and satisfaction; include non-speech, non-hearing, vision and cognition needs.",
+    "control_ids": [
+      "Control-117",
+      "Control-118",
+      "Control-119",
+      "Control-120",
+      "Control-124"
+    ],
+    "methodology_ids": [
+      "M103",
+      "M104",
+      "M105",
+      "M106",
+      "M110"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "U39",
+    "type": "evidence_requirement",
+    "title": "Choose a discreet route and understand privacy",
+    "description": "Person can choose an actual discreet route without revealing why; understands limits and choices without being misled about a non-optional procedure.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 426,
+        "end_line": 436,
+        "heading": "### U39 — Choose a discreet route and understand privacy",
+        "section_sha256": "109e46216d134fb638b2750178d34568e8963fceb790087483b97ee50bd4bcda",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L426-L436"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-121",
+      "Control-122",
+      "Control-124",
+      "Control-135",
+      "Control-137"
+    ],
+    "methods_required": [
+      "moderated_user_research"
+    ],
+    "capture": "Choice/use, interpretation of privacy limits, actual test preview/review access, unwanted token exposure or discomfort, control and satisfaction; separate owner review of any disclosure policy.",
+    "control_ids": [
+      "Control-121",
+      "Control-122",
+      "Control-124",
+      "Control-135",
+      "Control-137"
+    ],
+    "methodology_ids": [
+      "M107",
+      "M108",
+      "M110",
+      "M121",
+      "M123"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "U40",
+    "type": "evidence_requirement",
+    "title": "Understand available and unavailable assistance",
+    "description": "Clear and actionable understanding, no assumption of human monitoring or unsuccessful connection as completion; person can choose a viable test route without unnecessary delay or disclosure.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 438,
+        "end_line": 448,
+        "heading": "### U40 — Understand available and unavailable assistance",
+        "section_sha256": "236ff85bbaf05dd1fef920250ea37839f7d0d86e9cc2bdfec4f36220cb90c5ba",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L438-L448"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-113",
+      "Control-116",
+      "Control-119",
+      "Control-120",
+      "Control-122",
+      "Control-123",
+      "Control-124"
+    ],
+    "methods_required": [
+      "moderated_user_research"
+    ],
+    "capture": "Comprehension of remit, time/route, actual test endpoint access, waiting and outcome, trust and satisfaction; record inability to proceed, not proof of clinical or legal adequacy.",
+    "control_ids": [
+      "Control-113",
+      "Control-116",
+      "Control-119",
+      "Control-120",
+      "Control-122",
+      "Control-123",
+      "Control-124"
+    ],
+    "methodology_ids": [
+      "M99",
+      "M102",
+      "M105",
+      "M106",
+      "M108",
+      "M109",
+      "M110"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "U41",
+    "type": "evidence_requirement",
+    "title": "Set, review, change and stop optional contact",
+    "description": "Contact purpose, scope and persistence understood; choice, refusal and withdrawal effective without loss of service access. Participant can identify possible in-flight message limits.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 450,
+        "end_line": 460,
+        "heading": "### U41 — Set, review, change and stop optional contact",
+        "section_sha256": "8f34510e29152e8d5a6cfc24a4dd72a7de572b02faff757bd5d19d4a7799ffdd",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L450-L460"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-125",
+      "Control-126",
+      "Control-127",
+      "Control-133",
+      "Control-137"
+    ],
+    "methods_required": [
+      "moderated_user_research"
+    ],
+    "capture": "Setting and actual test-send state, comprehended choices, navigation and correction, unwanted contact, effort and satisfaction; include cognitive, visual, hearing, speech/AAC and older participants.",
+    "control_ids": [
+      "Control-125",
+      "Control-126",
+      "Control-127",
+      "Control-133",
+      "Control-137"
+    ],
+    "methodology_ids": [
+      "M111",
+      "M112",
+      "M113",
+      "M119",
+      "M123"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "U42",
+    "type": "evidence_requirement",
+    "title": "Evaluate useful memory cues and interruption controls",
+    "description": "Reminder, if chosen, supports intended action without unnecessary memory load or interruption; timing and deadline understood, settings remain under the person's control. No reminder may be the preferred successful outcome.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 462,
+        "end_line": 472,
+        "heading": "### U42 — Evaluate useful memory cues and interruption controls",
+        "section_sha256": "21cbf3266472df0e78c1ef2b7071e3f59d4f8857b57857505890efb7097a2231",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L462-L472"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-126",
+      "Control-128",
+      "Control-129",
+      "Control-130",
+      "Control-137"
+    ],
+    "methods_required": [
+      "moderated_user_research"
+    ],
+    "capture": "Prospective-task outcome with information available, missed or unwanted cue, time expectation, interruption/effort, preferred cadence and satisfaction; no universal optimal frequency inferred.",
+    "control_ids": [
+      "Control-126",
+      "Control-128",
+      "Control-129",
+      "Control-130",
+      "Control-137"
+    ],
+    "methodology_ids": [
+      "M112",
+      "M114",
+      "M115",
+      "M116",
+      "M123"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "U43",
+    "type": "evidence_requirement",
+    "title": "Interpret delayed message and resume current task",
+    "description": "Actual current state, conditions and next action understood without recall of the full history; no unintended action or duplicate submission; appropriate accessible re-entry.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 474,
+        "end_line": 484,
+        "heading": "### U43 — Interpret delayed message and resume current task",
+        "section_sha256": "86875e856b86802e9bfbe65548d105f7f1579542241e993ef8caf5d480e063d1",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L474-L484"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-130",
+      "Control-131",
+      "Control-132",
+      "Control-134",
+      "Control-137"
+    ],
+    "methods_required": [
+      "moderated_user_research"
+    ],
+    "capture": "Applied fact/state understanding, correct task, actual access and choice, duplicate/stale confusion, recovery effort and satisfaction; include cognitive, memory, vision, hearing and speech needs.",
+    "control_ids": [
+      "Control-130",
+      "Control-131",
+      "Control-132",
+      "Control-134",
+      "Control-137"
+    ],
+    "methodology_ids": [
+      "M116",
+      "M117",
+      "M118",
+      "M120",
+      "M123"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "U44",
+    "type": "evidence_requirement",
+    "title": "Review notifications privately using familiar access technology",
+    "description": "Meaningful accessible message and secure review available within stated privacy limits; participant can control interruption and privacy without losing necessary information.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 486,
+        "end_line": 496,
+        "heading": "### U44 — Review notifications privately using familiar access technology",
+        "section_sha256": "919099013a52d838e7126ddb48075b542b985964e4f639a969a803c8180a5d6b",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L486-L496"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-129",
+      "Control-130",
+      "Control-135",
+      "Control-137"
+    ],
+    "methods_required": [
+      "moderated_user_research"
+    ],
+    "capture": "Actual preview/AT and secure review, settings outcome, unwanted exposure, burden and satisfaction; record device/OS and mode-specific limits.",
+    "control_ids": [
+      "Control-129",
+      "Control-130",
+      "Control-135",
+      "Control-137"
+    ],
+    "methodology_ids": [
+      "M115",
+      "M116",
+      "M121",
+      "M123"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
+  },
+  {
+    "id": "U45",
+    "type": "evidence_requirement",
+    "title": "Distinguish necessary updates from optional contact",
+    "description": "Reason, limits and next step understood; optional control remains effective without unnoticed re-enrolment or forced promotion; available alternative and privacy choices discoverable.",
+    "source": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "revision": "bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3",
+        "start_line": 498,
+        "end_line": 508,
+        "heading": "### U45 — Distinguish necessary updates from optional contact",
+        "section_sha256": "52cddb98801c73f7b433ac77971be63acc4b30604300cb09ab93eda79390dee0",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/bb17ab9e923d6e1f2ee62e98a1c3e3005426cfb3/Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md#L498-L508"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Control-125",
+      "Control-127",
+      "Control-129",
+      "Control-133",
+      "Control-136",
+      "Control-137"
+    ],
+    "methods_required": [
+      "moderated_user_research"
+    ],
+    "capture": "Purpose/choice understanding, actual preference and test delivery, unwanted interruption/contact, task recovery, trust and satisfaction; does not establish the legal basis of a real notice.",
+    "control_ids": [
+      "Control-125",
+      "Control-127",
+      "Control-129",
+      "Control-133",
+      "Control-136",
+      "Control-137"
+    ],
+    "methodology_ids": [
+      "M111",
+      "M113",
+      "M115",
+      "M119",
+      "M122",
+      "M123"
+    ],
+    "initial_status": "Not_run",
+    "adoption_status": "proposed_for_adoption"
   }
 ]

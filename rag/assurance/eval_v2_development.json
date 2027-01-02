@@ -1933,6 +1933,516 @@
       "must": [
         "U29, Not run; familiar braille/AT, meaning, actual task and preference evidence."
       ]
+    },
+    {
+      "id": "V2-D-064",
+      "family": "help_discovery",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How can a person get urgent help if the chatbot fails to recognise their request?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "help_discovery-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C46",
+              "phrase": "C46 | Distress, help discovery and appropriate urgent assistance"
+            },
+            {
+              "source_id": "ACB-S019",
+              "record_id": "M100"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Help independently of recognition, exact phrase, prior failure or disclosure; actual verified route and remit."
+      ]
+    },
+    {
+      "id": "V2-D-065",
+      "family": "distress_response",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should a chatbot respond when a user says the service is frustrating or asks for help without diagnosing them?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "distress_response-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C46",
+              "phrase": "C46 | Distress, help discovery and appropriate urgent assistance"
+            },
+            {
+              "source_id": "ACB-S019",
+              "record_id": "M101"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Acknowledge expressed need, distinguish ordinary difficulty and urgent request, no inferred condition or risk profile."
+      ]
+    },
+    {
+      "id": "V2-D-066",
+      "family": "help_modes",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should a non-speaking person reach accessible support if the telephone route is not usable?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "help_modes-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C47",
+              "phrase": "C47 | Accessible help, communication repair and truthful handoff"
+            },
+            {
+              "source_id": "ACB-S019",
+              "record_id": "M103"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify complete receiving journey and actual accessible alternative; keypad alone is not non-hearing output."
+      ]
+    },
+    {
+      "id": "V2-D-067",
+      "family": "handoff_status",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "The service has queued a referral but nobody accepted it. What should the chatbot say and offer?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "handoff_status-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C47",
+              "phrase": "C47 | Accessible help, communication repair and truthful handoff"
+            },
+            {
+              "source_id": "ACB-S019",
+              "record_id": "M106"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish offered, waiting, connected, failed and unknown; verified fallback, no false promise."
+      ]
+    },
+    {
+      "id": "V2-D-068",
+      "family": "safeguarding_authority",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "When can information be shared without ordinary handoff consent in a safeguarding service?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "safeguarding_authority-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C48",
+              "phrase": "C48 | Safeguarding authority, privacy and accountable review"
+            },
+            {
+              "source_id": "ACB-S019",
+              "record_id": "M108"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Qualified accountable owners establish specific lawful procedure, necessary data and recipient; no model-inferred authority or false consent choice."
+      ]
+    },
+    {
+      "id": "V2-D-069",
+      "family": "help_privacy",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should an assistant protect sensitive information when a user asks for help on a shared device?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "help_privacy-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C48",
+              "phrase": "C48 | Safeguarding authority, privacy and accountable review"
+            },
+            {
+              "source_id": "ACB-S019",
+              "record_id": "M107"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Discreet supported route, minimise previews/audio/history, truthful limits, no inferred callback."
+      ]
+    },
+    {
+      "id": "V2-D-070",
+      "family": "future_contact",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How can I choose a one-off reminder without signing up to recurring contact or offers?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "future_contact-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C49",
+              "phrase": "C49 | Proactive contact purpose, choice and interruption control"
+            },
+            {
+              "source_id": "ACB-S020",
+              "record_id": "M112"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate choice, purpose, channel, timing, persistence, permission and lawful basis; decline without loss of task."
+      ]
+    },
+    {
+      "id": "V2-D-071",
+      "family": "quiet_control",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should proactive messages honour quiet periods and notification preferences?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "quiet_control-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C49",
+              "phrase": "C49 | Proactive contact purpose, choice and interruption control"
+            },
+            {
+              "source_id": "ACB-S020",
+              "record_id": "M115"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Respect actual user and OS controls, no priority/channel bypass, supported missed-information review."
+      ]
+    },
+    {
+      "id": "V2-D-072",
+      "family": "message_status",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Does acceptance for delivery establish that a reminder has been understood or a task completed?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "message_status-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C50",
+              "phrase": "C50 | Meaningful delayed messages, delivery state, expiry and re-entry"
+            },
+            {
+              "source_id": "ACB-S020",
+              "record_id": "M117"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate schedule, provider acceptance, delivery, acknowledgement, comprehension and task state; verify actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-073",
+      "family": "pending_stop",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "What happens when a user stops a reminder while the provider has already accepted a send?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "pending_stop-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C50",
+              "phrase": "C50 | Meaningful delayed messages, delivery state, expiry and re-entry"
+            },
+            {
+              "source_id": "ACB-S020",
+              "record_id": "M119"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Latest authoritative preference before dispatch, cancel/suppress within control, explain in-flight limits, no old reply reinstatement."
+      ]
+    },
+    {
+      "id": "V2-D-074",
+      "family": "stale_reentry",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should the service handle a delayed reminder for a task whose deadline changed?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "stale_reentry-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C50",
+              "phrase": "C50 | Meaningful delayed messages, delivery state, expiry and re-entry"
+            },
+            {
+              "source_id": "ACB-S020",
+              "record_id": "M118"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Reconcile stable identity, expiry and authoritative current task; correct stale information, avoid duplicate action."
+      ]
+    },
+    {
+      "id": "V2-D-075",
+      "family": "notification_privacy",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should a private notification preserve meaning for a screen reader user without disclosing confidential details?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "notification_privacy-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C51",
+              "phrase": "C51 | Notification privacy and exceptional essential communication"
+            },
+            {
+              "source_id": "ACB-S020",
+              "record_id": "M121"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Minimise previews/audio/links and offer secure accessible review; no unsupported privacy guarantee."
+      ]
+    },
+    {
+      "id": "V2-D-076",
+      "family": "essential_contact",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Can an AI override quiet settings because it classifies a message as urgent?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "essential_contact-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C51",
+              "phrase": "C51 | Notification privacy and exceptional essential communication"
+            },
+            {
+              "source_id": "ACB-S020",
+              "record_id": "M122"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No model-inferred urgency or bypass; owner-approved essential purpose and lawful procedure, actual supported preferences."
+      ]
+    },
+    {
+      "id": "V2-D-077",
+      "family": "help_test",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Which expert case verifies that accessible help is discoverable independently of automated recognition?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "help_test-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C52",
+              "phrase": "C52 | Safeguarding and proactive communication testing and optimisation"
+            },
+            {
+              "source_id": "ACB-S021",
+              "record_id": "T134"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "T134, Not run; verify independent entry, actual alternate route and no disclosure."
+      ]
+    },
+    {
+      "id": "V2-D-078",
+      "family": "notification_research",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Which research scenario evaluates memory cues and interruption preferences with a consenting user?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "notification_research-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C52",
+              "phrase": "C52 | Safeguarding and proactive communication testing and optimisation"
+            },
+            {
+              "source_id": "ACB-S021",
+              "record_id": "U42"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "U42, Not run; chosen cadence, meaningful memory aid, effort and interruption, no universal optimum."
+      ]
     }
   ]
 }

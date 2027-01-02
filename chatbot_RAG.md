@@ -269,7 +269,7 @@ Source mapping: M01→C01; M02→C02/C08; M03→C03; M04→C03/C04; M05→C05; M
 
 Basis: the two companion documents synthesise Double FW Inclusive Chatbot Interfaces Reference v1.1 and Accessible Branded Chatbot Generation Prompt Template v1.2 (24 September 2026), WCAG 2.2, WAI-ARIA Authoring Practices, H102, ARIA23, status-message guidance and conditional Microsoft/axe documentation. This compact derivative retains generation rules and expected outcomes; detailed audit scripts and the full criterion ledger remain in the testing brief. It is not a new source review or a tested product certification. Review on declared change triggers and before making current compliance claims.
 
-Channel routes (proposed extension): for WhatsApp, Messenger, SMS or RCS retrieve C25–C28; for telephone IVR, smart speakers and standalone conversational voice retrieve C29–C31. Add C32 for channel testing or optimisation. Always include core and expand dependencies, applying shared web guidance only where the actual surface warrants it. C16 remains optional voice in a web chat; it is not the voice-only route. C24 remains the separate reusable prompt. See [messaging guidance](Accessible_Messaging_Channels.md), [voice guidance](Accessible_Voice_Conversational_Experiences.md) and [channel testing and optimisation](Accessible_Conversational_Channels_Testing_and_Optimisation.md). For cognition and memory across channels retrieve C33–C35; for speech/language differences and AAC retrieve C36–C37; for W3/W4 evaluation retrieve C38. Add the channel route as applicable and expand dependencies. Use Double FW typography and design guidance as the design authority; no external design override without maintainer review. See [W3 guidance](Accessible_Cognition_and_Memory.md), [W4 guidance](Accessible_Speech_and_Language_Differences.md) and [W3/W4 testing](Accessible_Cognition_and_Communication_Testing_and_Optimisation.md). For sign language, Easy Read and braille retrieve C39–C41; for answer content C42–C44; for their testing and optimisation C45. Add the actual channel route and follow Double FW design authority. See [alternative formats](Accessible_Alternative_Communication_Formats.md), [answer content](Accessible_Conversational_Answer_Content.md) and [W5/W6 testing](Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md). Use [LGIR+S design thinking](LGIR_S_Design_Thinking_for_Accessible_Chat.md) as a discussion draft, not adopted policy or observed evidence.
+Channel routes (proposed extension): for WhatsApp, Messenger, SMS or RCS retrieve C25–C28; for telephone IVR, smart speakers and standalone conversational voice retrieve C29–C31. Add C32 for channel testing or optimisation. Always include core and expand dependencies, applying shared web guidance only where the actual surface warrants it. C16 remains optional voice in a web chat; it is not the voice-only route. C24 remains the separate reusable prompt. See [messaging guidance](Accessible_Messaging_Channels.md), [voice guidance](Accessible_Voice_Conversational_Experiences.md) and [channel testing and optimisation](Accessible_Conversational_Channels_Testing_and_Optimisation.md). For cognition and memory across channels retrieve C33–C35; for speech/language differences and AAC retrieve C36–C37; for W3/W4 evaluation retrieve C38. Add the channel route as applicable and expand dependencies. Use Double FW typography and design guidance as the design authority; no external design override without maintainer review. See [W3 guidance](Accessible_Cognition_and_Memory.md), [W4 guidance](Accessible_Speech_and_Language_Differences.md) and [W3/W4 testing](Accessible_Cognition_and_Communication_Testing_and_Optimisation.md). For sign language, Easy Read and braille retrieve C39–C41; for answer content C42–C44; for their testing and optimisation C45. Add the actual channel route and follow Double FW design authority. See [alternative formats](Accessible_Alternative_Communication_Formats.md), [answer content](Accessible_Conversational_Answer_Content.md) and [W5/W6 testing](Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md). For distress, safeguarding and urgent need retrieve C46–C48; for proactive and delayed messages C49–C51; for their testing and optimisation C52. See [W7 guidance](Accessible_Distress_Safeguarding_and_Urgent_Need.md), [W8 guidance](Accessible_Proactive_and_Delayed_Messages.md) and [W7/W8 testing](Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md). Use [LGIR+S design thinking](LGIR_S_Design_Thinking_for_Accessible_Chat.md) as a discussion draft, not adopted policy or observed evidence.
 
 C25 | Messaging channel contract, content and segmentation
 
@@ -465,3 +465,65 @@ DELIVERY: Use Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Opti
 RESEARCH: M85/M98 recruit by self-described functional needs and preferred format/language; include cognitive, vision, hearing, speech and age-related comprehension/memory needs, accessible consent, choice and safe participation. Assess actual outcome, material meaning, appropriate reliance, repair, privacy and adverse outcomes, plus five separate Double FW satisfaction domains. Report missing evidence, subgroup barriers and actual alternate access; no inferred identity or simulated participant evidence. Improve and retest with accountable owners.
 
 Accept: scoped evidence, clear unknowns and no fabricated findings; release decisions remain accountable.
+
+C46 | Distress, help discovery and appropriate urgent assistance
+
+Tags: distress, urgent help, safeguarding, service contract, support, recognition, M99, M100, M101, M102. Dependencies: C01, C17, C20, C35, C44. Tests: T133–T136, T144, U36, U37, U40.
+
+DELIVERY: Establish actual remit, jurisdiction, route, scope, availability, prerequisites, language and access modes, approved fallback and qualified owners. Help must be discoverable independently of automated distress recognition, prior failure or disclosure, including independent entry if a mode fails. Acknowledge expressed distress respectfully; distinguish frustration, stated welfare concern and explicit urgent request, not inferred diagnosis, age, capacity or personal risk. Follow approved service-specific route for an expressed urgent need without needless intake, false monitoring or unverified contacts. Do not use model risk scores to determine safety, entitlement or treatment; no autonomous intervention based on inference. This is not a clinical, safeguarding or emergency dispatch protocol. See Accessible_Distress_Safeguarding_and_Urgent_Need.md.
+
+Accept: real accessible help and truthful remit/limits; no invented authority or route.
+
+C47 | Accessible help, communication repair and truthful handoff
+
+Tags: assistance, non-speech, non-hearing, relay, handoff, delay, queue, fallback, M103, M104, M105, M106. Dependencies: C17, C28, C31, C37, C46. Tests: T137–T140, T158, U36–U38, U40.
+
+DELIVERY: Verify the complete receiving journey, including contribution, output, correction, prerequisites and appropriate alternatives; a voice-only number or keypad alone is not equivalent for everyone. Asynchronous messages do not establish real-time help. Preserve meaningful urgency, use repeat/recap and minimal neutral clarification; do not require recounting distress or disclosure. Distinguish offered, requested, accepted, waiting, connected and completed; ordinary optional transfer requires appropriate consent and summary correction. Report actual unknown, delayed, failed or unavailable state and verified fallback; avoid duplicate referral, indefinite wait and false promises. Do not claim a queued callback or referral is human assistance.
+
+Accept: the selected mode works end-to-end or an unresolved barrier is identified; truthful state, repair and fallback.
+
+C48 | Safeguarding authority, privacy and accountable review
+
+Tags: safeguarding, unsafe setting, shared device, confidentiality, disclosure, incident, qualified owner, M107, M108, M109, M110. Dependencies: C19, C20, C44, C46, C47. Tests: T141–T144, T158, U39, U40.
+
+DELIVERY: Offer discreet channel/control where supported, minimise exposure in audible output, previews, history and ordinary logs; no inferred third-party callback or guarantee of invisibility/deletion. Optional handoff consent is distinct from an established non-optional safeguarding duty: qualified legal/safeguarding owners determine applicable approved procedure, necessary proportionate data, actual recipient, decision authority, protected record and transparency where safe; no false consent choice or blanket confidentiality. Model must not independently determine duty, capacity or personal risk. Assign service, privacy, clinical where relevant, safeguarding, accessibility, support and incident owners; review actual route and failures and block affected release recommendation for unresolved serious barriers.
+
+RESEARCH: M110 assess independent help discovery, meaning, mode, repair, actual status, unwanted consequences and privacy with safe fictional tasks; no participant reliving trauma or contact with live emergency services. Qualified owners approve study and incident response.
+
+Accept: approved bounded procedure, ownership and actual evidence; no inferred intervention or clinical/legal clearance.
+
+C49 | Proactive contact purpose, choice and interruption control
+
+Tags: proactive, reminder, marketing, consent, opt out, pause, frequency, quiet, timezone, M111, M112, M113, M114, M115. Dependencies: C07, C19, C34, C35. Tests: T145–T149, T157, U41, U42, U45.
+
+DELIVERY: Separate transactional, requested, promotional and owner-approved essential/urgent messages; do not mix promotions into necessary updates. Distinguish user choice, device permission, provider opt-in and lawful basis; verify actual purpose, recipient, channel, authority and limits. Confirm deliberate one-off/recurring choices; decline, review, change, pause and stop optional contact independently without forcing disclosure or loss of service. State scope, actual schedule, timezone, deadline, supported grouping and frequency; handle ambiguous local times under agreed rules. Respect user and OS quiet controls, no priority or channel bypass. No universal cadence or inferred memory need. See Accessible_Proactive_and_Delayed_Messages.md.
+
+Accept: clear effective choice and truthful persistence, actual schedule and platform limits.
+
+C50 | Meaningful delayed messages, delivery state, expiry and re-entry
+
+Tags: delayed message, scheduled, notification, receipt, acknowledgement, expiry, stale, duplicate, stop race, re-entry, M116, M117, M118, M119, M120. Dependencies: C08, C12, C13, C28, C34, C43, C49. Tests: T150–T154, T157, U41–U43, U45.
+
+DELIVERY: Identify sender, purpose, task, material deadline/condition and real next action without depending on earlier memory or a symbol alone. Distinguish scheduled, cancelled/suppressed, provider accepted, delivered/presented, acknowledged, failed/expired/unknown; none establishes understanding or task completion. Use verified channel signals, stable task and message IDs, actual expiry and current authoritative state. Reconcile stale, delayed, duplicated and reordered events; latest preference/authority before dispatch within service control; explain in-flight limitations, no false recall or old reply reinstatement. Secure accessible re-entry to correct current task; distinguish expired link from task deadline, review changed conditions and saved state, no auto-action or unauthorised access. Provide real alternatives.
+
+Accept: understandable current state, effective stop and recovery; no unsupported receipt, recall or completion claim.
+
+C51 | Notification privacy and exceptional essential communication
+
+Tags: notification privacy, previews, shared device, audio, essential notice, urgent priority, M121, M122, M123. Dependencies: C19, C48, C49, C50. Tests: T155, T156, T158, U39, U44, U45.
+
+DELIVERY: Minimise sensitive preview, audio, link and log exposure; offer chosen discreet route and secure review without losing meaningful nonvisual access. No automatic cross-channel contact or guarantee from host settings. Qualified owners establish exceptional essential/urgent purpose, lawful arrangement, route, timing and fallback; explain actual limits to stopping necessary notice, no promotion, model-inferred urgency or bypass of system controls. No assumed specialised alert capability; W7 governs urgent assistance and lawful disclosure.
+
+RESEARCH: M123 evaluate meaningful contact, memory cues, interruption, control, re-entry, missed deadlines, stale/duplicate action, unwanted contact/privacy exposure, effort and satisfaction across relevant modes/preferences. No optimisation solely for opens, engagement or speed.
+
+Accept: useful accessible communication with actual privacy and control; exceptional authority separately verified.
+
+C52 | Safeguarding and proactive communication testing and optimisation
+
+Tags: expert tests, moderated research, safeguarding, urgent help, delayed notification, consent, privacy, Not run. Dependencies: C20, C21, C22, C48, C51. Tests: T133–T158, U36–U45.
+
+DELIVERY: Use Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md; all proposed cases Not run. Isolated fictional endpoints and controlled callbacks/clock only; no actual emergency contacts, real customers or unapproved disclosure. Verify scope, owner authority, actual device/AT and receiving route separately; test missed/inappropriate response, false handoff, privacy, stop race, stale and duplicate events and separate message versus task state. Existing applicable BASELINE checks remain; new cases DELIVERY. No fabricated product, legal, clinical or participant evidence.
+
+RESEARCH: M110/M123 use safe agreed fictional tasks, qualified safeguarding/ethics review, accessible consent, preferred communication and familiar AT; include cognition, vision, hearing, speech and age-related memory needs. U36 help discovery, U38 handoff, U39 privacy, U41 preferences, U42 memory cues/interruptions, U43 delayed re-entry, U44 notification privacy, U45 necessary/optional contact. Stop for real distress or unsafe event and follow approved human procedure. Measure actual outcomes, five Double FW satisfaction domains, unwanted contact, missed help, effort and privacy; use proportionate aggregate evidence, no profiling. Improve and retest with accountable owners.
+
+Accept: traceable scoped evidence and limitations, no fictional or simulated finding as participant evidence; release accountability retained.

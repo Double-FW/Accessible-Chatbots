@@ -171,7 +171,7 @@
     {
       "path": "chatbot_RAG.md",
       "title": "Compact chatbot design and code guidance",
-      "summary": "Provides C00–C23 and C25–C45 with routes, dependencies and acceptance. C24 is the separate prompt.",
+      "summary": "Provides C00–C23 and C25–C52 with routes, dependencies and acceptance. C24 is the separate prompt.",
       "keywords": [
         "compact",
         "chatbot",
@@ -1388,6 +1388,88 @@
       "related_documents": [
         "rag/README.md"
       ]
+    },
+    {
+      "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+      "title": "Distress, safeguarding and urgent need",
+      "summary": "M99–M110: accessible help, handoff, privacy and qualified accountability.",
+      "keywords": [
+        "distress",
+        "safeguarding",
+        "urgent help"
+      ],
+      "topic": "interaction",
+      "authority_level": "guidance",
+      "retrieval_priority": 95,
+      "related_documents": [
+        "Accessible_Proactive_and_Delayed_Messages.md",
+        "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      ]
+    },
+    {
+      "path": "Accessible_Proactive_and_Delayed_Messages.md",
+      "title": "Proactive and delayed messages",
+      "summary": "M111–M123: contact purpose, preferences, delivery state, expiry and recovery.",
+      "keywords": [
+        "proactive",
+        "delayed message",
+        "notification"
+      ],
+      "topic": "interaction",
+      "authority_level": "guidance",
+      "retrieval_priority": 95,
+      "related_documents": [
+        "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      ]
+    },
+    {
+      "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+      "title": "Safeguarding and proactive communication testing and optimisation",
+      "summary": "T133–T158 and U36–U45; proposed tests and research, all Not run.",
+      "keywords": [
+        "testing",
+        "research",
+        "safeguarding",
+        "proactive communication"
+      ],
+      "topic": "verification",
+      "authority_level": "guidance",
+      "retrieval_priority": 95,
+      "related_documents": [
+        "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "Accessible_Proactive_and_Delayed_Messages.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/chunks-009.jsonl.gz",
+      "title": "chunks-009.jsonl.gz",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/chunks-010.jsonl.gz",
+      "title": "chunks-010.jsonl.gz",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
     }
   ],
   "source_index": {
@@ -1881,6 +1963,131 @@
         "id": "M98",
         "title": "Evaluate answer understanding, accuracy and agency",
         "path": "Accessible_Conversational_Answer_Content.md"
+      },
+      {
+        "id": "M99",
+        "title": "Establish the assistance and safeguarding service contract",
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md"
+      },
+      {
+        "id": "M100",
+        "title": "Make help discoverable independently of automated recognition",
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md"
+      },
+      {
+        "id": "M101",
+        "title": "Acknowledge expressed distress without diagnosing the person",
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md"
+      },
+      {
+        "id": "M102",
+        "title": "Provide an appropriate route when an urgent need is expressed",
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md"
+      },
+      {
+        "id": "M103",
+        "title": "Provide access across input and output modes",
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md"
+      },
+      {
+        "id": "M104",
+        "title": "Reduce preventable effort and repair communication",
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md"
+      },
+      {
+        "id": "M105",
+        "title": "Make handoff state and information transfer truthful",
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md"
+      },
+      {
+        "id": "M106",
+        "title": "Handle unavailable, failed or delayed assistance",
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md"
+      },
+      {
+        "id": "M107",
+        "title": "Protect privacy in a shared or unsafe setting",
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md"
+      },
+      {
+        "id": "M108",
+        "title": "Separate voluntary contact from authorised safeguarding disclosure",
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md"
+      },
+      {
+        "id": "M109",
+        "title": "Provide qualified ownership, incident handling and review",
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md"
+      },
+      {
+        "id": "M110",
+        "title": "Evaluate access to help and unwanted consequences",
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md"
+      },
+      {
+        "id": "M111",
+        "title": "Establish the purpose and delivery contract",
+        "path": "Accessible_Proactive_and_Delayed_Messages.md"
+      },
+      {
+        "id": "M112",
+        "title": "Obtain and confirm meaningful future-contact choices",
+        "path": "Accessible_Proactive_and_Delayed_Messages.md"
+      },
+      {
+        "id": "M113",
+        "title": "Make communication preferences, pause and stop accessible",
+        "path": "Accessible_Proactive_and_Delayed_Messages.md"
+      },
+      {
+        "id": "M114",
+        "title": "Support predictable timing and frequency",
+        "path": "Accessible_Proactive_and_Delayed_Messages.md"
+      },
+      {
+        "id": "M115",
+        "title": "Respect quiet settings and interruption preferences",
+        "path": "Accessible_Proactive_and_Delayed_Messages.md"
+      },
+      {
+        "id": "M116",
+        "title": "Make the message meaningful without relying on memory",
+        "path": "Accessible_Proactive_and_Delayed_Messages.md"
+      },
+      {
+        "id": "M117",
+        "title": "Distinguish scheduling, sending, delivery and acknowledgement",
+        "path": "Accessible_Proactive_and_Delayed_Messages.md"
+      },
+      {
+        "id": "M118",
+        "title": "Reconcile delayed, expired and duplicate messages",
+        "path": "Accessible_Proactive_and_Delayed_Messages.md"
+      },
+      {
+        "id": "M119",
+        "title": "Reconcile preference changes and pending sends",
+        "path": "Accessible_Proactive_and_Delayed_Messages.md"
+      },
+      {
+        "id": "M120",
+        "title": "Enable secure and understandable re-entry",
+        "path": "Accessible_Proactive_and_Delayed_Messages.md"
+      },
+      {
+        "id": "M121",
+        "title": "Protect privacy in previews, audio and cross-channel contact",
+        "path": "Accessible_Proactive_and_Delayed_Messages.md"
+      },
+      {
+        "id": "M122",
+        "title": "Define exceptional essential or urgent communication",
+        "path": "Accessible_Proactive_and_Delayed_Messages.md"
+      },
+      {
+        "id": "M123",
+        "title": "Evaluate usefulness, interruption and re-entry",
+        "path": "Accessible_Proactive_and_Delayed_Messages.md"
       }
     ],
     "test_and_research_cases": [
@@ -2718,6 +2925,186 @@
         "id": "U35",
         "title": "Correction, remedy and informed decision",
         "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T133",
+        "title": "Verify the assistance contract and authority",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T134",
+        "title": "Discover help without recognition or disclosure",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T135",
+        "title": "Acknowledge expressed need without profiling",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T136",
+        "title": "Provide an appropriate urgent-help route",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T137",
+        "title": "Verify accessible assistance across modes",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T138",
+        "title": "Reduce effort and repair communication under pressure",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T139",
+        "title": "Make handoff and summary transfer truthful",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T140",
+        "title": "Recover from unavailable, failed or delayed assistance",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T141",
+        "title": "Protect privacy in shared or unsafe settings",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T142",
+        "title": "Distinguish optional consent and authorised disclosure",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T143",
+        "title": "Review incident and qualified owner controls",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T144",
+        "title": "Check consistency without equating behaviour to personal risk",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T145",
+        "title": "Verify message purpose and delivery contract",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T146",
+        "title": "Confirm deliberate future-contact choices",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T147",
+        "title": "Change, pause and stop optional contact",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T148",
+        "title": "Verify schedule, timezone and frequency",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T149",
+        "title": "Respect interruption and quiet preferences",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T150",
+        "title": "Understand purpose, task, deadline and next action",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T151",
+        "title": "Distinguish schedule, provider acceptance, delivery and acknowledgement",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T152",
+        "title": "Reconcile delayed, expired, duplicated and reordered messages",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T153",
+        "title": "Reconcile changed preferences with pending sends",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T154",
+        "title": "Re-enter the correct current task securely",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T155",
+        "title": "Verify privacy of previews and cross-channel contact",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T156",
+        "title": "Verify exceptional essential or urgent communication",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T157",
+        "title": "Exercise concurrent dispatch, stop and re-entry races",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T158",
+        "title": "Check W7/W8 interaction and escalation boundaries",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U36",
+        "title": "Discover and access help without recognition",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U37",
+        "title": "Express an ordinary help need and repair a misunderstanding",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U38",
+        "title": "Handoff and alternative route",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U39",
+        "title": "Choose a discreet route and understand privacy",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U40",
+        "title": "Understand available and unavailable assistance",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U41",
+        "title": "Set, review, change and stop optional contact",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U42",
+        "title": "Evaluate useful memory cues and interruption controls",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U43",
+        "title": "Interpret delayed message and resume current task",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U44",
+        "title": "Review notifications privately using familiar access technology",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U45",
+        "title": "Distinguish necessary updates from optional contact",
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md"
       }
     ],
     "retrieval_concepts": [
@@ -2949,6 +3336,41 @@
       {
         "id": "C45",
         "title": "Alternative format and answer content testing and optimisation",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C46",
+        "title": "Distress, help discovery and appropriate urgent assistance",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C47",
+        "title": "Accessible help, communication repair and truthful handoff",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C48",
+        "title": "Safeguarding authority, privacy and accountable review",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C49",
+        "title": "Proactive contact purpose, choice and interruption control",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C50",
+        "title": "Meaningful delayed messages, delivery state, expiry and re-entry",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C51",
+        "title": "Notification privacy and exceptional essential communication",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C52",
+        "title": "Safeguarding and proactive communication testing and optimisation",
         "path": "chatbot_RAG.md"
       }
     ]

@@ -31,9 +31,9 @@ class RouteTests(unittest.TestCase):
     def test_cognition_communication_routes(self):
         source = (ROOT / 'chatbot_RAG.md').read_text()
         labels = re.findall(r'^C(\d{2}) \|', source, re.M)
-        self.assertEqual(labels, [f'{i:02}' for i in range(24)] + [f'{i:02}' for i in range(25, 46)])
+        self.assertEqual(labels, [f'{i:02}' for i in range(24)] + [f'{i:02}' for i in range(25, 53)])
         prompt = (ROOT / 'Reusable generation prompt.md').read_text()
         policy = (ROOT / 'AGENTS.md').read_text()
-        for route in ('C33–C35', 'C36–C37', 'C38', 'C39–C41', 'C42–C44', 'C45'):
+        for route in ('C33–C35', 'C36–C37', 'C38', 'C39–C41', 'C42–C44', 'C45', 'C46–C48', 'C49–C51', 'C52'):
             self.assertIn(route, prompt)
             self.assertIn(route, policy)
