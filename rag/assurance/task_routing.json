@@ -322,5 +322,77 @@
     ],
     "limitations": "Proposed review-only guidance. Follow Double FW design authority; no inferred disability, false format claims, test results or legal conclusions.",
     "unresolved_paths": []
+  },
+  {
+    "task": "Distress, safeguarding and urgent need",
+    "start_with": [
+      {
+        "path": "chatbot_RAG.md",
+        "source_id": "ACB-S001"
+      },
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "source_id": "ACB-S019"
+      },
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "source_id": "ACB-S021"
+      }
+    ],
+    "required_context": [
+      "actual help remit, jurisdiction, mode and support availability",
+      "approved safeguarding/legal authority and privacy",
+      "actual state, receiving route and fallback"
+    ],
+    "limitations": "Proposed review-only guidance. No inferred disability, personal risk or authority; no clinical, legal, platform, test or participant outcomes established.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Proactive and delayed messages",
+    "start_with": [
+      {
+        "path": "chatbot_RAG.md",
+        "source_id": "ACB-S001"
+      },
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "source_id": "ACB-S020"
+      },
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "source_id": "ACB-S021"
+      }
+    ],
+    "required_context": [
+      "message purpose, channel, preference and authority",
+      "actual schedule, platform capability, delivery and task state",
+      "privacy, expiry, re-entry and control"
+    ],
+    "limitations": "Proposed review-only guidance. No inferred disability, personal risk or authority; no clinical, legal, platform, test or participant outcomes established.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Safeguarding and proactive communication testing and optimisation",
+    "start_with": [
+      {
+        "path": "Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md",
+        "source_id": "ACB-S021"
+      },
+      {
+        "path": "Accessible_Distress_Safeguarding_and_Urgent_Need.md",
+        "source_id": "ACB-S019"
+      },
+      {
+        "path": "Accessible_Proactive_and_Delayed_Messages.md",
+        "source_id": "ACB-S020"
+      }
+    ],
+    "required_context": [
+      "safe fictional scope, qualified owners and supported modes",
+      "actual device/AT, route and service-state evidence",
+      "ethical recruitment, accessible participation, success and unwanted consequences"
+    ],
+    "limitations": "Proposed review-only guidance. No inferred disability, personal risk or authority; no clinical, legal, platform, test or participant outcomes established.",
+    "unresolved_paths": []
   }
 ]

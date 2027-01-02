@@ -2,8 +2,8 @@
 import argparse,hashlib,json,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-REVISION="4d22a26162c5b2a5f4e116706785c1a3734bd1d4"
-PINS={'mcp/policies/policy_register.yaml': '54f07de3a440ce1ba57a02992364b834c6b39133cc834e6c93839be04bb4b5f5', 'mcp/controls/control_register.yaml': 'f6e028ee2548f2f035c69bf643db7d99d30c7ee86d83c1b3970e43ed9a5ebdc2', 'mcp/risks/risk_register.yaml': '8abf443df1d3628c05144788b89d903c81d8b89e0e25431282fdbc68ce595a23', 'mcp/evidence/evidence_requirements.yaml': '37d71b73bf1478b7a8daac5ba31dbb22ad4d81fd39cfdebbb657688e2ce2c834', 'mcp/policies/agent_behaviour.yaml': '065ac3a7c17d47f7156f54b70364349ee89bb57419a3bac74add6897943a6c9f'}
+REVISION="e015bfc648f9a0efda4c4efd18d481bbe81f85dc"
+PINS={'mcp/policies/policy_register.yaml': 'b66780bdbb9be5779c5eedf39377debceb26a3911cc60a09bce4da7b88df8f52', 'mcp/controls/control_register.yaml': 'bd04e35ddf993ea4218af9093354fbf1c6ce63b5e497778fb2d9db8d6e19cbae', 'mcp/risks/risk_register.yaml': 'e0453697ea3cf86292a048c84b9feeb96e6eae5afdc5d5ddc62768ba327c4984', 'mcp/evidence/evidence_requirements.yaml': 'bcae27046d93b12405be5404be52f58317f2c90fa088a6268fd565445e060983', 'mcp/policies/agent_behaviour.yaml': '065ac3a7c17d47f7156f54b70364349ee89bb57419a3bac74add6897943a6c9f'}
 OUTPUT="rag/assurance/Human_Readable_Governance_Catalogue.md"
 
 def cell(s):
