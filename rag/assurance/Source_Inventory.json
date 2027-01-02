@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/Accessible-Chatbots",
-  "source_revision": "0cf5aa4e3396931377c05d182e5b034c34e322da",
-  "source_count": 15,
-  "selection": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+  "source_revision": "4d22a26162c5b2a5f4e116706785c1a3734bd1d4",
+  "source_count": 18,
+  "selection": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
   "sources": [
     {
       "id": "ACB-S001",
@@ -12,9 +12,9 @@
       "authority": "Editorial repository guidance; not adopted authority, legal clearance or observed results",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
       },
-      "git_blob": "1f6788a593b2886f4b1878f6b6fe1e3023d35432"
+      "git_blob": "c1604cf490310ba25f97097ab4fb54d97ef4455f"
     },
     {
       "id": "ACB-S002",
@@ -23,9 +23,9 @@
       "authority": "Editorial repository guidance; not adopted authority, legal clearance or observed results",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
       },
-      "git_blob": "fbca133b33b0463547fdb70d73e47e319be01793"
+      "git_blob": "9979c5da4533dc47f8b052c3470d11496fdb1006"
     },
     {
       "id": "ACB-S003",
@@ -34,9 +34,9 @@
       "authority": "Proposed test specifications; no actual test execution or pass",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
       },
-      "git_blob": "acd9f476d8f1527ac7bb50d6911f176e7964bdbf"
+      "git_blob": "9af133001243b19e8cd53365df4ddec8f4f0813b"
     },
     {
       "id": "ACB-S004",
@@ -45,7 +45,7 @@
       "authority": "Editorial repository guidance; not adopted authority, legal clearance or observed results",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
       },
       "git_blob": "cb24ef09bdfec498a06f3b6ca7747e5e97a7f92e"
     },
@@ -56,7 +56,7 @@
       "authority": "Fictional worked example and proposed design guidance; no actual evidence or approval",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime."
       },
       "git_blob": "4d9d202a199285920998b5e8a5562e5ff125e1bf"
     },
@@ -67,10 +67,10 @@
       "authority": "Proposed catalogue record derived from pinned underlying guidance; not actual evidence or adopted authority",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
         "record_array": ""
       },
-      "git_blob": "98036c2e2c0ed30f0461a140da2f92bb4cc366b0"
+      "git_blob": "9bc04f10786fd7f2e09f9d30da75541c4b35263b"
     },
     {
       "id": "ACB-S007",
@@ -79,10 +79,10 @@
       "authority": "Proposed catalogue record derived from pinned underlying guidance; not actual evidence or adopted authority",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
         "record_array": ""
       },
-      "git_blob": "764e693c670f80d2cbc5d369221177f49a091cd6"
+      "git_blob": "ffc9a17f4ba6708aa7c86029183947ed949117ff"
     },
     {
       "id": "ACB-S008",
@@ -91,10 +91,10 @@
       "authority": "Proposed catalogue record derived from pinned underlying guidance; not actual evidence or adopted authority",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
         "record_array": ""
       },
-      "git_blob": "ea00a90600c9eefc44d2829f5c790cb2397d5b7d"
+      "git_blob": "2ec65c93e72fc3ccab52fe2bdbe4fcf7e907ec55"
     },
     {
       "id": "ACB-S009",
@@ -103,10 +103,10 @@
       "authority": "Proposed catalogue record derived from pinned underlying guidance; not actual evidence or adopted authority",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.",
         "record_array": ""
       },
-      "git_blob": "f2577e0aeb83e85acc6a6b63ebad52f1813bebc4"
+      "git_blob": "256baaabf78ef6e066f7bb5edb93395395a16733"
     },
     {
       "id": "ACB-S010",
@@ -115,7 +115,7 @@
       "authority": "Proposed channel guidance; not adopted authority, legal clearance or observed results",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W1/W2: distinguish DELIVERY and RESEARCH from specifically applicable web BASELINE; no platform capability, universal threshold, participant evidence or safe in-car deployment can be inferred from guidance. All new cases Not run."
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W1/W2: distinguish DELIVERY and RESEARCH from specifically applicable web BASELINE; no platform capability, universal threshold, participant evidence or safe in-car deployment can be inferred from guidance. All new cases Not run."
       },
       "git_blob": "953223e14cd5bc3ec4669febe89dfa7722e5d606"
     },
@@ -126,7 +126,7 @@
       "authority": "Proposed channel guidance; not adopted authority, legal clearance or observed results",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W1/W2: distinguish DELIVERY and RESEARCH from specifically applicable web BASELINE; no platform capability, universal threshold, participant evidence or safe in-car deployment can be inferred from guidance. All new cases Not run."
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W1/W2: distinguish DELIVERY and RESEARCH from specifically applicable web BASELINE; no platform capability, universal threshold, participant evidence or safe in-car deployment can be inferred from guidance. All new cases Not run."
       },
       "git_blob": "73048bf2d227f021cd45f1611bcf05fefe835157"
     },
@@ -137,7 +137,7 @@
       "authority": "Proposed channel test and research specifications; no actual test execution or pass",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W1/W2: distinguish DELIVERY and RESEARCH from specifically applicable web BASELINE; no platform capability, universal threshold, participant evidence or safe in-car deployment can be inferred from guidance. All new cases Not run."
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W1/W2: distinguish DELIVERY and RESEARCH from specifically applicable web BASELINE; no platform capability, universal threshold, participant evidence or safe in-car deployment can be inferred from guidance. All new cases Not run."
       },
       "git_blob": "d276d1994db2d30c69aa374d761b97de2ba7791c"
     },
@@ -148,7 +148,7 @@
       "authority": "Proposed W3/W4 guidance; not adopted authority, legal clearance or observed results",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W3/W4: Double FW design and typography authority; no inferred disability, universal thresholds or fabricated evidence. All new cases Not run."
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W3/W4: Double FW design and typography authority; no inferred disability, universal thresholds or fabricated evidence. All new cases Not run."
       },
       "git_blob": "0eea987403c9190b5cdd2dcdc4a9c2466cae5ce5"
     },
@@ -159,7 +159,7 @@
       "authority": "Proposed W3/W4 guidance; not adopted authority, legal clearance or observed results",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W3/W4: Double FW design and typography authority; no inferred disability, universal thresholds or fabricated evidence. All new cases Not run."
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W3/W4: Double FW design and typography authority; no inferred disability, universal thresholds or fabricated evidence. All new cases Not run."
       },
       "git_blob": "8d61368a0a1a19561c8f1d1e8f3c9cdc584dfdc2"
     },
@@ -170,14 +170,47 @@
       "authority": "Proposed W3/W4 test and research specifications; no actual test execution or pass",
       "selection_role": "review_only",
       "source_context": {
-        "qualification": "Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W3/W4: Double FW design and typography authority; no inferred disability, universal thresholds or fabricated evidence. All new cases Not run."
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W3/W4: Double FW design and typography authority; no inferred disability, universal thresholds or fabricated evidence. All new cases Not run."
       },
       "git_blob": "c515336089c40ae37dc80222fa40718c5a06af5f"
+    },
+    {
+      "id": "ACB-S016",
+      "path": "Accessible_Alternative_Communication_Formats.md",
+      "kind": "markdown",
+      "authority": "Editorial repository guidance; proposed, not adopted authority or actual evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W5/W6: Double FW design authority; distinguish reviewed formats, drafts, actual service evidence and uncertainty. All new cases Not run."
+      },
+      "git_blob": "3c100a6db794fa2421dcf0c79790c4bb2b799659"
+    },
+    {
+      "id": "ACB-S017",
+      "path": "Accessible_Conversational_Answer_Content.md",
+      "kind": "markdown",
+      "authority": "Editorial repository guidance; proposed, not adopted authority or actual evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W5/W6: Double FW design authority; distinguish reviewed formats, drafts, actual service evidence and uncertainty. All new cases Not run."
+      },
+      "git_blob": "e1c58a7a07cc72b00a48835d003ac4fbf6037cd7"
+    },
+    {
+      "id": "ACB-S018",
+      "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md",
+      "kind": "markdown",
+      "authority": "Proposed W5/W6 test and research specifications; no actual test execution or pass",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime. W5/W6: Double FW design authority; distinguish reviewed formats, drafts, actual service evidence and uncertainty. All new cases Not run."
+      },
+      "git_blob": "709aeddff55c2136a6a15e654606748d1166d883"
     }
   ],
   "dependency_blobs": {
-    "Reusable generation prompt.md": "5a84e144353a76ba4baca929ef0da74cdaeda85f",
-    "Accessible_Branded_Chatbot_Generation_Prompt_Template.md": "8d4152fca66e6e927e19ff0bd6215c8b2fbd7a0d",
+    "Reusable generation prompt.md": "05d9d99251fa90f0b84d231ff56a0a21db80f0f9",
+    "Accessible_Branded_Chatbot_Generation_Prompt_Template.md": "2106c5278143e2df27d116f5bc0643f49f6e8d6b",
     "mcp/ontology/accessibility_ontology.yaml": "0231610a48025b33e2c64df412c628a6d69a6e4b",
     "mcp/policies/agent_behaviour.yaml": "0be74f8097c8ee680b09ac86269b8b993a378270",
     "mcp/catalogue.json": "067fc3e7ade172418ddfd35e4f23247b35d56c69",
