@@ -1,7 +1,7 @@
 {
   "source_repository": "Double-FW/Accessible-Chatbots",
   "destination_dataset": "GarethFW/accessible-chatbots",
-  "dataset_version": "0.5.0",
+  "dataset_version": "0.6.0",
   "files": [
     "AGENTS.md",
     "Accessible_Branded_Chatbot_Generation_Prompt_Template.md",

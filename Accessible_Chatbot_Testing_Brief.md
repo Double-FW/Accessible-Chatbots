@@ -857,3 +857,5 @@ For proposed W1/W2 continuation T58–T89 and U07–U16 see [channel testing and
 For proposed W3/W4 continuation T90–T109 and U17–U25 see [cognition and communication testing and optimisation](Accessible_Cognition_and_Communication_Testing_and_Optimisation.md). All new cases are Not run.
 
 For proposed W5/W6 continuation T110–T132 and U26–U35 see [alternative formats and answer content testing and optimisation](Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md). All Not run.
+
+For proposed W7/W8 continuation T133–T158 and U36–U45 see [safeguarding and proactive communication testing and optimisation](Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md). All Not run. Use isolated fictional routes, no live emergency contacts; separate state, actual device/receiving-route and participant evidence.

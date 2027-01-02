@@ -39,7 +39,7 @@ always_retrieve:
   - C01
   - C02
   - C20
-expected_rag_ids: [C00-C23, C25-C45]
+expected_rag_ids: [C00-C23, C25-C52]
 prompt_file: Reusable generation prompt.md
 prompt_id: C24
 result_values:
@@ -83,7 +83,7 @@ A class is not a legal conclusion. A scanner result, generated test, or successf
 
 1. Inspect the current repository tree, this file, README and applicable nested instructions. Record the source revision and resolve paths from the current tree before relying on them.
 2. Identify the task type: maintain repository guidance, specify a design, implement code in a supplied target, test, or optimise. For product work, establish relevant platform, variants, enabled features, tasks, languages, supported environments and privacy constraints. If the task is repository-only, do not invent a target application.
-3. Retrieve `C00`, `C01`, `C02` and `C20` from `chatbot_RAG.md`, plus relevant chunks and their dependencies. For a complete chatbot, retrieve `C03–C14` and `C19` as well as enabled-feature guidance. Routes: files `C15`, voice `C16`, handoff `C17`, vendor integration `C18`, test generation `C21`, optimization `C22`, and rendered rich content (including charts) `C14`. Add `C15` for downloads and `C16` for spoken responses. Use `C23` for routing. For messaging channels retrieve `C25–C28`; for standalone voice retrieve `C29–C31`; for channel testing and optimisation add `C32`. For cognition and memory use `C33–C35`; speech and language differences and AAC use `C36–C37`; W3/W4 testing and optimisation use `C38`. For sign language, Easy Read and braille use `C39–C41`; for answer content use `C42–C44`; for W5/W6 evaluation use `C45`. Add the actual channel route. Follow Double FW design and typography guidance; check each proposed design change against it and escalate conflicts for maintainer review. Do not apply the complete web-panel route to a screenless service. Apply web criteria only to applicable surfaces. Use `Reusable generation prompt.md` (`C24`) when its generation task applies. Consult full sources to resolve ambiguity or obtain test procedures.
+3. Retrieve `C00`, `C01`, `C02` and `C20` from `chatbot_RAG.md`, plus relevant chunks and their dependencies. For a complete chatbot, retrieve `C03–C14` and `C19` as well as enabled-feature guidance. Routes: files `C15`, voice `C16`, handoff `C17`, vendor integration `C18`, test generation `C21`, optimization `C22`, and rendered rich content (including charts) `C14`. Add `C15` for downloads and `C16` for spoken responses. Use `C23` for routing. For messaging channels retrieve `C25–C28`; for standalone voice retrieve `C29–C31`; for channel testing and optimisation add `C32`. For cognition and memory use `C33–C35`; speech and language differences and AAC use `C36–C37`; W3/W4 testing and optimisation use `C38`. For sign language, Easy Read and braille use `C39–C41`; for answer content use `C42–C44`; for W5/W6 evaluation use `C45`. For distress, safeguarding and urgent need use `C46–C48`; proactive and delayed messages use `C49–C51`; W7/W8 evaluation use `C52`. Add the actual channel route. Follow Double FW design and typography guidance; check each proposed design change against it and escalate conflicts for maintainer review. Do not apply the complete web-panel route to a screenless service. Apply web criteria only to applicable surfaces. Use `Reusable generation prompt.md` (`C24`) when its generation task applies. Consult full sources to resolve ambiguity or obtain test procedures.
 4. Verify source content and format before retrieval. Record source path, revision or content hash, declared version and retrieved IDs when relevant. Re-index changed content and invalidate stale chunks only where the actual workflow supports it. If content is missing, malformed or inconsistent, do not pretend retrieval succeeded; block only the affected claim or generation step and continue independent work.
 5. State material assumptions. Make reversible progress where safe; ask only when missing information blocks the affected decision. Do not invent APIs, SDK versions, backend contracts, research access, credentials, services or ownership.
 6. Define acceptance before product implementation: semantic components, interaction and state transitions, focus behaviour, history, announcement ownership, errors, recovery and relevant adaptations. Specify visual and nonvisual behaviour, not screenshots alone.
@@ -98,7 +98,7 @@ These paths exist in the repository tree inspected for this revision; recheck th
 | Path | Use |
 | --- | --- |
 | `README.md` | Orientation and repository index. |
-| `chatbot_RAG.md` | Compact guidance, chunks C00–C23 and C25–C45; primary retrieval source. |
+| `chatbot_RAG.md` | Compact guidance, chunks C00–C23 and C25–C52; primary retrieval source. |
 | `Accessible_Messaging_Channels.md` | Proposed W1 messaging requirements M17–M33. |
 | `Accessible_Voice_Conversational_Experiences.md` | Proposed W2 voice requirements M34–M51. |
 | `Accessible_Conversational_Channels_Testing_and_Optimisation.md` | Proposed channel tests T58–T89 and research U07–U16, all Not run. |
@@ -108,6 +108,9 @@ These paths exist in the repository tree inspected for this revision; recheck th
 | `Accessible_Alternative_Communication_Formats.md` | Proposed W5 alternative communication formats M74–M85. |
 | `Accessible_Conversational_Answer_Content.md` | Proposed W6 answer content M86–M98. |
 | `Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md` | Proposed W5/W6 expert tests T110–T132 and research U26–U35, all Not run. |
+| `Accessible_Distress_Safeguarding_and_Urgent_Need.md` | Proposed W7 requirements M99–M110. |
+| `Accessible_Proactive_and_Delayed_Messages.md` | Proposed W8 requirements M111–M123. |
+| `Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md` | Proposed W7/W8 expert tests T133–T158 and research U36–U45, all Not run. |
 | `LGIR_S_Design_Thinking_for_Accessible_Chat.md` | Discussion draft, not actual evidence or adopted requirements. |
 | `Reusable generation prompt.md` | Standalone generation prompt, C24. |
 | `Accessible_Branded_Chatbot_Generation_Prompt_Template.md` | Project inputs and detailed delivery outputs. |
@@ -128,12 +131,12 @@ Apply relevant guidance and consult the RAG/full sources for thresholds, excepti
 - **History and announcements:** Give messages stable identity, sender and state, preserve logical reading order and review position, and do not move focus when responses arrive. Assign one announcement owner per event; avoid duplicate SDK and custom announcements for the same content. Keep important information visible as well as announced.
 - **Asynchronous behaviour and adaptation:** Separate delivery, generation and session state. Where applicable expose progress, stop/cancel and partial output; handle stale or duplicate events and lost acknowledgements. Consider contrast, text resize, reflow, text spacing, visible and unobscured focus, target size, forced colours and reduced motion, including applicable exceptions.
 - **Understanding, rendering and recovery:** Use concise structured content, meaningful labels and links, transparent uncertainty, optional simpler explanations and associated errors with recoverable input. Render structured output through constrained, sanitised and tested components. Provide appropriate alternatives for images, charts, tables and media; consider accessibility of uploads, downloads and exports.
-- **Equivalent service and privacy:** Provide usable text alternatives to optional voice, accessible authentication and review/correction safeguards for consequential actions. Describe human support truthfully; use consented handoff. Do not infer disability or require disclosure to access adaptations. Establish retention for drafts, transcripts, model inputs and logs with the adopting organisation; avoid raw sensitive chat in ordinary analytics.
+- **Equivalent service and privacy:** Provide usable text alternatives to optional voice, accessible authentication and review/correction safeguards for consequential actions. Describe human support truthfully; use consented optional handoff; follow M108 for separately authorised safeguarding disclosure. Do not infer disability or require disclosure to access adaptations. Establish retention for drafts, transcripts, model inputs and logs with the adopting organisation; avoid raw sensitive chat in ordinary analytics.
 - **Evaluation:** Involve disabled people with relevant lived experience and familiar tools where research is planned and available. Synthetic personas or simulated disability are not substitutes. Investigate subgroup harm; successful sessions or aggregate results do not prove universal usability.
 
 ## Evidence, status and release
 
-Use `Accessible_Chatbot_Testing_Brief.md` for detailed web procedures and `Accessible_Conversational_Channels_Testing_and_Optimisation.md` for messaging and voice procedures; use `Accessible_Cognition_and_Communication_Testing_and_Optimisation.md` for W3/W4 procedures; use `Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md` for W5/W6. Maintain traceability where applicable: requirement → chunk/source → component or file → test → evidence. Test shipped presentations and agreed environment/task combinations; identify untested variants.
+Use `Accessible_Chatbot_Testing_Brief.md` for detailed web procedures and `Accessible_Conversational_Channels_Testing_and_Optimisation.md` for messaging and voice procedures; use `Accessible_Cognition_and_Communication_Testing_and_Optimisation.md` for W3/W4 procedures; use `Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md` for W5/W6; use `Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md` for W7/W8. Maintain traceability where applicable: requirement → chunk/source → component or file → test → evidence. Test shipped presentations and agreed environment/task combinations; identify untested variants.
 
 Each result starts as **Not_run**. Use these values consistently:
 

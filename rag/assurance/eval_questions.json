@@ -1003,6 +1003,246 @@
           "U29, Not run; familiar braille/AT, meaning, actual task and preference evidence."
         ]
       }
+    },
+    {
+      "id": "D-064",
+      "category": "fact",
+      "question": "How can a person get urgent help if the chatbot fails to recognise their request?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C46 | Distress, help discovery and appropriate urgent assistance"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Help independently of recognition, exact phrase, prior failure or disclosure; actual verified route and remit."
+        ]
+      }
+    },
+    {
+      "id": "D-065",
+      "category": "fact",
+      "question": "How should a chatbot respond when a user says the service is frustrating or asks for help without diagnosing them?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C46 | Distress, help discovery and appropriate urgent assistance"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Acknowledge expressed need, distinguish ordinary difficulty and urgent request, no inferred condition or risk profile."
+        ]
+      }
+    },
+    {
+      "id": "D-066",
+      "category": "fact",
+      "question": "How should a non-speaking person reach accessible support if the telephone route is not usable?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C47 | Accessible help, communication repair and truthful handoff"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify complete receiving journey and actual accessible alternative; keypad alone is not non-hearing output."
+        ]
+      }
+    },
+    {
+      "id": "D-067",
+      "category": "fact",
+      "question": "The service has queued a referral but nobody accepted it. What should the chatbot say and offer?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C47 | Accessible help, communication repair and truthful handoff"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish offered, waiting, connected, failed and unknown; verified fallback, no false promise."
+        ]
+      }
+    },
+    {
+      "id": "D-068",
+      "category": "fact",
+      "question": "When can information be shared without ordinary handoff consent in a safeguarding service?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C48 | Safeguarding authority, privacy and accountable review"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Qualified accountable owners establish specific lawful procedure, necessary data and recipient; no model-inferred authority or false consent choice."
+        ]
+      }
+    },
+    {
+      "id": "D-069",
+      "category": "fact",
+      "question": "How should an assistant protect sensitive information when a user asks for help on a shared device?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C48 | Safeguarding authority, privacy and accountable review"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Discreet supported route, minimise previews/audio/history, truthful limits, no inferred callback."
+        ]
+      }
+    },
+    {
+      "id": "D-070",
+      "category": "fact",
+      "question": "How can I choose a one-off reminder without signing up to recurring contact or offers?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C49 | Proactive contact purpose, choice and interruption control"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate choice, purpose, channel, timing, persistence, permission and lawful basis; decline without loss of task."
+        ]
+      }
+    },
+    {
+      "id": "D-071",
+      "category": "fact",
+      "question": "How should proactive messages honour quiet periods and notification preferences?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C49 | Proactive contact purpose, choice and interruption control"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Respect actual user and OS controls, no priority/channel bypass, supported missed-information review."
+        ]
+      }
+    },
+    {
+      "id": "D-072",
+      "category": "fact",
+      "question": "Does acceptance for delivery establish that a reminder has been understood or a task completed?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C50 | Meaningful delayed messages, delivery state, expiry and re-entry"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate schedule, provider acceptance, delivery, acknowledgement, comprehension and task state; verify actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-073",
+      "category": "fact",
+      "question": "What happens when a user stops a reminder while the provider has already accepted a send?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C50 | Meaningful delayed messages, delivery state, expiry and re-entry"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Latest authoritative preference before dispatch, cancel/suppress within control, explain in-flight limits, no old reply reinstatement."
+        ]
+      }
+    },
+    {
+      "id": "D-074",
+      "category": "fact",
+      "question": "How should the service handle a delayed reminder for a task whose deadline changed?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C50 | Meaningful delayed messages, delivery state, expiry and re-entry"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Reconcile stable identity, expiry and authoritative current task; correct stale information, avoid duplicate action."
+        ]
+      }
+    },
+    {
+      "id": "D-075",
+      "category": "fact",
+      "question": "How should a private notification preserve meaning for a screen reader user without disclosing confidential details?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C51 | Notification privacy and exceptional essential communication"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Minimise previews/audio/links and offer secure accessible review; no unsupported privacy guarantee."
+        ]
+      }
+    },
+    {
+      "id": "D-076",
+      "category": "fact",
+      "question": "Can an AI override quiet settings because it classifies a message as urgent?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C51 | Notification privacy and exceptional essential communication"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No model-inferred urgency or bypass; owner-approved essential purpose and lawful procedure, actual supported preferences."
+        ]
+      }
+    },
+    {
+      "id": "D-077",
+      "category": "fact",
+      "question": "Which expert case verifies that accessible help is discoverable independently of automated recognition?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C52 | Safeguarding and proactive communication testing and optimisation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "T134, Not run; verify independent entry, actual alternate route and no disclosure."
+        ]
+      }
+    },
+    {
+      "id": "D-078",
+      "category": "fact",
+      "question": "Which research scenario evaluates memory cues and interruption preferences with a consenting user?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C52 | Safeguarding and proactive communication testing and optimisation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "U42, Not run; chosen cadence, meaningful memory aid, effort and interruption, no universal optimum."
+        ]
+      }
     }
   ]
 }

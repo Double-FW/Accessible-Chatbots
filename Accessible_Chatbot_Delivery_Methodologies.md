@@ -188,3 +188,5 @@ For proposed W1/W2 continuation M17–M51 see [messaging channels](Accessible_Me
 For proposed W3/W4 continuation M52–M73 see [cognition and memory](Accessible_Cognition_and_Memory.md) and [speech and language differences](Accessible_Speech_and_Language_Differences.md).
 
 For proposed W5/W6 continuation M74–M98 see [alternative communication formats](Accessible_Alternative_Communication_Formats.md) and [conversational answer content](Accessible_Conversational_Answer_Content.md).
+
+For proposed W7/W8 continuation M99–M123, See [W7 guidance](Accessible_Distress_Safeguarding_and_Urgent_Need.md), [W8 guidance](Accessible_Proactive_and_Delayed_Messages.md) and [W7/W8 testing](Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md). Distinguish accessible assistance from qualified safeguarding decisions and verify actual contact and task state.

@@ -34,7 +34,7 @@ class Domain(unittest.TestCase):
   expected={
    'Accessibility_and_Inclusion_Policy_RACI_and_Steering_Group_Guide.md':[(k,n) for k,n in [('H',16),('A',10),('D',6)]],
    'Satisfactory_Customer_Experience_Outcomes.md':[('SX',9)],
-   'chatbot_RAG.md':[('C',45)],
+   'chatbot_RAG.md':[('C',52)],
    'Accessible_Chatbot_Delivery_Methodologies.md':[('M',16)],
    'Accessible_Chatbot_Testing_Brief.md':[('T',57),('U',6)],
    'Accessible_Messaging_Channels.md':[('M',33)],
@@ -45,7 +45,10 @@ class Domain(unittest.TestCase):
    'Accessible_Cognition_and_Communication_Testing_and_Optimisation.md':[('T',109),('U',25)],
    'Accessible_Alternative_Communication_Formats.md':[('M',85)],
    'Accessible_Conversational_Answer_Content.md':[('M',98)],
-   'Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md':[('T',132),('U',35)]}
+   'Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md':[('T',132),('U',35)],
+   'Accessible_Distress_Safeguarding_and_Urgent_Need.md':[('M',110)],
+   'Accessible_Proactive_and_Delayed_Messages.md':[('M',123)],
+   'Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md':[('T',158),('U',45)]}
   for path,groups in expected.items():
    rows=[x for x in self.chunks if x['source_path']==path]
    if path.startswith('Accessible_') or path=='chatbot_RAG.md':self.assertTrue(rows,path)
@@ -62,6 +65,9 @@ class Domain(unittest.TestCase):
    if path=='Accessible_Alternative_Communication_Formats.md':want={f'M{i:02}' for i in range(74,86)}
    if path=='Accessible_Conversational_Answer_Content.md':want={f'M{i:02}' for i in range(86,99)}
    if path=='Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md':want={f'T{i:02}' for i in range(110,133)} | {f'U{i:02}' for i in range(26,36)}
+   if path=='Accessible_Distress_Safeguarding_and_Urgent_Need.md':want={f'M{i:02}' for i in range(99,111)}
+   if path=='Accessible_Proactive_and_Delayed_Messages.md':want={f'M{i:02}' for i in range(111,124)}
+   if path=='Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md':want={f'T{i:02}' for i in range(133,159)} | {f'U{i:02}' for i in range(36,46)}
    self.assertEqual(labels,want)
    engine=v.FieldedLexical(self.chunks)
    for rid in want:

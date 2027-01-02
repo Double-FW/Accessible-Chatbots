@@ -137,3 +137,11 @@ Use the [retrieval assurance package](rag/assurance/README.md) for pinned source
 ## Human-readable governance catalogue
 
 Use the [governance catalogue](rag/assurance/Human_Readable_Governance_Catalogue.md) to select proposed policies, controls, risk scenarios, evidence requirements and agent-behaviour guidance. It is review-only navigation over the existing register, not independent authority or an ingestion source.
+
+## Distress, safeguarding and proactive communication (proposed W7/W8)
+
+- [Distress, safeguarding and urgent need](Accessible_Distress_Safeguarding_and_Urgent_Need.md) — M99–M110.
+- [Proactive and delayed messages](Accessible_Proactive_and_Delayed_Messages.md) — M111–M123.
+- [Safeguarding and proactive communication testing and optimisation](Accessible_Safeguarding_and_Proactive_Communication_Testing_and_Optimisation.md) — T133–T158 and U36–U45, all Not run.
+
+For distress, safeguarding and urgent need retrieve C46–C48; for proactive and delayed messages C49–C51; for their testing and optimisation C52. Add actual channel routes and expand dependencies. Double FW design authority applies; accessible help is not clinical or legal authority, and message delivery is not task completion.
