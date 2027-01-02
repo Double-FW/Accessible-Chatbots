@@ -31,7 +31,7 @@ import yaml
 from pathlib import Path
 from urllib.parse import unquote
 
-CHUNKER_VERSION = "0.6.1"
+CHUNKER_VERSION = "0.6.2"
 SCHEMA_VERSION = "1.1.0"
 import ast
 SOFT_HYPHEN = "\u00ad"
@@ -241,7 +241,10 @@ def owner_id(source, path, meta):
              "Accessible_Conversational_Channels_Testing_and_Optimisation.md": r"^([TU]\d{2})\b",
              "Accessible_Cognition_and_Memory.md": r"^(M\d{2})\b",
              "Accessible_Speech_and_Language_Differences.md": r"^(M\d{2})\b",
-             "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md": r"^([TU]\d{2,3})\b"}
+             "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md": r"^([TU]\d{2,3})\b",
+             "Accessible_Alternative_Communication_Formats.md": r"^(M\d{2})\b",
+             "Accessible_Conversational_Answer_Content.md": r"^(M\d{2})\b",
+             "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md": r"^([TU]\d{2,3})\b"}
     pattern = rules.get(source["path"])
     match = re.match(pattern, heading) if pattern else None
     return match.group(1) if match else meta.get("guide_id") or meta.get("asset_id")

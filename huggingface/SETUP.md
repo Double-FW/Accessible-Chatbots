@@ -51,3 +51,5 @@ The allowlist does not include the assurance evaluation questions, holdbacks, re
 ### Proposed cognition and communication export (0.4.0)
 
 The reviewed converter recognises C33–C38 and marks them proposed. The existing root-document allowlist is unchanged; the three new full W3/W4 guides, governance records and evaluation artefacts are excluded pending separate publication review. Updated allowlisted README, AGENTS, prompts and RAG text would feed the next scheduled default-branch export after an approved merge. No publication or workflow execution is authorised by this draft.
+
+The proposed W5/W6 extension adds compact C39–C45, with proposed status and dataset version 0.5.0. The document allowlist is unchanged; the three W5/W6 full guides are not exported. Existing allowlisted routes and compact chunks may feed a later default-branch sync; no publication is authorised here.
