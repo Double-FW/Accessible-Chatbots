@@ -1,10 +1,10 @@
 {
-  "chunker_version": "0.6.1",
+  "chunker_version": "0.6.2",
   "schema_version": "1.1.0",
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/Accessible-Chatbots",
-  "source_revision": "0cf5aa4e3396931377c05d182e5b034c34e322da",
+  "source_revision": "4d22a26162c5b2a5f4e116706785c1a3734bd1d4",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
@@ -12,25 +12,25 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 757,
-  "source_count": 15,
+  "chunk_count": 965,
+  "source_count": 18,
   "char_count": {
-    "min": 24,
-    "median": 1841,
-    "max": 5184
+    "min": 13,
+    "median": 1881,
+    "max": 7757
   },
-  "chunks_below_min": 37,
-  "chunks_above_max": 35,
-  "sources_without_frontmatter": 15,
+  "chunks_below_min": 49,
+  "chunks_above_max": 50,
+  "sources_without_frontmatter": 18,
   "frontmatter_keys_seen": [],
   "frontmatter_keys_carried_verbatim_only": [],
-  "routing_rows": 11,
+  "routing_rows": 14,
   "routing_unresolved": 0,
   "per_source": [
     {
       "source_id": "ACB-S001",
       "path": "chatbot_RAG.md",
-      "chunks": 39,
+      "chunks": 46,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -160,7 +160,7 @@
     {
       "source_id": "ACB-S006",
       "path": "mcp/controls/control_register.yaml",
-      "chunks": 87,
+      "chunks": 112,
       "frontmatter_present": false,
       "metadata_gaps": [
         "approval_status",
@@ -188,7 +188,7 @@
     {
       "source_id": "ACB-S007",
       "path": "mcp/policies/policy_register.yaml",
-      "chunks": 73,
+      "chunks": 98,
       "frontmatter_present": false,
       "metadata_gaps": [
         "approval_status",
@@ -216,7 +216,7 @@
     {
       "source_id": "ACB-S008",
       "path": "mcp/risks/risk_register.yaml",
-      "chunks": 87,
+      "chunks": 112,
       "frontmatter_present": false,
       "metadata_gaps": [
         "approval_status",
@@ -244,7 +244,7 @@
     {
       "source_id": "ACB-S009",
       "path": "mcp/evidence/evidence_requirements.yaml",
-      "chunks": 134,
+      "chunks": 167,
       "frontmatter_present": false,
       "metadata_gaps": [
         "approval_status",
@@ -424,51 +424,135 @@
         "licence_source_key": null,
         "declared_metadata": {}
       }
+    },
+    {
+      "source_id": "ACB-S016",
+      "path": "Accessible_Alternative_Communication_Formats.md",
+      "chunks": 23,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Accessible alternative communication formats",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ACB-S017",
+      "path": "Accessible_Conversational_Answer_Content.md",
+      "chunks": 21,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Accessible conversational answer content",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ACB-S018",
+      "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md",
+      "chunks": 49,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Accessible alternative formats and answer content — testing and optimisation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     }
   ],
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "47f9023de3279532dbc9bcde2c879c2ae3a9b51c4905677874953a489a6c43ca",
-      "bytes": 747405,
-      "records": 174
+      "decoded_sha256": "e3fce51dba873766d0093b5a584289bc3080f38b80d5f1ccf91c0ae78da642e5",
+      "bytes": 742681,
+      "records": 175
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "96e26ef700d4110b63f19752cecc6b500c46f99c1e4bbf1af7c3ebc8cb58d965",
-      "bytes": 746276,
-      "records": 86
+      "decoded_sha256": "1999490f15aa54825076a3bfa882ea2af4032f8112623bd03941f2e2adcfeb6b",
+      "bytes": 744245,
+      "records": 87
     },
     {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "a9d9059cadb58bdadcd01ce52df4deda217f3e6fe1692dc956df8da5ddc6a27c",
-      "bytes": 749231,
-      "records": 95
+      "decoded_sha256": "a70f299090c7e6e9df3fb085b245fe7037e718f1f11f6e44cc0af1ce4de4831a",
+      "bytes": 747855,
+      "records": 90
     },
     {
       "path": "chunks-004.jsonl.gz",
-      "decoded_sha256": "6f266bdc8581dfef5f93479e0c5788f9e9315da7b4aed1ddccd5e8a0bb28964f",
-      "bytes": 745361,
-      "records": 113
+      "decoded_sha256": "7d3a8611f4cc5dcf33289f995fcbc210a4a346727d91a6a140d412fae1dc0484",
+      "bytes": 749491,
+      "records": 98
     },
     {
       "path": "chunks-005.jsonl.gz",
-      "decoded_sha256": "0c9b7526a7bdaf09d7c2f04b9be0e0fbd8a3cac3158c731c8a8c3a0e26345554",
-      "bytes": 749075,
-      "records": 118
+      "decoded_sha256": "b5d13e341ad18961c4a368fc1f4ade551f737f77a3073d786fed485d897ea9dc",
+      "bytes": 747780,
+      "records": 115
     },
     {
       "path": "chunks-006.jsonl.gz",
-      "decoded_sha256": "28a223c46b0c84e49bf5a8f750a67f44f3afe4fbc1f1d3af5ba3ca6b1d6b808c",
-      "bytes": 747704,
-      "records": 154
+      "decoded_sha256": "9270a39b2ffc472068d5d4a4764ddd62b80a224b1fa93d85cd93fc568c0e6a53",
+      "bytes": 745848,
+      "records": 105
     },
     {
       "path": "chunks-007.jsonl.gz",
-      "decoded_sha256": "b91c3bb3d3a2f28efc6ae9a836fc0456f45b33c631e93f11b97173d7892a783a",
-      "bytes": 85004,
-      "records": 17
+      "decoded_sha256": "00540f80ce313b4fe5f8936e3dd1051266a45cf78fd072fab6b7c265c66bba7c",
+      "bytes": 748275,
+      "records": 156
+    },
+    {
+      "path": "chunks-008.jsonl.gz",
+      "decoded_sha256": "8d17aa442f7da862c97e1d25aa09743e9c14972e0bbacaa33d6f2d26edff819d",
+      "bytes": 673200,
+      "records": 139
     }
   ],
-  "corpus_sha256": "7cfb95b3a5a114849a7d31754774145458ee2302df4074f24d5430451a239c2e"
+  "corpus_sha256": "63f10b6d5599273339ea6396849963dc6bf4bbed5005c3e0d8e01d75138843a1"
 }

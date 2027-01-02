@@ -171,7 +171,7 @@
     {
       "path": "chatbot_RAG.md",
       "title": "Compact chatbot design and code guidance",
-      "summary": "Provides C00 through C23 with routes, dependencies and acceptance.",
+      "summary": "Provides C00–C23 and C25–C45 with routes, dependencies and acceptance. C24 is the separate prompt.",
       "keywords": [
         "compact",
         "chatbot",
@@ -1321,6 +1321,73 @@
       "related_documents": [
         "rag/README.md"
       ]
+    },
+    {
+      "path": "Accessible_Alternative_Communication_Formats.md",
+      "title": "Accessible alternative communication formats",
+      "summary": "M74–M85: sign language, Easy Read, braille, equivalence and review.",
+      "keywords": [
+        "sign language",
+        "Easy Read",
+        "braille"
+      ],
+      "topic": "interaction",
+      "authority_level": "guidance",
+      "retrieval_priority": 95,
+      "related_documents": [
+        "Accessible_Conversational_Answer_Content.md",
+        "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      ]
+    },
+    {
+      "path": "Accessible_Conversational_Answer_Content.md",
+      "title": "Accessible conversational answer content",
+      "summary": "M86–M98: answer patterns, uncertainty and informed choice.",
+      "keywords": [
+        "answer content",
+        "uncertainty",
+        "citations"
+      ],
+      "topic": "interaction",
+      "authority_level": "guidance",
+      "retrieval_priority": 95,
+      "related_documents": [
+        "Accessible_Alternative_Communication_Formats.md",
+        "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      ]
+    },
+    {
+      "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md",
+      "title": "Alternative formats and answer content testing and optimisation",
+      "summary": "T110–T132 and U26–U35; proposed cases, all Not run.",
+      "keywords": [
+        "testing",
+        "research",
+        "formats",
+        "answers"
+      ],
+      "topic": "verification",
+      "authority_level": "guidance",
+      "retrieval_priority": 95,
+      "related_documents": [
+        "Accessible_Alternative_Communication_Formats.md",
+        "Accessible_Conversational_Answer_Content.md"
+      ]
+    },
+    {
+      "path": "rag/assurance/chunks-008.jsonl.gz",
+      "title": "chunks-008.jsonl.gz",
+      "summary": "Alternative review-only retrieval assurance tooling or derived records; not independently authoritative or included in the existing catalogue retrieval.",
+      "keywords": [
+        "rag",
+        "assurance"
+      ],
+      "topic": "verification",
+      "authority_level": "repository_metadata",
+      "retrieval_priority": 0,
+      "related_documents": [
+        "rag/README.md"
+      ]
     }
   ],
   "source_index": {
@@ -1689,6 +1756,131 @@
         "id": "M73",
         "title": "Evaluate recognition, repair and comparable service access",
         "path": "Accessible_Speech_and_Language_Differences.md"
+      },
+      {
+        "id": "M74",
+        "title": "Make format choices discoverable",
+        "path": "Accessible_Alternative_Communication_Formats.md"
+      },
+      {
+        "id": "M75",
+        "title": "Preserve meaning and service outcomes across formats",
+        "path": "Accessible_Alternative_Communication_Formats.md"
+      },
+      {
+        "id": "M76",
+        "title": "Offer sign-language support appropriate to language and task",
+        "path": "Accessible_Alternative_Communication_Formats.md"
+      },
+      {
+        "id": "M77",
+        "title": "Commission and review signed content with relevant expertise",
+        "path": "Accessible_Alternative_Communication_Formats.md"
+      },
+      {
+        "id": "M78",
+        "title": "Do not misrepresent automated signing or recognition",
+        "path": "Accessible_Alternative_Communication_Formats.md"
+      },
+      {
+        "id": "M79",
+        "title": "Distinguish Easy Read from a simpler conversational answer",
+        "path": "Accessible_Alternative_Communication_Formats.md"
+      },
+      {
+        "id": "M80",
+        "title": "Produce, review and maintain Easy Read with intended users",
+        "path": "Accessible_Alternative_Communication_Formats.md"
+      },
+      {
+        "id": "M81",
+        "title": "Keep generated Easy Read drafts within review boundaries",
+        "path": "Accessible_Alternative_Communication_Formats.md"
+      },
+      {
+        "id": "M82",
+        "title": "Preserve access through refreshable braille",
+        "path": "Accessible_Alternative_Communication_Formats.md"
+      },
+      {
+        "id": "M83",
+        "title": "Commission specialist braille when a separate format is needed",
+        "path": "Accessible_Alternative_Communication_Formats.md"
+      },
+      {
+        "id": "M84",
+        "title": "Keep format claims, status and limitations accountable",
+        "path": "Accessible_Alternative_Communication_Formats.md"
+      },
+      {
+        "id": "M85",
+        "title": "Evaluate equivalent access with people who use the formats",
+        "path": "Accessible_Alternative_Communication_Formats.md"
+      },
+      {
+        "id": "M86",
+        "title": "Give the direct answer in context",
+        "path": "Accessible_Conversational_Answer_Content.md"
+      },
+      {
+        "id": "M87",
+        "title": "Structure summary and supporting detail without losing conditions",
+        "path": "Accessible_Conversational_Answer_Content.md"
+      },
+      {
+        "id": "M88",
+        "title": "Explain a procedure in an actionable sequence",
+        "path": "Accessible_Conversational_Answer_Content.md"
+      },
+      {
+        "id": "M89",
+        "title": "Make comparisons meaningful and balanced",
+        "path": "Accessible_Conversational_Answer_Content.md"
+      },
+      {
+        "id": "M90",
+        "title": "Explain conditional answers and exceptions explicitly",
+        "path": "Accessible_Conversational_Answer_Content.md"
+      },
+      {
+        "id": "M91",
+        "title": "Clarify only where meaning affects the answer",
+        "path": "Accessible_Conversational_Answer_Content.md"
+      },
+      {
+        "id": "M92",
+        "title": "Communicate uncertainty with a reason and useful next step",
+        "path": "Accessible_Conversational_Answer_Content.md"
+      },
+      {
+        "id": "M93",
+        "title": "Explain conflicting information and avoid unsupported resolution",
+        "path": "Accessible_Conversational_Answer_Content.md"
+      },
+      {
+        "id": "M94",
+        "title": "Explain recommendations without restricting agency",
+        "path": "Accessible_Conversational_Answer_Content.md"
+      },
+      {
+        "id": "M95",
+        "title": "Correct a materially wrong answer visibly",
+        "path": "Accessible_Conversational_Answer_Content.md"
+      },
+      {
+        "id": "M96",
+        "title": "Say when information or an action is unavailable",
+        "path": "Accessible_Conversational_Answer_Content.md"
+      },
+      {
+        "id": "M97",
+        "title": "Separate consequential information, decision and execution",
+        "path": "Accessible_Conversational_Answer_Content.md"
+      },
+      {
+        "id": "M98",
+        "title": "Evaluate answer understanding, accuracy and agency",
+        "path": "Accessible_Conversational_Answer_Content.md"
       }
     ],
     "test_and_research_cases": [
@@ -2361,6 +2553,171 @@
         "id": "U25",
         "title": "Repair, consequential decisions, privacy and equivalence",
         "path": "Accessible_Cognition_and_Communication_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T110",
+        "title": "Discover and change format choice",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T111",
+        "title": "Preserve equivalent facts and action opportunity",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T112",
+        "title": "Distinguish signed-language provision and live support",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T113",
+        "title": "Review signed content and actual presentation",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T114",
+        "title": "Bound AI-generated signing and recognition",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T115",
+        "title": "Distinguish Easy Read, draft and simpler answer",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T116",
+        "title": "Review Easy Read production and meaningful imagery",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T117",
+        "title": "Keep generated Easy Read draft within review boundaries",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T118",
+        "title": "Read, navigate and contribute with refreshable braille",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T119",
+        "title": "Verify specialist braille production and delivery",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T120",
+        "title": "Track review status, availability and change",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T121",
+        "title": "Direct answer with material context",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T122",
+        "title": "Shorten and expand without losing material meaning",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T123",
+        "title": "Actionable procedure and real completion",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T124",
+        "title": "Balanced comparison",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T125",
+        "title": "Conditions, exceptions and applicability",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T126",
+        "title": "Focused clarification",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T127",
+        "title": "Uncertainty and claim-level evidence",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T128",
+        "title": "Conflicting or superseded information",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T129",
+        "title": "Recommendation preserves choice",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T130",
+        "title": "Material correction and repair",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T131",
+        "title": "Unavailable information, capability and handoff",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "T132",
+        "title": "Consequential information, decision and execution",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U26",
+        "title": "Find and choose a format across the journey",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U27",
+        "title": "Signed-language information and interaction",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U28",
+        "title": "Reviewed Easy Read and current task information",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U29",
+        "title": "Braille access from information to action",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U30",
+        "title": "Format limitation, delay and alternative access",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U31",
+        "title": "Direct, shorter and conditional answer",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U32",
+        "title": "Follow a procedure and recognise completion",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U33",
+        "title": "Compare and decide without imposed preference",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U34",
+        "title": "Uncertainty, conflict and clarification",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
+      },
+      {
+        "id": "U35",
+        "title": "Correction, remedy and informed decision",
+        "path": "Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md"
       }
     ],
     "retrieval_concepts": [
@@ -2527,6 +2884,71 @@
       {
         "id": "C32",
         "title": "Channel testing, research and optimisation",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C33",
+        "title": "Meaningful choices, sequencing and reviewable references",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C34",
+        "title": "Task continuity, current context, time and memory aids",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C35",
+        "title": "Comprehension, presentation and cognitive preferences",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C36",
+        "title": "Speech and language variation and AAC",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C37",
+        "title": "Focused repair, consequential intent and communication alternatives",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C38",
+        "title": "Cognition and communication testing, research and optimisation",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C39",
+        "title": "Format choice, equivalence and sign-language communication",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C40",
+        "title": "Reviewed Easy Read and simpler conversational answers",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C41",
+        "title": "Refreshable braille, specialist production and format assurance",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C42",
+        "title": "Direct, layered, procedural and comparative answers",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C43",
+        "title": "Conditions, clarification, uncertainty and conflicting evidence",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C44",
+        "title": "Recommendations, corrections, unavailable answers and consequential decisions",
+        "path": "chatbot_RAG.md"
+      },
+      {
+        "id": "C45",
+        "title": "Alternative format and answer content testing and optimisation",
         "path": "chatbot_RAG.md"
       }
     ]

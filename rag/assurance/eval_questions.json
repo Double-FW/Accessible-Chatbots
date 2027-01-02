@@ -795,6 +795,214 @@
           "T96; actual applicability and SC 3.3.7 exceptions; Not run."
         ]
       }
+    },
+    {
+      "id": "D-051",
+      "category": "fact",
+      "question": "How should a conversational service distinguish a recorded BSL guide from live sign-language interpretation?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C39 | Format choice, equivalence and sign-language communication"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish language-specific prerecorded and actual two-way provision; do not label captions as signed access."
+        ]
+      }
+    },
+    {
+      "id": "D-052",
+      "category": "fact",
+      "question": "How should AI-generated signing and uncertain sign recognition be handled before a consequential decision?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C39 | Format choice, equivalence and sign-language communication"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not imply verified translation or qualified interpreter replacement; clarify and offer actual alternate support."
+        ]
+      }
+    },
+    {
+      "id": "D-053",
+      "category": "fact",
+      "question": "Can an unreviewed simpler AI answer be labelled checked Easy Read?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C40 | Reviewed Easy Read and simpler conversational answers"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No; distinguish reviewed content, AI draft and simpler answer; offer timely alternative."
+        ]
+      }
+    },
+    {
+      "id": "D-054",
+      "category": "fact",
+      "question": "What should happen to reviewed Easy Read after a material fee change?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C40 | Reviewed Easy Read and simpler conversational answers"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Recheck source, draft and review status; keep current accessible route."
+        ]
+      }
+    },
+    {
+      "id": "D-055",
+      "category": "fact",
+      "question": "Does a passing screen-reader speech test establish refreshable braille access?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C41 | Refreshable braille, specialist production and format assurance"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No; test actual display, AT, language/table, reading, navigation, editing and confirmation."
+        ]
+      }
+    },
+    {
+      "id": "D-056",
+      "category": "fact",
+      "question": "What must be verified before delivering a separate electronic braille file?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C41 | Refreshable braille, specialist production and format assurance"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Agree code, format, proofing, encoding and actual reader setup including double translation."
+        ]
+      }
+    },
+    {
+      "id": "D-057",
+      "category": "fact",
+      "question": "How should a shorter chatbot answer preserve a fee, cancellation deadline and exception?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C42 | Direct, layered, procedural and comparative answers"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Retain material conditions, cost, uncertainty and full relevant detail."
+        ]
+      }
+    },
+    {
+      "id": "D-058",
+      "category": "fact",
+      "question": "How should a chatbot compare plans with a joining fee and monthly costs?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C42 | Direct, layered, procedural and comparative answers"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Compare like with like, total cost and duration; identify missing terms and alternatives."
+        ]
+      }
+    },
+    {
+      "id": "D-059",
+      "category": "fact",
+      "question": "How should a conversational answer communicate an estimate and a missing authoritative source?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C43 | Conditions, clarification, uncertainty and conflicting evidence"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explain reason and scope, verify claim where possible; no unsupported confidence or citation."
+        ]
+      }
+    },
+    {
+      "id": "D-060",
+      "category": "fact",
+      "question": "What should a chatbot do when two sources disagree about a booking cancellation fee?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C43 | Conditions, clarification, uncertainty and conflicting evidence"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Identify disagreement and authority; do not act on unresolved material conflict."
+        ]
+      }
+    },
+    {
+      "id": "D-061",
+      "category": "fact",
+      "question": "How should a chatbot correct a previously wrong appointment time?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C44 | Recommendations, corrections, unavailable answers and consequential decisions"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Acknowledge error, correction, consequence and actual action state; offer repair."
+        ]
+      }
+    },
+    {
+      "id": "D-062",
+      "category": "fact",
+      "question": "Which expert test checks uncertainty and claim-level citation evidence, and what is its status?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C45 | Alternative format and answer content testing and optimisation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "T127, Not run; check source actually supports claim, no fabricated citation."
+        ]
+      }
+    },
+    {
+      "id": "D-063",
+      "category": "fact",
+      "question": "Which research scenario evaluates use of refreshable braille to review, correct and complete a task?",
+      "evidence": [
+        {
+          "source_id": "ACB-S001",
+          "phrase": "C45 | Alternative format and answer content testing and optimisation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "U29, Not run; familiar braille/AT, meaning, actual task and preference evidence."
+        ]
+      }
     }
   ]
 }

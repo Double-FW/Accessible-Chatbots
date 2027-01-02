@@ -95,3 +95,7 @@ Where the project uses messaging or standalone voice, use [channel messaging gui
 ## Cognition and communication extension
 
 Use [W3](Accessible_Cognition_and_Memory.md) (C33–C35) and [W4](Accessible_Speech_and_Language_Differences.md) (C36–C37) across relevant channels. Follow Double FW design and typography guidance; do not infer diagnoses or require disclosure. Retrieve [testing and optimisation](Accessible_Cognition_and_Communication_Testing_and_Optimisation.md) (C38). All cases Not run.
+
+## Alternative communication formats and answer content
+
+Use [W5](Accessible_Alternative_Communication_Formats.md) (C39–C41), [W6](Accessible_Conversational_Answer_Content.md) (C42–C44) and [testing and optimisation](Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md) (C45). Record actual language, format, review status, current claim evidence and decision/action status. Follow Double FW design and typography; no inferred disability, forced disclosure or fabricated test evidence.

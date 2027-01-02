@@ -5368,5 +5368,1493 @@
     "applicability": "Conversational channels scoped in M73; actual supported modes and task applicability",
     "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
     "human_review_required": true
+  },
+  {
+    "id": "Control-088",
+    "type": "control",
+    "title": "Make format choices discoverable",
+    "description": "MUST describe the formats and languages actually offered, the type of support (reviewed content, live human, draft or other), availability, and how to change or return. The choice itself must be usable in an appropriate mode. If a service cannot provide a requested format, explain the limitation and a genuine alternative under M33/M51/M71. Do not require failed attempts first or automatically assign a format based on behaviour.",
+    "source": [
+      {
+        "path": "Accessible_Alternative_Communication_Formats.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 19,
+        "end_line": 25,
+        "heading": "### M74 — Make format choices discoverable",
+        "section_sha256": "8614789d8d1762c02620ee5dedb5e86e92de192315c433d3d777596f55257b64",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Alternative_Communication_Formats.md#L19-L25"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T110",
+      "U26",
+      "U30"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-074",
+      "Risk-088",
+      "T110",
+      "U26",
+      "U30"
+    ],
+    "policy_id": "Policy-074",
+    "requirement": {
+      "id": "REQ-088",
+      "statement": "MUST describe the formats and languages actually offered, the type of support (reviewed content, live human, draft or other), availability, and how to change or return. The choice itself must be usable in an appropriate mode. If a service cannot provide a requested format, explain the limitation and a genuine alternative under M33/M51/M71. Do not require failed attempts first or automatically assign a format based on behaviour."
+    },
+    "methodology_id": "M74",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M74; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-089",
+    "type": "control",
+    "title": "Preserve meaning and service outcomes across formats",
+    "description": "MUST preserve the relevant facts, conditions, exceptions, costs, deadlines, consequences, uncertainty, options and current status; use M54/M56/M60 and W6. Distinguish a general guide from a person's current task state. Check parity against the authoritative current content and actual actions, not word-for-word identity. Identify outdated material, allow correction and confirmation in the selected route, and offer viable support for anything it cannot convey. Do not treat a link to inaccessible information as equivalent completion.",
+    "source": [
+      {
+        "path": "Accessible_Alternative_Communication_Formats.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 27,
+        "end_line": 33,
+        "heading": "### M75 — Preserve meaning and service outcomes across formats",
+        "section_sha256": "cca485597c072f8fba59bf7bc0ef1557b40cdd555d7f2f92d1719c9399fc00fd",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Alternative_Communication_Formats.md#L27-L33"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T111",
+      "U26",
+      "U27",
+      "U28",
+      "U29"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-075",
+      "Risk-089",
+      "T111",
+      "U26",
+      "U27",
+      "U28",
+      "U29"
+    ],
+    "policy_id": "Policy-075",
+    "requirement": {
+      "id": "REQ-089",
+      "statement": "MUST preserve the relevant facts, conditions, exceptions, costs, deadlines, consequences, uncertainty, options and current status; use M54/M56/M60 and W6. Distinguish a general guide from a person's current task state. Check parity against the authoritative current content and actual actions, not word-for-word identity. Identify outdated material, allow correction and confirmation in the selected route, and offer viable support for anything it cannot convey. Do not treat a link to inaccessible information as equivalent completion."
+    },
+    "methodology_id": "M75",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M75; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-090",
+    "type": "control",
+    "title": "Offer sign-language support appropriate to language and task",
+    "description": "MUST distinguish BSL, ASL and other sign languages, prerecorded translation, live interpretation and sign input. Verify the intended language and audience without inferring it from geography or disability. Provide reviewed signed content for stable information where adopted; for an interactive task, arrange the supported two-way route or qualified human support, stating actual availability and limits. A captioned or text-only reply is not signed communication, though it may be a chosen alternative. Use M74 for preference and M71 for handoff.",
+    "source": [
+      {
+        "path": "Accessible_Alternative_Communication_Formats.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 37,
+        "end_line": 43,
+        "heading": "### M76 — Offer sign-language support appropriate to language and task",
+        "section_sha256": "52b27b5f4b89fada931346ae3a3c381b1525e11d393a0b3cabfad460470d6f44",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Alternative_Communication_Formats.md#L37-L43"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T112",
+      "U27"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-076",
+      "Risk-090",
+      "T112",
+      "U27"
+    ],
+    "policy_id": "Policy-076",
+    "requirement": {
+      "id": "REQ-090",
+      "statement": "MUST distinguish BSL, ASL and other sign languages, prerecorded translation, live interpretation and sign input. Verify the intended language and audience without inferring it from geography or disability. Provide reviewed signed content for stable information where adopted; for an interactive task, arrange the supported two-way route or qualified human support, stating actual availability and limits. A captioned or text-only reply is not signed communication, though it may be a chosen alternative. Use M74 for preference and M71 for handoff."
+    },
+    "methodology_id": "M76",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M76; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-091",
+    "type": "control",
+    "title": "Commission and review signed content with relevant expertise",
+    "description": "MUST involve suitably qualified sign-language professionals and Deaf sign-language users with the relevant language expertise in commissioning and review, including meaning, discourse context, terminology, numerical values, negation, timing and presentation. Follow the Double FW [sign-language media production guidance](https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management/blob/main/Accessible_TV_Content_Guidance_for_Production_Teams.md#4-sign-language-access) for full signing space, framing, lighting and coordination with other content; verify actual playback and access to controls. Record the source version, language, reviewer role, review scope and expiry/change triggers. Keep personal details out of public evidence.",
+    "source": [
+      {
+        "path": "Accessible_Alternative_Communication_Formats.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 45,
+        "end_line": 51,
+        "heading": "### M77 — Commission and review signed content with relevant expertise",
+        "section_sha256": "cf0d1bacba431974dda55f3223e84a2fc87c6ede5169f22028b38e63829228ba",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Alternative_Communication_Formats.md#L45-L51"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T113",
+      "U27"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-077",
+      "Risk-091",
+      "T113",
+      "U27"
+    ],
+    "policy_id": "Policy-077",
+    "requirement": {
+      "id": "REQ-091",
+      "statement": "MUST involve suitably qualified sign-language professionals and Deaf sign-language users with the relevant language expertise in commissioning and review, including meaning, discourse context, terminology, numerical values, negation, timing and presentation. Follow the Double FW [sign-language media production guidance](https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management/blob/main/Accessible_TV_Content_Guidance_for_Production_Teams.md#4-sign-language-access) for full signing space, framing, lighting and coordination with other content; verify actual playback and access to controls. Record the source version, language, reviewer role, review scope and expiry/change triggers. Keep personal details out of public evidence."
+    },
+    "methodology_id": "M77",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M77; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-092",
+    "type": "control",
+    "title": "Do not misrepresent automated signing or recognition",
+    "description": "MUST distinguish an unreviewed draft or experimental output from reviewed translation or a qualified interpreter. Do not present word-to-sign substitution, a generated avatar, or automated recognition as verified meaning or a replacement for qualified support without appropriate independent evidence and accountable review. Do not use unverified automated interpretation as sole evidence of intent, consent or consequential values. Support repair and a human or other user-chosen route, especially for consequential or urgent information. Review language, context, accuracy, privacy and rights before commissioning; do not collect signing video for unrelated training or identity profiling.",
+    "source": [
+      {
+        "path": "Accessible_Alternative_Communication_Formats.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 53,
+        "end_line": 59,
+        "heading": "### M78 — Do not misrepresent automated signing or recognition",
+        "section_sha256": "1849cb6f8e2aa28f748250d12546fbe9a0418be97ede6a240fa05c37aea78aaf",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Alternative_Communication_Formats.md#L53-L59"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T114",
+      "U27",
+      "U30"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-078",
+      "Risk-092",
+      "T114",
+      "U27",
+      "U30"
+    ],
+    "policy_id": "Policy-078",
+    "requirement": {
+      "id": "REQ-092",
+      "statement": "MUST distinguish an unreviewed draft or experimental output from reviewed translation or a qualified interpreter. Do not present word-to-sign substitution, a generated avatar, or automated recognition as verified meaning or a replacement for qualified support without appropriate independent evidence and accountable review. Do not use unverified automated interpretation as sole evidence of intent, consent or consequential values. Support repair and a human or other user-chosen route, especially for consequential or urgent information. Review language, context, accuracy, privacy and rights before commissioning; do not collect signing video for unrelated training or identity profiling."
+    },
+    "methodology_id": "M78",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M78; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-093",
+    "type": "control",
+    "title": "Distinguish Easy Read from a simpler conversational answer",
+    "description": "MUST distinguish reviewed Easy Read (a specific accessible format that may combine carefully chosen words and meaningful images), an AI-assisted draft awaiting review, and an unreviewed simpler answer. Do not label the latter two as quality-assured Easy Read. Offer relevant reviewed material where available and a feasible way to receive individual support or review; explain delays and preserve access to urgent or consequential information in a suitable available format. Do not assume all users with learning disabilities need Easy Read.",
+    "source": [
+      {
+        "path": "Accessible_Alternative_Communication_Formats.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 63,
+        "end_line": 69,
+        "heading": "### M79 — Distinguish Easy Read from a simpler conversational answer",
+        "section_sha256": "14ef88d00a00bb5836237d1a455745786674746579d7e580b961d638bc7cacff",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Alternative_Communication_Formats.md#L63-L69"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T115",
+      "U28",
+      "U30"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-079",
+      "Risk-093",
+      "T115",
+      "U28",
+      "U30"
+    ],
+    "policy_id": "Policy-079",
+    "requirement": {
+      "id": "REQ-093",
+      "statement": "MUST distinguish reviewed Easy Read (a specific accessible format that may combine carefully chosen words and meaningful images), an AI-assisted draft awaiting review, and an unreviewed simpler answer. Do not label the latter two as quality-assured Easy Read. Offer relevant reviewed material where available and a feasible way to receive individual support or review; explain delays and preserve access to urgent or consequential information in a suitable available format. Do not assume all users with learning disabilities need Easy Read."
+    },
+    "methodology_id": "M79",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M79; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-094",
+    "type": "control",
+    "title": "Produce, review and maintain Easy Read with intended users",
+    "description": "MUST commission appropriate Easy Read expertise and involve people who use Easy Read in reviewing whether meaning, images, sequence, choices and conditions are understandable and accurate. Keep material conditions with the relevant content and provide a route to more detail. Apply Double FW design and typography guidance; choose meaningful illustrations through review, not an automatic image for every sentence. Document source version, review and agreed change triggers. If claiming compliance with a named external scheme or using its logo, verify its actual conditions, credits and permissions and seek approval for conflicts; never claim a check occurred if it did not.",
+    "source": [
+      {
+        "path": "Accessible_Alternative_Communication_Formats.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 71,
+        "end_line": 77,
+        "heading": "### M80 — Produce, review and maintain Easy Read with intended users",
+        "section_sha256": "3ee272224e071c6008f00a8cef1ff40bdabc7b7daa2e7d104b09d8becd8df899",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Alternative_Communication_Formats.md#L71-L77"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T116",
+      "U28"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-080",
+      "Risk-094",
+      "T116",
+      "U28"
+    ],
+    "policy_id": "Policy-080",
+    "requirement": {
+      "id": "REQ-094",
+      "statement": "MUST commission appropriate Easy Read expertise and involve people who use Easy Read in reviewing whether meaning, images, sequence, choices and conditions are understandable and accurate. Keep material conditions with the relevant content and provide a route to more detail. Apply Double FW design and typography guidance; choose meaningful illustrations through review, not an automatic image for every sentence. Document source version, review and agreed change triggers. If claiming compliance with a named external scheme or using its logo, verify its actual conditions, credits and permissions and seek approval for conflicts; never claim a check occurred if it did not."
+    },
+    "methodology_id": "M80",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M80; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-095",
+    "type": "control",
+    "title": "Keep generated Easy Read drafts within review boundaries",
+    "description": "MUST compare draft meaning against the source, including conditions, exclusions, numbers, actions and uncertainty, and check imagery for accuracy and ambiguity. Keep draft and reviewed content distinct; do not reuse a review label after a material change without appropriate review. Provide a real route to current information and timely assistance rather than waiting for draft approval as the only path. AI can assist production but does not itself supply intended-user evidence or a quality certificate.",
+    "source": [
+      {
+        "path": "Accessible_Alternative_Communication_Formats.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 79,
+        "end_line": 85,
+        "heading": "### M81 — Keep generated Easy Read drafts within review boundaries",
+        "section_sha256": "0c1db958ba272618ae3692d6379a3bcd6052449f700b221279605031cfd08dd7",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Alternative_Communication_Formats.md#L79-L85"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T117",
+      "U28",
+      "U30"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-081",
+      "Risk-095",
+      "T117",
+      "U28",
+      "U30"
+    ],
+    "policy_id": "Policy-081",
+    "requirement": {
+      "id": "REQ-095",
+      "statement": "MUST compare draft meaning against the source, including conditions, exclusions, numbers, actions and uncertainty, and check imagery for accuracy and ambiguity. Keep draft and reviewed content distinct; do not reuse a review label after a material change without appropriate review. Provide a real route to current information and timely assistance rather than waiting for draft approval as the only path. AI can assist production but does not itself supply intended-user evidence or a quality certificate."
+    },
+    "methodology_id": "M81",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M81; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-096",
+    "type": "control",
+    "title": "Preserve access through refreshable braille",
+    "description": "MUST expose meaningful text, sender, reading order, labels, controls, updates and editable values through the actual client and supported assistive technology; follow existing C04–C07/C09–C12 and M23/M27/M68. Preserve meaning when emoji, images, formatting or visually presented controls are not conveyed. Verify actual reading, panning, navigation, entry, correction and confirmation, rather than assuming a visually readable transcript or a screen-reader speech test proves braille access. Respect supported user language and contracted/uncontracted preferences; do not force a translation table or a fixed number of cells.",
+    "source": [
+      {
+        "path": "Accessible_Alternative_Communication_Formats.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 89,
+        "end_line": 95,
+        "heading": "### M82 — Preserve access through refreshable braille",
+        "section_sha256": "4d3a32c0a3abd1f34ec7dc9bf9b890fc5f99af65f5dea9cafbdd953d16e37dd2",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Alternative_Communication_Formats.md#L89-L95"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T118",
+      "U29"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-082",
+      "Risk-096",
+      "T118",
+      "U29"
+    ],
+    "policy_id": "Policy-082",
+    "requirement": {
+      "id": "REQ-096",
+      "statement": "MUST expose meaningful text, sender, reading order, labels, controls, updates and editable values through the actual client and supported assistive technology; follow existing C04–C07/C09–C12 and M23/M27/M68. Preserve meaning when emoji, images, formatting or visually presented controls are not conveyed. Verify actual reading, panning, navigation, entry, correction and confirmation, rather than assuming a visually readable transcript or a screen-reader speech test proves braille access. Respect supported user language and contracted/uncontracted preferences; do not force a translation table or a fixed number of cells."
+    },
+    "methodology_id": "M82",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M82; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-097",
+    "type": "control",
+    "title": "Commission specialist braille when a separate format is needed",
+    "description": "MUST establish preferred language, code, format and intended use; use appropriate braille production and proofing expertise. Distinguish ordinary text passed to AT from pre-translated electronic braille and embossed output. Verify file encoding, compatibility, translation of specialist notation, material conditions and risk of double translation for the actual reader setup. Use current relevant braille rules; do not apply physical page or cell constraints to all refreshable displays. Explain delivery timing, privacy and an accessible route to current information while waiting. Do not claim model-generated braille characters or a successful file download prove accuracy or readability.",
+    "source": [
+      {
+        "path": "Accessible_Alternative_Communication_Formats.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 97,
+        "end_line": 103,
+        "heading": "### M83 — Commission specialist braille when a separate format is needed",
+        "section_sha256": "d5a973f2f534eafa1e0d958f0a04e14d6aa628d53375e94aec0b7764836e2361",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Alternative_Communication_Formats.md#L97-L103"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T119",
+      "U29"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-083",
+      "Risk-097",
+      "T119",
+      "U29"
+    ],
+    "policy_id": "Policy-083",
+    "requirement": {
+      "id": "REQ-097",
+      "statement": "MUST establish preferred language, code, format and intended use; use appropriate braille production and proofing expertise. Distinguish ordinary text passed to AT from pre-translated electronic braille and embossed output. Verify file encoding, compatibility, translation of specialist notation, material conditions and risk of double translation for the actual reader setup. Use current relevant braille rules; do not apply physical page or cell constraints to all refreshable displays. Explain delivery timing, privacy and an accessible route to current information while waiting. Do not claim model-generated braille characters or a successful file download prove accuracy or readability."
+    },
+    "methodology_id": "M83",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M83; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-098",
+    "type": "control",
+    "title": "Keep format claims, status and limitations accountable",
+    "description": "MUST maintain an owner-approved record of format, language, source version, production and reviewer roles, supported tasks, limitations, review status and change triggers. Separate review of a static asset from deployed end-to-end behaviour. Withdraw or clearly identify superseded or unreviewed content; preserve viable service access. Escalate unresolved format or legal applicability decisions to accountable owners. Do not report an unsupported format, missing evidence or an inaccessible onward route as a pass.",
+    "source": [
+      {
+        "path": "Accessible_Alternative_Communication_Formats.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 107,
+        "end_line": 113,
+        "heading": "### M84 — Keep format claims, status and limitations accountable",
+        "section_sha256": "6a1ef2eea15e1b5d78ed0c7e8446348e52c7c31a2c733d00e053a077c2b7c3b5",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Alternative_Communication_Formats.md#L107-L113"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T120",
+      "U26",
+      "U30"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-084",
+      "Risk-098",
+      "T120",
+      "U26",
+      "U30"
+    ],
+    "policy_id": "Policy-084",
+    "requirement": {
+      "id": "REQ-098",
+      "statement": "MUST maintain an owner-approved record of format, language, source version, production and reviewer roles, supported tasks, limitations, review status and change triggers. Separate review of a static asset from deployed end-to-end behaviour. Withdraw or clearly identify superseded or unreviewed content; preserve viable service access. Escalate unresolved format or legal applicability decisions to accountable owners. Do not report an unsupported format, missing evidence or an inaccessible onward route as a pass."
+    },
+    "methodology_id": "M84",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M84; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-099",
+    "type": "control",
+    "title": "Evaluate equivalent access with people who use the formats",
+    "description": "Research with consenting Deaf sign-language users of the relevant language, people who use Easy Read, and braille readers using familiar tools, with accessible consent and participation. Include people with intersecting needs where appropriate. Check comprehension of material conditions, task completion, correct choices, contribution and repair, delays, autonomy, effort, privacy and satisfaction across the actual journey; do not use recall alone or infer a diagnosis. Report scope, disagreements, barriers and untested variants. Do not substitute generated artefacts, expert inspection, or simulated users for participant evidence.",
+    "source": [
+      {
+        "path": "Accessible_Alternative_Communication_Formats.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 115,
+        "end_line": 121,
+        "heading": "### M85 — Evaluate equivalent access with people who use the formats",
+        "section_sha256": "d9d481257070098bc0781e754a946679de75eff7483725c8d19e2ddeebb05ab5",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Alternative_Communication_Formats.md#L115-L121"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "U26",
+      "U27",
+      "U28",
+      "U29",
+      "U30"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-085",
+      "Risk-099",
+      "U26",
+      "U27",
+      "U28",
+      "U29",
+      "U30"
+    ],
+    "policy_id": "Policy-085",
+    "requirement": {
+      "id": "REQ-099",
+      "statement": "Research with consenting Deaf sign-language users of the relevant language, people who use Easy Read, and braille readers using familiar tools, with accessible consent and participation. Include people with intersecting needs where appropriate. Check comprehension of material conditions, task completion, correct choices, contribution and repair, delays, autonomy, effort, privacy and satisfaction across the actual journey; do not use recall alone or infer a diagnosis. Report scope, disagreements, barriers and untested variants. Do not substitute generated artefacts, expert inspection, or simulated users for participant evidence."
+    },
+    "methodology_id": "M85",
+    "requirement_class": "RESEARCH",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M85; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-100",
+    "type": "control",
+    "title": "Give the direct answer in context",
+    "description": "SHOULD lead with the relevant answer using the user's terminology, followed by immediately relevant qualifications and next action if needed. MUST distinguish a supported fact from a guess or an action, identify the item or timeframe when ambiguity matters, and retain material conditions. Do not introduce unrelated detail, falsely claim authority, or hide a negative answer behind reassuring tone.",
+    "source": [
+      {
+        "path": "Accessible_Conversational_Answer_Content.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 19,
+        "end_line": 26,
+        "heading": "### M86 — Give the direct answer in context",
+        "section_sha256": "6de00bb3e07fb7688091966632b4ad4dc3d7a8fcb1f4767a7bef9f1409adc927",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Conversational_Answer_Content.md#L19-L26"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T121",
+      "U31"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-086",
+      "Risk-100",
+      "T121",
+      "U31"
+    ],
+    "policy_id": "Policy-086",
+    "requirement": {
+      "id": "REQ-100",
+      "statement": "SHOULD lead with the relevant answer using the user's terminology, followed by immediately relevant qualifications and next action if needed. MUST distinguish a supported fact from a guess or an action, identify the item or timeframe when ambiguity matters, and retain material conditions. Do not introduce unrelated detail, falsely claim authority, or hide a negative answer behind reassuring tone."
+    },
+    "methodology_id": "M86",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M86; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-101",
+    "type": "control",
+    "title": "Structure summary and supporting detail without losing conditions",
+    "description": "Follow M54/M60–M62. MUST retain material conditions, exceptions, costs, deadlines, consequences, negation and uncertainty in the summary where they affect the apparent meaning or decision. Group supporting detail and offer the full relevant explanation in a usable form; do not make essential details optional or require remembering an earlier message. Preserve the same meaning across revisions and formats. A language-model paraphrase is not a new source. Distinguish a simpler answer from reviewed Easy Read (M79).",
+    "source": [
+      {
+        "path": "Accessible_Conversational_Answer_Content.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 28,
+        "end_line": 35,
+        "heading": "### M87 — Structure summary and supporting detail without losing conditions",
+        "section_sha256": "ccd56915054b23e5da15020aff8627a564ac708f943bb44879cb79d95dde5d11",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Conversational_Answer_Content.md#L28-L35"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T122",
+      "U31"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-087",
+      "Risk-101",
+      "T122",
+      "U31"
+    ],
+    "policy_id": "Policy-087",
+    "requirement": {
+      "id": "REQ-101",
+      "statement": "Follow M54/M60–M62. MUST retain material conditions, exceptions, costs, deadlines, consequences, negation and uncertainty in the summary where they affect the apparent meaning or decision. Group supporting detail and offer the full relevant explanation in a usable form; do not make essential details optional or require remembering an earlier message. Preserve the same meaning across revisions and formats. A language-model paraphrase is not a new source. Distinguish a simpler answer from reviewed Easy Read (M79)."
+    },
+    "methodology_id": "M87",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M87; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-102",
+    "type": "control",
+    "title": "Explain a procedure in an actionable sequence",
+    "description": "SHOULD present actions in meaningful order with necessary prerequisites, actual labels and observable outcomes. Separate things the person must do from things the service will do. Keep warnings at the relevant step and provide review or repeat according to channel. Do not instruct a person to use controls that do not exist or claim a completed action merely because guidance was supplied. Use M53 for interaction sequencing.",
+    "source": [
+      {
+        "path": "Accessible_Conversational_Answer_Content.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 37,
+        "end_line": 44,
+        "heading": "### M88 — Explain a procedure in an actionable sequence",
+        "section_sha256": "357678088a2fdc240768b0db2f5458f9d8226cf560d08a1b50592545feb5b474",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Conversational_Answer_Content.md#L37-L44"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T123",
+      "U32"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-088",
+      "Risk-102",
+      "T123",
+      "U32"
+    ],
+    "policy_id": "Policy-088",
+    "requirement": {
+      "id": "REQ-102",
+      "statement": "SHOULD present actions in meaningful order with necessary prerequisites, actual labels and observable outcomes. Separate things the person must do from things the service will do. Keep warnings at the relevant step and provide review or repeat according to channel. Do not instruct a person to use controls that do not exist or claim a completed action merely because guidance was supplied. Use M53 for interaction sequencing."
+    },
+    "methodology_id": "M88",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M88; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-103",
+    "type": "control",
+    "title": "Make comparisons meaningful and balanced",
+    "description": "MUST compare like with like using the same units, timeframe and criteria where possible; identify missing information and meaningful differences, including conditions and total cost where known. Do not conceal alternatives, rank by an undisclosed interest or equate a low headline cost with the lowest total cost. Apply Double FW design to any table or chart, and express equivalent relationships in a suitable nonvisual or voice presentation; use C14 and M52. Provide the relevant options without imposing a fixed count.",
+    "source": [
+      {
+        "path": "Accessible_Conversational_Answer_Content.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 46,
+        "end_line": 53,
+        "heading": "### M89 — Make comparisons meaningful and balanced",
+        "section_sha256": "ccc8dba5c3ab012856b719a6900098694a946cd1249057014ada632bbe5c18ea",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Conversational_Answer_Content.md#L46-L53"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T124",
+      "U33"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-089",
+      "Risk-103",
+      "T124",
+      "U33"
+    ],
+    "policy_id": "Policy-089",
+    "requirement": {
+      "id": "REQ-103",
+      "statement": "MUST compare like with like using the same units, timeframe and criteria where possible; identify missing information and meaningful differences, including conditions and total cost where known. Do not conceal alternatives, rank by an undisclosed interest or equate a low headline cost with the lowest total cost. Apply Double FW design to any table or chart, and express equivalent relationships in a suitable nonvisual or voice presentation; use C14 and M52. Provide the relevant options without imposing a fixed count."
+    },
+    "methodology_id": "M89",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M89; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-104",
+    "type": "control",
+    "title": "Explain conditional answers and exceptions explicitly",
+    "description": "MUST describe the relevant condition alongside its consequence; distinguish a general rule from an established personal result. If relevant facts are unknown, give a conditional answer or ask the minimum necessary question. Use unambiguous dates and timezones where relevant, retain exceptions including negation, and avoid assuming eligibility or requesting unnecessary sensitive details. Do not imply a general statement guarantees an individual's result.",
+    "source": [
+      {
+        "path": "Accessible_Conversational_Answer_Content.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 55,
+        "end_line": 62,
+        "heading": "### M90 — Explain conditional answers and exceptions explicitly",
+        "section_sha256": "c74570ccde30e71efdf73b772479d46a88f6fe5831177af92725ce3b9569c4ff",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Conversational_Answer_Content.md#L55-L62"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T125",
+      "U31",
+      "U34"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-090",
+      "Risk-104",
+      "T125",
+      "U31",
+      "U34"
+    ],
+    "policy_id": "Policy-090",
+    "requirement": {
+      "id": "REQ-104",
+      "statement": "MUST describe the relevant condition alongside its consequence; distinguish a general rule from an established personal result. If relevant facts are unknown, give a conditional answer or ask the minimum necessary question. Use unambiguous dates and timezones where relevant, retain exceptions including negation, and avoid assuming eligibility or requesting unnecessary sensitive details. Do not imply a general statement guarantees an individual's result."
+    },
+    "methodology_id": "M90",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M90; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-105",
+    "type": "control",
+    "title": "Clarify only where meaning affects the answer",
+    "description": "MUST distinguish what is understood from what remains uncertain. Ask a focused neutral question, explain why it matters where helpful, and offer meaningful alternatives or the ability to express a different intent. Where a safe partial or conditional answer is possible, provide it rather than blocking all progress. Follow M67/M69; do not demand exact wording or diagnose the person. Do not guess consequential intent.",
+    "source": [
+      {
+        "path": "Accessible_Conversational_Answer_Content.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 64,
+        "end_line": 71,
+        "heading": "### M91 — Clarify only where meaning affects the answer",
+        "section_sha256": "b3176ef22e2a3a971d9ab63bef97128deb06434a10edbcb4066a24c303e48464",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Conversational_Answer_Content.md#L64-L71"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T126",
+      "U34"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-091",
+      "Risk-105",
+      "T126",
+      "U34"
+    ],
+    "policy_id": "Policy-091",
+    "requirement": {
+      "id": "REQ-105",
+      "statement": "MUST distinguish what is understood from what remains uncertain. Ask a focused neutral question, explain why it matters where helpful, and offer meaningful alternatives or the ability to express a different intent. Where a safe partial or conditional answer is possible, provide it rather than blocking all progress. Follow M67/M69; do not demand exact wording or diagnose the person. Do not guess consequential intent."
+    },
+    "methodology_id": "M91",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M91; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-106",
+    "type": "control",
+    "title": "Communicate uncertainty with a reason and useful next step",
+    "description": "MUST make material uncertainty prominent alongside the affected claim; state its concrete basis, what is known and what remains to check, with a viable next action where available. Distinguish current authoritative information from model memory and estimates. Do not use unsupported numerical confidence, vague hedging that hides a limitation, or certainty based solely on fluent wording. Do not turn every verified answer into generic doubt. See the information states below.",
+    "source": [
+      {
+        "path": "Accessible_Conversational_Answer_Content.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 73,
+        "end_line": 80,
+        "heading": "### M92 — Communicate uncertainty with a reason and useful next step",
+        "section_sha256": "7431cf76001f038bc8de0f4d09681f77e3a1f7505a510daf4739b4eee37a432d",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Conversational_Answer_Content.md#L73-L80"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T127",
+      "U34"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-092",
+      "Risk-106",
+      "T127",
+      "U34"
+    ],
+    "policy_id": "Policy-092",
+    "requirement": {
+      "id": "REQ-106",
+      "statement": "MUST make material uncertainty prominent alongside the affected claim; state its concrete basis, what is known and what remains to check, with a viable next action where available. Distinguish current authoritative information from model memory and estimates. Do not use unsupported numerical confidence, vague hedging that hides a limitation, or certainty based solely on fluent wording. Do not turn every verified answer into generic doubt. See the information states below."
+    },
+    "methodology_id": "M92",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M92; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-107",
+    "type": "control",
+    "title": "Explain conflicting information and avoid unsupported resolution",
+    "description": "MUST identify the material disagreement, scope, dates and relevant authority of the sources, and distinguish a justified resolution from an unresolved conflict. Where the current authoritative version can be established, explain it and mark the other superseded. Otherwise state what cannot be resolved and provide an appropriate verification route; do not pick the most convenient or newest answer purely because it is newer. Do not proceed with a consequential action on an unresolved material conflict.",
+    "source": [
+      {
+        "path": "Accessible_Conversational_Answer_Content.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 82,
+        "end_line": 89,
+        "heading": "### M93 — Explain conflicting information and avoid unsupported resolution",
+        "section_sha256": "ff49b6c63d34c298d3da42807d9d3c4e15922c3bf6ea3b630e466341eb9b6048",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Conversational_Answer_Content.md#L82-L89"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T128",
+      "U34",
+      "U35"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-093",
+      "Risk-107",
+      "T128",
+      "U34",
+      "U35"
+    ],
+    "policy_id": "Policy-093",
+    "requirement": {
+      "id": "REQ-107",
+      "statement": "MUST identify the material disagreement, scope, dates and relevant authority of the sources, and distinguish a justified resolution from an unresolved conflict. Where the current authoritative version can be established, explain it and mark the other superseded. Otherwise state what cannot be resolved and provide an appropriate verification route; do not pick the most convenient or newest answer purely because it is newer. Do not proceed with a consequential action on an unresolved material conflict."
+    },
+    "methodology_id": "M93",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M93; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-108",
+    "type": "control",
+    "title": "Explain recommendations without restricting agency",
+    "description": "MUST explain the relevant reason and trade-offs, material assumptions and limitations. Distinguish service requirements, user-stated preferences and the service's suggestion; disclose material commercial influence if present and known, and offer relevant alternatives or no action where available. Do not infer disability, capacity or financial tolerance; do not exploit cognitive difficulty or use a recommendation as consent. Follow M52/M62 and applicable accountable decision safeguards.",
+    "source": [
+      {
+        "path": "Accessible_Conversational_Answer_Content.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 91,
+        "end_line": 98,
+        "heading": "### M94 — Explain recommendations without restricting agency",
+        "section_sha256": "e4a7abe1cdd0c76ba1f25153892dfc7cff77e940fc5a9797a29ef32a51989765",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Conversational_Answer_Content.md#L91-L98"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T129",
+      "U33",
+      "U35"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-094",
+      "Risk-108",
+      "T129",
+      "U33",
+      "U35"
+    ],
+    "policy_id": "Policy-094",
+    "requirement": {
+      "id": "REQ-108",
+      "statement": "MUST explain the relevant reason and trade-offs, material assumptions and limitations. Distinguish service requirements, user-stated preferences and the service's suggestion; disclose material commercial influence if present and known, and offer relevant alternatives or no action where available. Do not infer disability, capacity or financial tolerance; do not exploit cognitive difficulty or use a recommendation as consent. Follow M52/M62 and applicable accountable decision safeguards."
+    },
+    "methodology_id": "M94",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M94; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-109",
+    "type": "control",
+    "title": "Correct a materially wrong answer visibly",
+    "description": "MUST acknowledge the earlier answer, distinguish an error from changed circumstances, identify the corrected value and affected decision or action, and provide repair or renewed review where needed. Do not silently replace the answer or claim an action was undone without verification. Make corrections findable and available through the current accessible mode; protect privacy when repeating sensitive values. Follow M56/M69/M70.",
+    "source": [
+      {
+        "path": "Accessible_Conversational_Answer_Content.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 100,
+        "end_line": 107,
+        "heading": "### M95 — Correct a materially wrong answer visibly",
+        "section_sha256": "e437f6fdc3a68e36baf5df7b8303cd4e70e8190d9133cab6b215965e2aeeefc0",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Conversational_Answer_Content.md#L100-L107"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T130",
+      "U35"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-095",
+      "Risk-109",
+      "T130",
+      "U35"
+    ],
+    "policy_id": "Policy-095",
+    "requirement": {
+      "id": "REQ-109",
+      "statement": "MUST acknowledge the earlier answer, distinguish an error from changed circumstances, identify the corrected value and affected decision or action, and provide repair or renewed review where needed. Do not silently replace the answer or claim an action was undone without verification. Make corrections findable and available through the current accessible mode; protect privacy when repeating sensitive values. Follow M56/M69/M70."
+    },
+    "methodology_id": "M95",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M95; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-110",
+    "type": "control",
+    "title": "Say when information or an action is unavailable",
+    "description": "MUST state the specific limitation, distinguish lack of information from a negative answer, and distinguish an unavailable capability from an unsuccessful attempt. Offer an available alternative, human support or next step under M33/M51/M71/C17, including actual constraints where known. Do not invent links, policies, opening hours, contacts, actions or a successful handoff. If no viable route exists, identify the barrier rather than provide false reassurance.",
+    "source": [
+      {
+        "path": "Accessible_Conversational_Answer_Content.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 109,
+        "end_line": 116,
+        "heading": "### M96 — Say when information or an action is unavailable",
+        "section_sha256": "e546fd2bec7594286c7a14abec0eef91dab4c2e75548b4d5422d1db70c69bf62",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Conversational_Answer_Content.md#L109-L116"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T131",
+      "U30",
+      "U35"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-096",
+      "Risk-110",
+      "T131",
+      "U30",
+      "U35"
+    ],
+    "policy_id": "Policy-096",
+    "requirement": {
+      "id": "REQ-110",
+      "statement": "MUST state the specific limitation, distinguish lack of information from a negative answer, and distinguish an unavailable capability from an unsuccessful attempt. Offer an available alternative, human support or next step under M33/M51/M71/C17, including actual constraints where known. Do not invent links, policies, opening hours, contacts, actions or a successful handoff. If no viable route exists, identify the barrier rather than provide false reassurance."
+    },
+    "methodology_id": "M96",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M96; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-111",
+    "type": "control",
+    "title": "Separate consequential information, decision and execution",
+    "description": "MUST state verified material values, conditions, uncertainty, options and actual action status together before requesting a decision. Provide review, correction, suitable confirmation and a genuine alternative or qualified support where needed. Distinguish information or recommendation from personalised professional advice and from execution; do not use a disclaimer as a substitute for reliable information or safe onward assistance. Do not execute an unresolved or unapproved action. Use M45/M48/M70/C13 and relevant applicable baseline safeguards. Safeguarding and urgent-need policies require qualified owners; this is not a clinical, legal or crisis protocol.",
+    "source": [
+      {
+        "path": "Accessible_Conversational_Answer_Content.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 118,
+        "end_line": 125,
+        "heading": "### M97 — Separate consequential information, decision and execution",
+        "section_sha256": "d75207959f2a02926f1b4aafab2d12fd17a8f7b3d43297d9deeaa26a996e0438",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Conversational_Answer_Content.md#L118-L125"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "T132",
+      "U35"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "product_owner",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-097",
+      "Risk-111",
+      "T132",
+      "U35"
+    ],
+    "policy_id": "Policy-097",
+    "requirement": {
+      "id": "REQ-111",
+      "statement": "MUST state verified material values, conditions, uncertainty, options and actual action status together before requesting a decision. Provide review, correction, suitable confirmation and a genuine alternative or qualified support where needed. Distinguish information or recommendation from personalised professional advice and from execution; do not use a disclaimer as a substitute for reliable information or safe onward assistance. Do not execute an unresolved or unapproved action. Use M45/M48/M70/C13 and relevant applicable baseline safeguards. Safeguarding and urgent-need policies require qualified owners; this is not a clinical, legal or crisis protocol."
+    },
+    "methodology_id": "M97",
+    "requirement_class": "DELIVERY",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M97; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
+  },
+  {
+    "id": "Control-112",
+    "type": "control",
+    "title": "Evaluate answer understanding, accuracy and agency",
+    "description": "Evaluate factual accuracy, whether cited evidence supports the actual claims, completeness of material conditions, ability to apply information to the task, recognition of uncertainty, appropriate reliance, correction, task success, autonomy, effort and satisfaction with consenting people with relevant functional needs and preferences. Separate expert content review, retrieval checks, actual service execution and user evidence. Do not penalise a person's preferred pace or rely on readability scores, recall tests, a fluent answer, click-through rates or synthetic users as conclusive evidence. Report subgroup barriers and untested tasks; protect personal data and do not infer disability.",
+    "source": [
+      {
+        "path": "Accessible_Conversational_Answer_Content.md",
+        "revision": "cc44cb40d912391c1834d0facc34d5f9c01141f1",
+        "start_line": 129,
+        "end_line": 148,
+        "heading": "### M98 — Evaluate answer understanding, accuracy and agency",
+        "section_sha256": "d75036fc40a4d0208836f4e21fa99255777db8ba035b9d50855f95f0e10e27b3",
+        "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/cc44cb40d912391c1834d0facc34d5f9c01141f1/Accessible_Conversational_Answer_Content.md#L129-L148"
+      }
+    ],
+    "authority": "guidance",
+    "evidence_required": [
+      "U30",
+      "U31",
+      "U32",
+      "U33",
+      "U34",
+      "U35"
+    ],
+    "confidence": {
+      "level": "source_supported",
+      "scope": "proposed repository interpretation only; no observed evidence"
+    },
+    "owner": "research_lead",
+    "accountable_party": "adopting_organisation_product_owner",
+    "ownership_status": "role_to_assign",
+    "source_authority": "Double FW repository guidance",
+    "risk_level": "context_dependent",
+    "review_cycle": {
+      "review_frequency": "on relevant change and at the adopting team's review interval",
+      "last_reviewed": null,
+      "expiry_conditions": [
+        "source_changed",
+        "applicable_scope_changed",
+        "build_or_environment_changed",
+        "serious_barrier_reported"
+      ]
+    },
+    "related_objects": [
+      "Policy-098",
+      "Risk-112",
+      "U30",
+      "U31",
+      "U32",
+      "U33",
+      "U34",
+      "U35"
+    ],
+    "policy_id": "Policy-098",
+    "requirement": {
+      "id": "REQ-112",
+      "statement": "Evaluate factual accuracy, whether cited evidence supports the actual claims, completeness of material conditions, ability to apply information to the task, recognition of uncertainty, appropriate reliance, correction, task success, autonomy, effort and satisfaction with consenting people with relevant functional needs and preferences. Separate expert content review, retrieval checks, actual service execution and user evidence. Do not penalise a person's preferred pace or rely on readability scores, recall tests, a fluent answer, click-through rates or synthetic users as conclusive evidence. Report subgroup barriers and untested tasks; protect personal data and do not infer disability."
+    },
+    "methodology_id": "M98",
+    "requirement_class": "RESEARCH",
+    "adoption_status": "proposed_for_adoption",
+    "applicability": "Conversational channels scoped in M98; actual supported modes and task applicability",
+    "criteria_handling": "Additional proposed delivery or research; do not present as a WCAG A/AA requirement.",
+    "human_review_required": true
   }
 ]

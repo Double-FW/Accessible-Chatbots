@@ -42,6 +42,16 @@ The proposed W3/W4 extension applies across conversational channels. Follow Doub
 
 Retrieve C33–C35 for cognition and memory, C36–C37 for speech and language differences, and C38 for evaluation. Add relevant channel routes; no web-only assumption.
 
+## Alternative communication formats and answer content
+
+The proposed W5/W6 extension covers communication formats and the meaning and reliability of conversational answers, across channels.
+
+- [Sign language, Easy Read and braille](Accessible_Alternative_Communication_Formats.md) — M74–M85, format choice, equivalence, specialist production and review.
+- [Conversational answer content](Accessible_Conversational_Answer_Content.md) — M86–M98, response patterns, uncertainty, evidence, informed choice and correction.
+- [Alternative formats and answer content testing and optimisation](Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md) — T110–T132 and U26–U35, all Not run.
+
+For sign language, Easy Read and braille retrieve C39–C41; for answer content C42–C44; for their testing and optimisation C45. Follow Double FW design and typography guidance, and add actual channel routes. Do not claim automated content is reviewed or that applicable AAA guidance is WCAG AA.
+
 ## Purpose
 
 The repository supports teams in creating chatbot experiences that are accessible to users with:

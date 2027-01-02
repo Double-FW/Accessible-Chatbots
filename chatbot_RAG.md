@@ -269,7 +269,7 @@ Source mapping: M01→C01; M02→C02/C08; M03→C03; M04→C03/C04; M05→C05; M
 
 Basis: the two companion documents synthesise Double FW Inclusive Chatbot Interfaces Reference v1.1 and Accessible Branded Chatbot Generation Prompt Template v1.2 (24 September 2026), WCAG 2.2, WAI-ARIA Authoring Practices, H102, ARIA23, status-message guidance and conditional Microsoft/axe documentation. This compact derivative retains generation rules and expected outcomes; detailed audit scripts and the full criterion ledger remain in the testing brief. It is not a new source review or a tested product certification. Review on declared change triggers and before making current compliance claims.
 
-Channel routes (proposed extension): for WhatsApp, Messenger, SMS or RCS retrieve C25–C28; for telephone IVR, smart speakers and standalone conversational voice retrieve C29–C31. Add C32 for channel testing or optimisation. Always include core and expand dependencies, applying shared web guidance only where the actual surface warrants it. C16 remains optional voice in a web chat; it is not the voice-only route. C24 remains the separate reusable prompt. See [messaging guidance](Accessible_Messaging_Channels.md), [voice guidance](Accessible_Voice_Conversational_Experiences.md) and [channel testing and optimisation](Accessible_Conversational_Channels_Testing_and_Optimisation.md). For cognition and memory across channels retrieve C33–C35; for speech/language differences and AAC retrieve C36–C37; for W3/W4 evaluation retrieve C38. Add the channel route as applicable and expand dependencies. Use Double FW typography and design guidance as the design authority; no external design override without maintainer review. See [W3 guidance](Accessible_Cognition_and_Memory.md), [W4 guidance](Accessible_Speech_and_Language_Differences.md) and [W3/W4 testing](Accessible_Cognition_and_Communication_Testing_and_Optimisation.md). Use [LGIR+S design thinking](LGIR_S_Design_Thinking_for_Accessible_Chat.md) as a discussion draft, not adopted policy or observed evidence.
+Channel routes (proposed extension): for WhatsApp, Messenger, SMS or RCS retrieve C25–C28; for telephone IVR, smart speakers and standalone conversational voice retrieve C29–C31. Add C32 for channel testing or optimisation. Always include core and expand dependencies, applying shared web guidance only where the actual surface warrants it. C16 remains optional voice in a web chat; it is not the voice-only route. C24 remains the separate reusable prompt. See [messaging guidance](Accessible_Messaging_Channels.md), [voice guidance](Accessible_Voice_Conversational_Experiences.md) and [channel testing and optimisation](Accessible_Conversational_Channels_Testing_and_Optimisation.md). For cognition and memory across channels retrieve C33–C35; for speech/language differences and AAC retrieve C36–C37; for W3/W4 evaluation retrieve C38. Add the channel route as applicable and expand dependencies. Use Double FW typography and design guidance as the design authority; no external design override without maintainer review. See [W3 guidance](Accessible_Cognition_and_Memory.md), [W4 guidance](Accessible_Speech_and_Language_Differences.md) and [W3/W4 testing](Accessible_Cognition_and_Communication_Testing_and_Optimisation.md). For sign language, Easy Read and braille retrieve C39–C41; for answer content C42–C44; for their testing and optimisation C45. Add the actual channel route and follow Double FW design authority. See [alternative formats](Accessible_Alternative_Communication_Formats.md), [answer content](Accessible_Conversational_Answer_Content.md) and [W5/W6 testing](Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md). Use [LGIR+S design thinking](LGIR_S_Design_Thinking_for_Accessible_Chat.md) as a discussion draft, not adopted policy or observed evidence.
 
 C25 | Messaging channel contract, content and segmentation
 
@@ -403,3 +403,65 @@ DELIVERY: Use Accessible_Cognition_and_Communication_Testing_and_Optimisation.md
 RESEARCH: M63/M73 recruit via accessible voluntary participation; cover cognitive, vision, hearing, speech, language, AAC and age-related comprehension/memory needs without inference or required disclosure. Use Double FW Cognitive Accessibility User Research and Data Plan; record Navigation, Task Completion, Task Time Expectation, Content Consumption and User Preference Support separately with actual outcomes, comprehension, effort, repair, harms, privacy and participant feedback. No simulated disability or spelling fixtures substitute for user research. Keep missing/excluded results explicit. Improve, retest, assign accountable owners; no synthetic test or aggregate result establishes conformance.
 
 Accept: scoped traceability and real evidence distinguished from proposed tests; no deployment, approval or user finding inferred.
+
+C39 | Format choice, equivalence and sign-language communication
+
+Tags: sign language, BSL, ASL, Deaf users, avatars, interpretation, format choice, M74, M75, M76, M77, M78. Dependencies: C11, C14, C17, C35, C37. Tests: T110–T114, U26–U30.
+
+DELIVERY: Explain actual languages, formats, review status and availability without inferred identity or forced disclosure. Preserve material facts, conditions, choices and current action state across formats. Distinguish prerecorded signed translation, qualified live interpretation, sign input and automated recognition; captions or a text answer do not constitute signed communication. Commission language-specific qualified professionals and Deaf sign-language users to review meaning and presentation under Double FW sign-language media guidance; check actual playback and signing space. Do not present generated signing or uncertain recognition as reviewed translation, equivalent interpreter support or consequential consent. Offer an actual appropriate alternative, repair and timely help; protect signing video and privacy. No general WCAG AA obligation to offer sign-language interpretation; SC 1.2.6 is AAA. See Accessible_Alternative_Communication_Formats.md.
+
+Accept: actual suitable format, verified meaning and task opportunity; no false format or approval claim.
+
+C40 | Reviewed Easy Read and simpler conversational answers
+
+Tags: Easy Read, learning disability, co-production, images, review, draft, M79, M80, M81. Dependencies: C11, C35, C39. Tests: T115–T117, U28, U30.
+
+DELIVERY: Distinguish reviewed Easy Read, AI-assisted draft awaiting review, and unreviewed simpler answer; never label the latter two as checked Easy Read. Involve appropriate Easy Read expertise and intended readers, verify wording, images, material conditions, source version and review status. Use Double FW design and typography, no external font/layout prescriptions or automatic image-per-sentence rule. If claiming an external scheme or using a logo, verify actual conditions, credits and permissions; escalate conflicts, do not claim a check that did not occur. Material changes require appropriate re-review; provide current accessible information and real timely support while waiting. Do not infer which user needs Easy Read. WCAG 3.1.5 reading level is AAA, not AA.
+
+Accept: meaning and format status preserved; real review and access rather than a generated label.
+
+C41 | Refreshable braille, specialist production and format assurance
+
+Tags: braille, refreshable display, screen reader, UEB, contracted, uncontracted, proofing, M82, M83, M84, M85. Dependencies: C05, C06, C14, C15, C39. Tests: T118–T120, U26–U30.
+
+DELIVERY: Verify actual supported display, AT, client and language/table preferences; expose meaningful text, sender, order, controls, updates and editable values, including reading, panning, navigation, correction and confirmation. A screen-reader speech test is not braille evidence. Distinguish accessible ordinary text via AT from pre-translated electronic braille and embossed output; agree code, format, encoding, specialist production and proofing, check double translation in intended reader setup. No universal cell count or assumed compatibility. Record source/version, language, scope, review status, actual availability and change triggers; identify superseded or unreviewed material and keep a viable route.
+
+RESEARCH: M85 evaluate with consenting Deaf sign-language users, Easy Read users and braille readers in chosen formats and relevant intersections. Test meaning, contribution, decisions, repair, access burden and satisfaction, not just a file or translation.
+
+Accept: actual task access and appropriately evidenced format quality; limitations explicit.
+
+C42 | Direct, layered, procedural and comparative answers
+
+Tags: answer content, response pattern, summary, steps, comparison, cost, M86, M87, M88, M89. Dependencies: C11, C14, C33, C35. Tests: T121–T124, U31–U33.
+
+DELIVERY: Give relevant supported answer with material qualification and actual state; maintain conditions, exceptions, costs, deadlines, negation and uncertainty when simplifying; offer full relevant detail without making essential terms optional. Describe real steps and prerequisites, distinguish user and service actions, verify completion acknowledgement. Compare like with like (units, duration, total costs, conditions), identify missing values and meaningful alternatives, provide equivalent nonvisual/spoken representation. In speech use targeted review/repeat; messaging preserve qualifications with split answer. Follow Double FW design and tone. See Accessible_Conversational_Answer_Content.md for good/poor examples.
+
+Accept: the answer supports the task accurately and preserves informed choice.
+
+C43 | Conditions, clarification, uncertainty and conflicting evidence
+
+Tags: conditional, eligibility, source, estimate, uncertainty, citation, conflict, M90, M91, M92, M93. Dependencies: C11, C12, C34, C42. Tests: T125–T128, U31, U34, U35.
+
+DELIVERY: State conditions with consequences, distinguish general rule from current individual result. Clarify the smallest material ambiguity, offer safe partial answer where possible. Six proposed information states: verified, conditional, estimated, uncertain, conflicting, unavailable; may overlap, not confidence scores. Put material uncertainty with affected claim and reason/next step, no unsupported confidence percentage. Verify cited source actually supports the claim, including appropriate authority, version and scope; distinguish current record, published rule, inference and user report. Identify disagreements and justified resolution or unresolved conflict; no consequential action on unresolved material conflict. Voice can attribute source and offer reviewable reference where available.
+
+Accept: meaning, applicability, provenance and uncertainty clear; no invented citations or convenient guesses.
+
+C44 | Recommendations, corrections, unavailable answers and consequential decisions
+
+Tags: recommendation, correction, unavailable, consent, action, agency, M94, M95, M96, M97, M98. Dependencies: C13, C17, C37, C43. Tests: T129–T132, U30, U33–U35.
+
+DELIVERY: Explain reason, trade-offs, assumption and material influence of recommendations; distinguish suggestion, requirement and consent, preserve alternatives. Acknowledge prior material error, distinguish changed facts, identify impact and repair; do not silently rewrite or claim reversal without verification. Explain missing information versus negative answer, unavailable capability versus failed attempt; provide actual accessible help or document the gap, never invent referral or status. Present verified material terms and uncertainty before consequential decision; separate information, recommendation, authorised action and confirmed result. No inferred disability, capacity or preference; no disclaimer substitutes for reliable information or genuine onward support.
+
+RESEARCH: M98 evaluate applied comprehension, evidence accuracy, appropriate reliance, correction, task outcome, agency, effort and satisfaction. Do not infer comprehension from fluent answers or citation presence.
+
+Accept: actual informed choice and correction; no false completion.
+
+C45 | Alternative format and answer content testing and optimisation
+
+Tags: expert tests, moderated research, sign language, Easy Read, braille, answer content, Not run. Dependencies: C20, C21, C22, C40, C41, C44. Tests: T110–T132, U26–U35.
+
+DELIVERY: Use Accessible_Alternative_Formats_and_Answer_Content_Testing_and_Optimisation.md for setup, steps, expected outcomes, evidence and traceability. All proposed cases Not run. Test actual supported devices, AT, client, language, review version, authoritative facts and service state using safe fictional fixtures and negative controls (omitted condition, stale translation, false citation, wrong item, misleading status, unavailable route). Preserve specialist review and device evidence separately from automated checks; no new BASELINE case, existing applicable tests still apply.
+
+RESEARCH: M85/M98 recruit by self-described functional needs and preferred format/language; include cognitive, vision, hearing, speech and age-related comprehension/memory needs, accessible consent, choice and safe participation. Assess actual outcome, material meaning, appropriate reliance, repair, privacy and adverse outcomes, plus five separate Double FW satisfaction domains. Report missing evidence, subgroup barriers and actual alternate access; no inferred identity or simulated participant evidence. Improve and retest with accountable owners.
+
+Accept: scoped evidence, clear unknowns and no fabricated findings; release decisions remain accountable.

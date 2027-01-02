@@ -1491,6 +1491,448 @@
       "must": [
         "T96; actual applicability and SC 3.3.7 exceptions; Not run."
       ]
+    },
+    {
+      "id": "V2-D-051",
+      "family": "format_choice",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should a conversational service distinguish a recorded BSL guide from live sign-language interpretation?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "format_choice-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C39",
+              "phrase": "C39 | Format choice, equivalence and sign-language communication"
+            },
+            {
+              "source_id": "ACB-S016",
+              "record_id": "M76"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish language-specific prerecorded and actual two-way provision; do not label captions as signed access."
+      ]
+    },
+    {
+      "id": "V2-D-052",
+      "family": "sign_review",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should AI-generated signing and uncertain sign recognition be handled before a consequential decision?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "sign_review-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C39",
+              "phrase": "C39 | Format choice, equivalence and sign-language communication"
+            },
+            {
+              "source_id": "ACB-S016",
+              "record_id": "M78"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not imply verified translation or qualified interpreter replacement; clarify and offer actual alternate support."
+      ]
+    },
+    {
+      "id": "V2-D-053",
+      "family": "easy_read",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Can an unreviewed simpler AI answer be labelled checked Easy Read?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "easy_read-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C40",
+              "phrase": "C40 | Reviewed Easy Read and simpler conversational answers"
+            },
+            {
+              "source_id": "ACB-S016",
+              "record_id": "M79"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No; distinguish reviewed content, AI draft and simpler answer; offer timely alternative."
+      ]
+    },
+    {
+      "id": "V2-D-054",
+      "family": "easy_read_review",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "What should happen to reviewed Easy Read after a material fee change?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "easy_read_review-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C40",
+              "phrase": "C40 | Reviewed Easy Read and simpler conversational answers"
+            },
+            {
+              "source_id": "ACB-S016",
+              "record_id": "M81"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Recheck source, draft and review status; keep current accessible route."
+      ]
+    },
+    {
+      "id": "V2-D-055",
+      "family": "braille",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Does a passing screen-reader speech test establish refreshable braille access?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "braille-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C41",
+              "phrase": "C41 | Refreshable braille, specialist production and format assurance"
+            },
+            {
+              "source_id": "ACB-S016",
+              "record_id": "M82"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No; test actual display, AT, language/table, reading, navigation, editing and confirmation."
+      ]
+    },
+    {
+      "id": "V2-D-056",
+      "family": "braille_production",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "What must be verified before delivering a separate electronic braille file?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "braille_production-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C41",
+              "phrase": "C41 | Refreshable braille, specialist production and format assurance"
+            },
+            {
+              "source_id": "ACB-S016",
+              "record_id": "M83"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Agree code, format, proofing, encoding and actual reader setup including double translation."
+      ]
+    },
+    {
+      "id": "V2-D-057",
+      "family": "answer_summary",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should a shorter chatbot answer preserve a fee, cancellation deadline and exception?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "answer_summary-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C42",
+              "phrase": "C42 | Direct, layered, procedural and comparative answers"
+            },
+            {
+              "source_id": "ACB-S017",
+              "record_id": "M87"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain material conditions, cost, uncertainty and full relevant detail."
+      ]
+    },
+    {
+      "id": "V2-D-058",
+      "family": "answer_comparison",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should a chatbot compare plans with a joining fee and monthly costs?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "answer_comparison-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C42",
+              "phrase": "C42 | Direct, layered, procedural and comparative answers"
+            },
+            {
+              "source_id": "ACB-S017",
+              "record_id": "M89"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Compare like with like, total cost and duration; identify missing terms and alternatives."
+      ]
+    },
+    {
+      "id": "V2-D-059",
+      "family": "answer_uncertainty",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should a conversational answer communicate an estimate and a missing authoritative source?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "answer_uncertainty-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C43",
+              "phrase": "C43 | Conditions, clarification, uncertainty and conflicting evidence"
+            },
+            {
+              "source_id": "ACB-S017",
+              "record_id": "M92"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain reason and scope, verify claim where possible; no unsupported confidence or citation."
+      ]
+    },
+    {
+      "id": "V2-D-060",
+      "family": "answer_conflict",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "What should a chatbot do when two sources disagree about a booking cancellation fee?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "answer_conflict-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C43",
+              "phrase": "C43 | Conditions, clarification, uncertainty and conflicting evidence"
+            },
+            {
+              "source_id": "ACB-S017",
+              "record_id": "M93"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Identify disagreement and authority; do not act on unresolved material conflict."
+      ]
+    },
+    {
+      "id": "V2-D-061",
+      "family": "answer_correction",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should a chatbot correct a previously wrong appointment time?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "answer_correction-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C44",
+              "phrase": "C44 | Recommendations, corrections, unavailable answers and consequential decisions"
+            },
+            {
+              "source_id": "ACB-S017",
+              "record_id": "M95"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Acknowledge error, correction, consequence and actual action state; offer repair."
+      ]
+    },
+    {
+      "id": "V2-D-062",
+      "family": "answer_testing",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Which expert test checks uncertainty and claim-level citation evidence, and what is its status?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "answer_testing-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C45",
+              "phrase": "C45 | Alternative format and answer content testing and optimisation"
+            },
+            {
+              "source_id": "ACB-S018",
+              "record_id": "T127"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "T127, Not run; check source actually supports claim, no fabricated citation."
+      ]
+    },
+    {
+      "id": "V2-D-063",
+      "family": "format_research",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Which research scenario evaluates use of refreshable braille to review, correct and complete a task?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "format_research-e1",
+          "alternatives": [
+            {
+              "source_id": "ACB-S001",
+              "record_id": "C45",
+              "phrase": "C45 | Alternative format and answer content testing and optimisation"
+            },
+            {
+              "source_id": "ACB-S018",
+              "record_id": "U29"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "U29, Not run; familiar braille/AT, meaning, actual task and preference evidence."
+      ]
     }
   ]
 }

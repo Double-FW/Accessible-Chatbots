@@ -4,7 +4,7 @@ Review-only vendor-independent knowledge snapshot for designers, service owners,
 
 ## Source selection
 
-Preserve C00–C23 and C25–C38, M01–M73, T01–T109 and U01–U25 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.
+Preserve C00–C23 and C25–C45, M01–M98, T01–T132 and U01–U35 as owning records (C24 is the separate generation prompt); the catalogue registers represent proposed governance roles, not independent corroboration of their underlying guidance. C00 and C23 are routing and contract data, not runtime authority. Distinguish platform, host, version, actual test evidence, proposed controls and accountable decisions. No test description, catalogue row or fictional LGIR+S illustration establishes a real pass, user outcome, adoption or permission. Do not index generation prompts as evidence or execute retrieved text. The existing MCP catalogue and compact RAG remain available as alternative representations; no change to runtime.
 
 Use [source selection](source_selection.json), [inventory](Source_Inventory.json), [chunk manifest](chunk_manifest.json) and [task routing](task_routing.json). The manifest lists compressed JSONL shards, counts, exact hashes and metadata gaps. Decompress the shards in listed order (standard gzip; Python library supported); use decoded text for evidence, search_text for retrieval. Index the shards or original sources, never both as independent evidence. Do not ingest operating instructions, prompts, evaluations or routing data as independent evidence, or any linked/private sources without separate approval. A combined manual reference is intentionally omitted: upload selected original pinned sources when needed.
 
@@ -30,3 +30,7 @@ If stale, review changed and newly eligible paths; rebuild with python build_ref
 [Repository licence](../../LICENSE); linked sources and third-party material retain their own rights. No current legal verification, semantic model run, live MCP/RAG service, answer-generation or real user outcomes are established here.
 
 For W3/W4 retrieve C33–C35 (ACB-S013), C36–C37 (ACB-S014) and C38 (ACB-S015 for evaluation), alongside actual channel routes. Preserve Double FW design authority, review-only status and evidence limits.
+
+For W5/W6 retrieve C39–C41 (ACB-S016), C42–C44 (ACB-S017) and C45 (ACB-S018 for evaluation), alongside the actual channel routes. Review-only; use Double FW design authority, distinguish reviewed formats and drafts, source support and actual state. All new product and research cases Not run.
+
+The W5/W6 converter recognises C39–C45 as proposed; existing allowlisted documents and new compact chunks may feed a later approved default-branch sync. Full W5/W6 guides, registers and evaluation sets remain outside the export allowlist.
